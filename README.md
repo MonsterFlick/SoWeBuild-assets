@@ -42,6 +42,9 @@ SoWeBuild-assets/
 | <img src="logos/sowebuild-symbol.svg" width="60" /> | [sowebuild-symbol.svg](logos/sowebuild-symbol.svg) | SVG | Vector | Standalone 56° slash glyph |
 | <img src="logos/sowebuild-symbol.png" width="60" /> | [sowebuild-symbol.png](logos/sowebuild-symbol.png) | PNG | 2160×2160 | 4K standalone glyph raster |
 | <img src="logos/sowebuild-symbol-glow.svg" width="60" /> | [sowebuild-symbol-glow.svg](logos/sowebuild-symbol-glow.svg) | SVG | Vector | Glyph with radial violet drop shadow |
+| [sowebuild-icon.svg](logos/sowebuild-icon.svg) | SVG | Vector | Scalable vector favicon for browser tabs |
+| [sowebuild-icon.png](logos/sowebuild-icon.png) | PNG | 32×32 | Standard raster web favicon |
+| [sowebuild-favicon.ico](logos/sowebuild-favicon.ico) | ICO | Multi (48/32/16) | Native Windows/Browser favicon ICO |
 
 ---
 
@@ -62,10 +65,11 @@ All avatar masters are generated at **2160×2160 UHD (4K)** to guarantee crystal
 
 ---
 
-## 🖼️ Social Banners & Headers (`/banners`)
+## 🖼️ Social Banners & Open Graph (`/banners`)
 
 | Asset | Format | Dimensions | Platform |
 | :--- | :---: | :---: | :--- |
+| [sowebuild-og-image.png](banners/sowebuild-og-image.png) | PNG | 1200×630 (1.91:1) | Website Open Graph & Twitter summary large image card |
 | [sowebuild-banner-linkedin.png](banners/sowebuild-banner-linkedin.png) | PNG | 3168×792 (4:1) | LinkedIn Company Page cover header |
 | [sowebuild-banner-twitter.png](banners/sowebuild-banner-twitter.png) | PNG | 3000×1000 (3:1) | Twitter / X header banner |
 
@@ -89,3 +93,4 @@ All avatar masters are generated at **2160×2160 UHD (4K)** to guarantee crystal
 ---
 
 © SoWeBuild ([sowebuild.in](https://sowebuild.in)). All brand assets reserved.
+

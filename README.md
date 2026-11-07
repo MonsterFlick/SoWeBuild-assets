@@ -2,6 +2,8 @@
 
 Official repository for high-resolution logos, vector lockups, social media kits, avatars, banners, and motion graphics for [SoWeBuild](https://sowebuild.in).
 
+> 📘 **Brand Guidelines & Design System**: Read the complete [BRAND-GUIDELINES.md](BRAND-GUIDELINES.md) for full font specifications, the 2-line headline standard, color palette rules, and UI component standards.
+
 ---
 
 ## 🎨 Color Tokens (Ivory Violet)
@@ -21,11 +23,12 @@ Official repository for high-resolution logos, vector lockups, social media kits
 
 ```
 SoWeBuild-assets/
-├── logos/          # Official SVG & PNG wordmarks, symbols, and stacked lockups
-├── avatars/        # 4K UHD profile pictures, circular crops, and glow marks
-├── banners/        # High-res social covers (LinkedIn, Twitter/X)
-├── motion/         # 1080p 60fps lossless animated video (MP4) and GIF loop
-└── scripts/        # Node.js Canvas generation scripts for 4K media kit
+├── BRAND-GUIDELINES.md # Full design system, fonts, colors & component rules
+├── logos/              # Official SVG & PNG wordmarks, symbols, and stacked lockups
+├── avatars/            # 4K UHD profile pictures, circular crops, and glow marks
+├── banners/            # High-res social covers (LinkedIn, Twitter/X)
+├── motion/             # 1080p 60fps lossless animated video (MP4) and GIF loop
+└── scripts/            # Node.js Canvas generation scripts for 4K media kit
 ```
 
 ---

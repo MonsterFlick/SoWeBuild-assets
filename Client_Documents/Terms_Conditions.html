@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Master Terms & Conditions Agreement</title>
+  <link rel="stylesheet" href="../pdf-templates/styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 11mm 14mm 9mm 14mm !important;
+    }
+    .page-content-wrapper {
+      gap: 9.5px;
+    }
+    .header-bar {
+      padding-bottom: 3.5mm !important;
+      margin-bottom: 2px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 3.5mm !important;
+    }
+    .hero-section {
+      margin-bottom: 2px !important;
+    }
+    .two-line-headline {
+      margin-bottom: 3px !important;
+    }
+    .two-line-headline .line-1 {
+      font-size: 22px !important;
+    }
+    .two-line-headline .line-2 {
+      font-size: 25px !important;
+    }
+    .section-summary {
+      font-size: 11.5px !important;
+      margin-bottom: 7px !important;
+      line-height: 1.45 !important;
+    }
+
+    /* Highlight Banner */
+    .tc-highlight-banner {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 9px;
+      padding: 8px 13px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 2px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .tc-hl-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .tc-hl-label {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .tc-hl-val {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+
+    /* Clause Cards */
+    .tc-section-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 10px 14px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .tc-header {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .tc-header-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .tc-badge {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 9999px;
+      background: var(--swb-lavender-mist);
+      color: var(--swb-royal-violet);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .tc-body {
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.42;
+    }
+    .tc-subpoints {
+      margin-top: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+      font-size: 10.5px;
+      color: var(--swb-charcoal);
+    }
+
+    /* Standards Banner */
+    .standards-banner {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 8px 12px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .standard-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .standard-title {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .standard-desc {
+      font-size: 9.5px;
+      color: var(--swb-charcoal);
+      line-height: 1.34;
+    }
+
+    /* Safeguards card */
+    .safeguards-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      box-shadow: var(--shadow-subtle);
+      margin-bottom: 2px;
+    }
+    .sg-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .sg-label {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+    }
+    .sg-desc {
+      font-size: 9.5px;
+      color: var(--swb-charcoal);
+      line-height: 1.32;
+    }
+
+    /* Dual Auth Block */
+    .dual-auth-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-top: 1px;
+    }
+    .dual-auth-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .dual-auth-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .auth-entity-box {
+      display: flex;
+      flex-direction: column;
+    }
+    .auth-entity-title {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 3px;
+    }
+    .auth-name {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+    .auth-line {
+      height: 20px;
+      border-bottom: 1px solid var(--swb-hairline);
+      margin-bottom: 3px;
+    }
+    .auth-footnote {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      color: var(--swb-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: CORE ENGAGEMENT TERMS, DELIVERABLES & IP HANDOVER
+       ========================================================================= -->
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashTC1)" />
+              <defs>
+                <linearGradient id="swbSlashTC1" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-LGL-TC</span>
+          <span class="meta-pill active">MASTER AGREEMENT</span>
+        </div>
+      </header>
+
+      <!-- HERO INTRO -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Master Services Agreement
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Terms & Conditions.</span>
+          <span class="line-2">Direct, transparent commercial governance.</span>
+        </div>
+
+        <p class="section-summary">
+          This Master Services Agreement governs the working relationship, delivery milestones, payment obligations, intellectual property transfers, and operational protocols between SoWeBuild Studio and the engaging client.
+        </p>
+
+        <!-- HIGHLIGHT BANNER -->
+        <div class="tc-highlight-banner">
+          <div class="tc-hl-item">
+            <span class="tc-hl-label">IP Ownership</span>
+            <span class="tc-hl-val">100% Client Code Handover</span>
+          </div>
+          <div class="tc-hl-item">
+            <span class="tc-hl-label">Third-Party Spend</span>
+            <span class="tc-hl-val">Direct Billing (0% Markup)</span>
+          </div>
+          <div class="tc-hl-item">
+            <span class="tc-hl-label">Warranty Support</span>
+            <span class="tc-hl-val">30-Day Defect Resolution</span>
+          </div>
+          <div class="tc-hl-item">
+            <span class="tc-hl-label">Jurisdiction</span>
+            <span class="tc-hl-val">Mumbai Courts, India</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 1: SCOPE OF WORK -->
+      <div class="tc-section-card">
+        <div class="tc-header">
+          <div class="tc-header-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            1. Scope of Work & Change Order Governance
+          </div>
+          <span class="tc-badge">Specification</span>
+        </div>
+        <div class="tc-body">
+          SoWeBuild agrees to perform the engineering, design, marketing, or automation services explicitly defined in the corresponding Project Proposal or Quotation. Any feature, revision, integration, or custom module requested outside the signed specification requires a formal written Change Order detailing scope impacts, delivery timeline adjustments, and applicable commercial fees prior to commencement.
+        </div>
+        <div class="tc-subpoints">
+          <div>• <strong>Defined Baseline:</strong> Only features explicitly listed in the project specification are included in the baseline fee.</div>
+          <div>• <strong>Change Orders:</strong> Out-of-scope enhancements are quoted separately at standard studio sprint rates.</div>
+        </div>
+      </div>
+
+      <!-- SECTION 2: MILESTONES & PAYMENTS -->
+      <div class="tc-section-card">
+        <div class="tc-header">
+          <div class="tc-header-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            2. Milestone Invoicing & Payment Terms
+          </div>
+          <span class="tc-badge">Commercial</span>
+        </div>
+        <div class="tc-body">
+          Projects are executed on structured milestone disbursements. All milestone invoices must be settled within seven (7) business days of issuance via verified studio bank remittance or UPI. Work on subsequent milestones or final production deployment commences only upon settlement of preceding tranches. Statutory GST and taxes are applicable as per Indian commercial laws.
+        </div>
+        <div class="tc-subpoints">
+          <div>• <strong>Settlement Window:</strong> Invoices are net-7 days. Unpaid tranches pause staging deployment until cleared.</div>
+          <div>• <strong>Direct Tax Compliance:</strong> Applicable Goods and Services Tax (GST 18%) is itemized on all formal invoices.</div>
+        </div>
+      </div>
+
+      <!-- SECTION 3: CLIENT RESPONSIBILITIES -->
+      <div class="tc-section-card">
+        <div class="tc-header">
+          <div class="tc-header-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+            3. Client Responsibilities & Asset Provision
+          </div>
+          <span class="tc-badge">Coordination</span>
+        </div>
+        <div class="tc-body">
+          The client is responsible for delivering necessary brand assets, vector logos, copy, database credentials, and third-party API keys within agreed project sprints. Delays in asset provision, third-party approvals, or milestone sign-offs will proportionately extend target delivery deadlines without default or commercial penalty to SoWeBuild Studio.
+        </div>
+        <div class="tc-subpoints">
+          <div>• <strong>Review Cadence:</strong> Client agrees to review and provide consolidated feedback within 48-72 hours of demo releases.</div>
+          <div>• <strong>Schedule Adjustments:</strong> Milestone completion dates automatically shift by the duration of any client-side hold.</div>
+        </div>
+      </div>
+
+      <!-- SECTION 4: INTELLECTUAL PROPERTY -->
+      <div class="tc-section-card">
+        <div class="tc-header">
+          <div class="tc-header-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            4. 100% Intellectual Property & Source Code Ownership
+          </div>
+          <span class="tc-badge">IP Handover</span>
+        </div>
+        <div class="tc-body">
+          Upon receipt of full and final milestone payment, SoWeBuild transfers 100% of all intellectual property rights, custom source code, design files, databases, and deployment repositories to the client with zero recurring license fees or vendor lock-in. SoWeBuild retains the perpetual right to showcase non-confidential project visuals and metrics in its public studio portfolio.
+        </div>
+        <div class="tc-subpoints">
+          <div>• <strong>Complete Autonomy:</strong> Client receives full Git repository access, hosting credentials, and production secrets.</div>
+          <div>• <strong>Portfolio Rights:</strong> SoWeBuild may cite project outcomes as case studies unless a written NDA specifies otherwise.</div>
+        </div>
+      </div>
+
+      <!-- SECTION 5: THIRD-PARTY SPEND -->
+      <div class="tc-section-card">
+        <div class="tc-header">
+          <div class="tc-header-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            5. Third-Party Spend & Direct Billing Standard
+          </div>
+          <span class="tc-badge">Transparency</span>
+        </div>
+        <div class="tc-body">
+          All third-party operational costs including Meta advertising budgets, cloud server compute (AWS, Google Cloud, Railway), domain renewals, payment gateway merchant fees, and AI token consumption (OpenAI, Anthropic, Gemini) are paid directly by the client with zero agency markup, ensuring full financial transparency and billing sovereignty.
+        </div>
+      </div>
+
+      <!-- OPERATIONAL SLAS BANNER -->
+      <div class="standards-banner">
+        <div class="standard-col">
+          <span class="standard-title">24H RESPONSE SLA</span>
+          <span class="standard-desc">Dedicated WhatsApp and email communications answered within 24 business hours.</span>
+        </div>
+        <div class="standard-col">
+          <span class="standard-title">BI-WEEKLY DEMOS</span>
+          <span class="standard-desc">Staging builds previewed every two weeks for continuous feedback and zero surprises.</span>
+        </div>
+        <div class="standard-col">
+          <span class="standard-title">DIRECT ENG ACCESS</span>
+          <span class="standard-desc">Direct technical advisory with lead software engineers and zero account middlemen.</span>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 1 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency & Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 01 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 2: WARRANTIES, LIABILITY, TERMINATION & SIGN-OFF
+       ========================================================================= -->
+  <section class="page" id="page-2">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashTC2)" />
+              <defs>
+                <linearGradient id="swbSlashTC2" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">LEGAL GOVERNANCE</span>
+          <span class="meta-pill active">MUMBAI JURISDICTION</span>
+        </div>
+      </header>
+
+      <!-- SECTION TITLE -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Protection & Enforcement
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Legal Protections & Sign-Off.</span>
+          <span class="line-2">Warranties, confidentiality, and jurisdiction.</span>
+        </div>
+
+        <p class="section-summary">
+          Comprehensive mutual safeguards ensuring absolute non-disclosure, post-launch defect warranties, balanced liability limits, and binding execution protocol.
+        </p>
+      </div>
+
+      <!-- SECTION 6: CONFIDENTIALITY -->
+      <div class="tc-section-card">
+        <div class="tc-header">
+          <div class="tc-header-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            6. Confidentiality & Non-Disclosure
+          </div>
+          <span class="tc-badge">Privacy</span>
+        </div>
+        <div class="tc-body">
+          Both parties agree to hold in strict confidence all proprietary business data, trade secrets, customer records, software architecture, technical documentation, and credentials disclosed during this engagement. Confidential information shall not be shared with any third party without prior written authorization, and this obligation survives project completion.
+        </div>
+        <div class="tc-subpoints">
+          <div>• <strong>Non-Disclosure:</strong> Proprietary data is protected indefinitely and may not be disclosed to competitors.</div>
+          <div>• <strong>Data Sanitization:</strong> Client credentials and access keys are removed from agency staging environments upon handoff.</div>
+        </div>
+      </div>
+
+      <!-- SECTION 7: WARRANTY & SUPPORT -->
+      <div class="tc-section-card">
+        <div class="tc-header">
+          <div class="tc-header-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            7. 30-Day Post-Launch Warranty & Defect Support
+          </div>
+          <span class="tc-badge">Warranty</span>
+        </div>
+        <div class="tc-body">
+          SoWeBuild provides a thirty (30) day warranty commencing on production rollout. During this period, any software bugs, broken links, or functional defects inconsistent with agreed specifications will be resolved at zero additional cost. The warranty excludes issues arising from external client code modifications or third-party platform API breaking updates.
+        </div>
+        <div class="tc-subpoints">
+          <div>• <strong>Inclusions:</strong> Functional bugs, CSS regressions, and broken workflows directly attributable to studio code.</div>
+          <div>• <strong>Exclusions:</strong> Client codebase tampering, hosting provider outages, or third-party API deprecations.</div>
+        </div>
+      </div>
+
+      <!-- SECTION 8: LIMITATION OF LIABILITY -->
+      <div class="tc-section-card">
+        <div class="tc-header">
+          <div class="tc-header-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+            8. Limitation of Liability & Mutual Exclusions
+          </div>
+          <span class="tc-badge">Liability</span>
+        </div>
+        <div class="tc-body">
+          In no event shall either party be liable for indirect, incidental, special, or consequential damages. SoWeBuild's total aggregate liability arising out of or related to this agreement, whether in contract, tort, or warranty, shall strictly not exceed the total fees actually received by SoWeBuild for the specific project milestone under dispute.
+        </div>
+        <div class="tc-subpoints">
+          <div>• <strong>Mutual Cap:</strong> Total aggregate financial liability is capped strictly at milestone fees received.</div>
+          <div>• <strong>Force Majeure:</strong> Neither party is liable for disruptions caused by upstream cloud carrier outages or acts of God.</div>
+        </div>
+      </div>
+
+      <!-- SECTION 9: TERMINATION & JURISDICTION -->
+      <div class="tc-section-card">
+        <div class="tc-header">
+          <div class="tc-header-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M3 21h18"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/></svg>
+            9. Termination & Governing Law
+          </div>
+          <span class="tc-badge">Jurisdiction</span>
+        </div>
+        <div class="tc-body">
+          Either party may terminate this agreement upon fourteen (14) days written notice. In the event of termination, the client shall pay for all work verified and completed up to the date of notice. This agreement is governed by the laws of India, with exclusive jurisdiction granted to the competent courts of <strong>Mumbai, Maharashtra, India</strong>.
+        </div>
+        <div class="tc-subpoints">
+          <div>• <strong>Notice Period:</strong> 14 business days written notice delivered to the designated email representatives.</div>
+          <div>• <strong>Legal Venue:</strong> Disputed matters are subject to binding dispute resolution in the courts of Mumbai.</div>
+        </div>
+      </div>
+
+      <!-- SAFEGUARDS SUMMARY CARD -->
+      <div class="safeguards-card">
+        <div class="sg-col">
+          <span class="sg-label">ZERO LOCK-IN</span>
+          <span class="sg-desc">Standard open-source frameworks (React, Node, Postgres) with complete portability.</span>
+        </div>
+        <div class="sg-col">
+          <span class="sg-label">DATA SECURITY</span>
+          <span class="sg-desc">AES-256 encrypted credential management and zero retention of client databases.</span>
+        </div>
+        <div class="sg-col">
+          <span class="sg-label">CODE INTEGRITY</span>
+          <span class="sg-desc">Strict linting, modular clean architecture, and automated test coverage before release.</span>
+        </div>
+        <div class="sg-col">
+          <span class="sg-label">DIRECT ADVISORY</span>
+          <span class="sg-desc">Direct technical engineering access with zero agency middlemen or bureaucratic delays.</span>
+        </div>
+      </div>
+
+      <!-- FORMAL AGREEMENT DUAL SIGN-OFF BLOCK -->
+      <div class="dual-auth-card">
+        <div class="dual-auth-header">
+          <div>
+            <div style="font-size:11px; font-weight:700; color:var(--swb-ink);">Master Services Agreement Formal Execution</div>
+            <div style="font-size:9.2px; color:var(--swb-charcoal);">Signing below binds both parties to the operational terms, conditions, and governance stated in this agreement.</div>
+          </div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); background:var(--swb-lavender-mist); padding:2px 7px; border-radius:9999px;">LEGALLY BINDING</span>
+        </div>
+        <div class="dual-auth-grid">
+          <div class="auth-entity-box">
+            <span class="auth-entity-title">SIGNED FOR SOWEBUILD STUDIO:</span>
+            <div class="auth-name">Om Thakur (Founder & Lead Engineer)</div>
+            <div class="auth-line"></div>
+            <div class="auth-footnote">AUTHORIZED SIGNATURE & DATE</div>
+          </div>
+          <div class="auth-entity-box">
+            <span class="auth-entity-title">SIGNED FOR CLIENT / COMPANY:</span>
+            <div class="auth-name">[Authorized Representative Name & Title]</div>
+            <div class="auth-line"></div>
+            <div class="auth-footnote">AUTHORIZED SIGNATURE & DATE</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LEGAL NOTICES & REGISTERED OFFICE BAR -->
+      <div class="contact-card" style="padding: 7px 11px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; font-size:9.2px;">
+          <div><strong style="color:var(--swb-ink);">Legal Notices:</strong> sowebuild.in@gmail.com · <strong style="color:var(--swb-ink);">Direct Studio:</strong> +91 77568 98550</div>
+          <div><strong style="color:var(--swb-ink);">Registered Jurisdiction:</strong> Mumbai, Maharashtra, India</div>
+          <div><strong style="color:var(--swb-ink);">Web:</strong> sowebuild.in</div>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 2 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India · sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 02 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

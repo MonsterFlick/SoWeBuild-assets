@@ -1,0 +1,19 @@
+{
+  "name": "@sowebuild/pdf-system",
+  "version": "1.0.0",
+  "description": "Official SoWeBuild agency proposal and package PDF generator",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-pdf.cjs",
+    "build:smm": "node scripts/build-pdf.cjs packages/social-media-meta-ads/package.html packages/social-media-meta-ads/social-media-meta-ads-package.pdf"
+  },
+  "keywords": [
+    "sowebuild",
+    "pdf",
+    "proposals",
+    "puppeteer"
+  ],
+  "author": "SoWeBuild Studio (https://sowebuild.in)",
+  "license": "UNLICENSED"
+}
+

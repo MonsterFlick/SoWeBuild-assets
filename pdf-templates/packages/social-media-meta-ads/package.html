@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Social Media Management & Meta Ads Package</title>
+  <link rel="stylesheet" href="../../styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 11mm 14mm 9mm 14mm !important;
+    }
+    .page-content-wrapper {
+      gap: 10px;
+    }
+    .header-bar {
+      padding-bottom: 3.5mm !important;
+      margin-bottom: 2px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 3.5mm !important;
+    }
+    .hero-section {
+      margin-bottom: 2px !important;
+    }
+    .two-line-headline {
+      margin-bottom: 4px !important;
+    }
+    .two-line-headline .line-1 {
+      font-size: 22px !important;
+    }
+    .two-line-headline .line-2 {
+      font-size: 25px !important;
+    }
+    .section-summary {
+      font-size: 11.5px !important;
+      margin-bottom: 8px !important;
+      line-height: 1.45 !important;
+    }
+    .hero-stats-bar {
+      margin-bottom: 6px !important;
+      gap: 8px !important;
+    }
+    .hero-stat-card {
+      padding: 7px 11px !important;
+    }
+    .hero-stat-card .stat-num {
+      font-size: 13.5px !important;
+    }
+    .hero-stat-card .stat-desc {
+      font-size: 9px !important;
+    }
+
+    /* Deliverable cards */
+    .card-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 2px;
+    }
+    .card-deliverable {
+      padding: 12px 14px;
+      border-radius: 11px;
+    }
+    .card-title {
+      font-size: 12.5px;
+    }
+    .deliverable-list {
+      gap: 5px;
+      margin-top: 6px;
+    }
+    .deliverable-list li {
+      font-size: 10.8px;
+      line-height: 1.4;
+    }
+
+    .card-deliverable-full {
+      padding: 12px 14px;
+      border-radius: 11px;
+      margin-bottom: 2px;
+    }
+
+    /* Standards Banner */
+    .standards-banner {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .standard-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .standard-title {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .standard-desc {
+      font-size: 9.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.35;
+    }
+
+    /* Page 2 Styles */
+    .pricing-table-container {
+      margin-bottom: 8px;
+    }
+    .pricing-table th {
+      padding: 7px 12px;
+      font-size: 8.5px;
+    }
+    .pricing-table td {
+      padding: 9px 12px;
+      font-size: 11px;
+    }
+    .ad-budget-callout {
+      padding: 11px 14px;
+      margin-bottom: 8px;
+    }
+    .ad-budget-intro {
+      font-size: 11px;
+      margin-bottom: 6px;
+    }
+    .ad-budget-grid {
+      gap: 6px 14px;
+      margin-bottom: 8px;
+    }
+    .ad-budget-item {
+      font-size: 10.5px;
+      line-height: 1.35;
+    }
+    .governance-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 4px;
+    }
+    .contact-auth-grid {
+      gap: 10px;
+      margin-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: SERVICE SPECIFICATION & CORE DELIVERABLES
+       ========================================================================= -->
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashP1)" />
+              <defs>
+                <linearGradient id="swbSlashP1" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-SMM-2026</span>
+          <span class="meta-pill active">OFFICIAL SPECIFICATION</span>
+        </div>
+      </header>
+
+      <!-- HERO INTRO -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Agency Service Package
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Social Media Management.</span>
+          <span class="line-2">& Meta Ads Package.</span>
+        </div>
+
+        <p class="section-summary">
+          Build your brand presence, maintain consistent social media activity and reach potential customers through strategic content production, professional reel scripting, and targeted Meta advertising.
+        </p>
+
+        <!-- QUICK HIGHLIGHTS METRIC BAR -->
+        <div class="hero-stats-bar">
+          <div class="hero-stat-card">
+            <span class="stat-num">₹14,999</span>
+            <span class="stat-desc">Base Package / Month</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">8 Posts</span>
+            <span class="stat-desc">Designed Static Posts</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">4 Reels</span>
+            <span class="stat-desc">Scripted & Edited</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">Full Meta</span>
+            <span class="stat-desc">Ads Setup & Strategy</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- DELIVERABLE MODULES (2x2 GRID) -->
+      <div class="card-grid-2col">
+        
+        <!-- Module 1: Content Creation -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9"/>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                </svg>
+              </div>
+              <h3 class="card-title">1. Content Creation & Scripting</h3>
+            </div>
+            <span class="card-badge">Production</span>
+          </div>
+          <ul class="deliverable-list">
+            <li>8 professionally designed static posts tailored to brand guidelines.</li>
+            <li>4 professionally edited reels with transitions and typography.</li>
+            <li>Professional reel scripting crafted for maximum viewer retention.</li>
+            <li>High-converting captions and research-backed hashtag sets.</li>
+            <li>Monthly content strategy, visual moodboards and planning.</li>
+          </ul>
+        </div>
+
+        <!-- Module 2: Festival & Content Calendar -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                  <line x1="16" y1="2" x2="16" y2="6"/>
+                  <line x1="8" y1="2" x2="8" y2="6"/>
+                  <line x1="3" y1="10" x2="21" y2="10"/>
+                </svg>
+              </div>
+              <h3 class="card-title">2. Festival & Content Calendar</h3>
+            </div>
+            <span class="card-badge">Strategy</span>
+          </div>
+          <ul class="deliverable-list">
+            <li>Comprehensive monthly festival and cultural occasion calendar.</li>
+            <li>Automated content scheduling and optimal time publishing.</li>
+            <li>Brand-relevant topical campaigns and audience engagement hooks.</li>
+            <li>Important dates, milestone celebrations and industry occasions.</li>
+            <li>Advance editorial preview for client feedback and approval.</li>
+          </ul>
+        </div>
+
+        <!-- Module 3: Social Media Management -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="18" cy="5" r="3"/>
+                  <circle cx="6" cy="12" r="3"/>
+                  <circle cx="18" cy="19" r="3"/>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                </svg>
+              </div>
+              <h3 class="card-title">3. Social Media Management</h3>
+            </div>
+            <span class="card-badge">Operations</span>
+          </div>
+          <ul class="deliverable-list">
+            <li>End-to-end Instagram and Facebook professional account management.</li>
+            <li>Meta Business Suite configuration, asset linking and oversight.</li>
+            <li>Post and reel queue management with zero delayed releases.</li>
+            <li>Account activity, engagement velocity and profile monitoring.</li>
+            <li>Bio optimization, story highlights curation and feed aesthetics.</li>
+          </ul>
+        </div>
+
+        <!-- Module 4: Meta Ads Management -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <circle cx="12" cy="12" r="6"/>
+                  <circle cx="12" cy="12" r="2"/>
+                </svg>
+              </div>
+              <h3 class="card-title">4. Meta Ads Management</h3>
+            </div>
+            <span class="card-badge">Acquisition</span>
+          </div>
+          <ul class="deliverable-list">
+            <li>Meta Ads Manager account setup, pixel check and custom event verification.</li>
+            <li>Targeted campaign creation (Lead Generation, Traffic, Engagement).</li>
+            <li>Granular demographic, interest, and geographic audience targeting.</li>
+            <li>Continuous bid management, frequency capping and ad budget optimization.</li>
+            <li>A/B creative testing to maximize return on advertising spend (ROAS).</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Module 5: Reporting (Full Width Card) -->
+      <div class="card-deliverable-full">
+        <div class="card-header-row">
+          <div class="card-title-group">
+            <div class="card-icon-box">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+                <line x1="6" y1="20" x2="6" y2="14"/>
+              </svg>
+            </div>
+            <h3 class="card-title">5. Reporting, Analytics & Strategic Insights</h3>
+          </div>
+          <span class="card-badge">Transparency</span>
+        </div>
+        <div class="features-row">
+          <div class="feature-item">
+            <span class="feature-item-title">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Monthly Performance Report
+            </span>
+            <p class="feature-item-desc">Comprehensive monthly review covering follower velocity, post interactions, and milestone completion.</p>
+          </div>
+          <div class="feature-item">
+            <span class="feature-item-title">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Reach & Engagement Insights
+            </span>
+            <p class="feature-item-desc">Granular breakdown of organic reach, impression counts, audience demographics, and top content assets.</p>
+          </div>
+          <div class="feature-item">
+            <span class="feature-item-title">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Advertising Campaign Analysis
+            </span>
+            <p class="feature-item-desc">Transparent ROAS calculation, cost-per-lead / cost-per-click audit, and actionable next-month optimizations.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CREATIVE STANDARDS BANNER -->
+      <div class="standards-banner">
+        <div class="standard-col">
+          <span class="standard-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+            Brand Consistency
+          </span>
+          <p class="standard-desc">Custom typography, approved palettes, and coherent brand voice across all feed assets.</p>
+        </div>
+        <div class="standard-col">
+          <span class="standard-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            High-Resolution Exports
+          </span>
+          <p class="standard-desc">All static posts and reels formatted and rendered specifically for Instagram & Facebook algorithms.</p>
+        </div>
+        <div class="standard-col">
+          <span class="standard-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Approval Workflow
+          </span>
+          <p class="standard-desc">Every piece of creative is pre-shared for client review prior to scheduled public release.</p>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 1 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency & Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 01 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 2: PRICING, META AD SPEND & COMMERCIAL TERMS
+       ========================================================================= -->
+  <section class="page" id="page-2">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashP2)" />
+              <defs>
+                <linearGradient id="swbSlashP2" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">COMMERCIAL TERMS</span>
+          <span class="meta-pill active">DIRECT BILLING</span>
+        </div>
+      </header>
+
+      <!-- SECTION TITLE -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Commercial Investment
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Pricing & Billing.</span>
+          <span class="line-2">Transparent milestone billing.</span>
+        </div>
+
+        <p class="section-summary">
+          Simple, milestone-tied agency management billing paired with direct-to-platform advertising spend for complete financial clarity.
+        </p>
+      </div>
+
+      <!-- PRICING & BILLING TABLE -->
+      <div class="pricing-table-container">
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th>Engagement Plan</th>
+              <th>Billing Terms</th>
+              <th>Investment</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlighted">
+              <td>
+                <div class="plan-name">
+                  Monthly Plan
+                  <span class="tier-badge">Standard</span>
+                </div>
+                <div class="plan-desc">Flexible month-to-month service engagement with zero lock-in</div>
+              </td>
+              <td>Billed monthly in advance</td>
+              <td class="plan-price">₹14,999</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="plan-name">Annual Contract (Monthly Billing)</div>
+                <div class="plan-desc">12-month dedicated service commitment with predictable monthly cashflow</div>
+              </td>
+              <td>12 monthly invoices</td>
+              <td class="plan-price">₹14,999<span style="font-size:11px; font-weight:500; color:var(--swb-muted);">/month</span></td>
+            </tr>
+            <tr>
+              <td>
+                <div class="plan-name">Annual Advance Payment</div>
+                <div class="plan-desc">Full year prepaid in advance with prioritized creative turnaround</div>
+              </td>
+              <td>One-time upfront annual invoice</td>
+              <td class="plan-price">₹1,79,988<span style="font-size:11px; font-weight:500; color:var(--swb-muted);">/year</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- META ADVERTISING BUDGET (SEPARATE POLICY) -->
+      <div class="ad-budget-callout">
+        <div class="ad-budget-header">
+          <div class="ad-budget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" y1="16" x2="12" y2="12"/>
+              <line x1="12" y1="8" x2="12.01" y2="8"/>
+            </svg>
+            Meta Advertising Budget (Separate)
+          </div>
+          <span class="ad-budget-tag">Direct Payment to Meta</span>
+        </div>
+
+        <div class="ad-budget-intro">
+          Advertising spend is not included in the package price.
+        </div>
+
+        <div class="ad-budget-grid">
+          <div class="ad-budget-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>The client can select their preferred advertising budget.</span>
+          </div>
+          <div class="ad-budget-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Advertising budget is paid directly by the client to Meta.</span>
+          </div>
+          <div class="ad-budget-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Meta advertising charges are separate from our management fees.</span>
+          </div>
+          <div class="ad-budget-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Campaign reach and results depend on the selected budget, audience and market conditions.</span>
+          </div>
+        </div>
+
+        <div class="ad-formula-banner">
+          <span class="ad-formula-label">Total Monthly Payment =</span>
+          <span class="ad-formula-text">₹14,999 Service Fee + Client-Selected Meta Advertising Budget + Applicable Taxes.</span>
+        </div>
+      </div>
+
+      <!-- ONBOARDING & KICKOFF 4-STEP -->
+      <div class="workflow-section">
+        <div class="workflow-header">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+          Sprint Execution & Onboarding Workflow
+        </div>
+        <div class="workflow-grid" style="grid-template-columns: repeat(4, 1fr);">
+          <div class="workflow-card">
+            <div class="workflow-step-num">STEP 01</div>
+            <div class="workflow-step-title">Intake & Setup</div>
+            <div class="workflow-step-desc">Meta Business Suite partner access, logo assets, brand guidelines intake.</div>
+          </div>
+          <div class="workflow-card">
+            <div class="workflow-step-num">STEP 02</div>
+            <div class="workflow-step-title">Strategy & Scripts</div>
+            <div class="workflow-step-desc">Content calendar curation, reel scripts drafting, and audience persona mapping.</div>
+          </div>
+          <div class="workflow-card">
+            <div class="workflow-step-num">STEP 03</div>
+            <div class="workflow-step-title">Creative Build</div>
+            <div class="workflow-step-desc">Static post design, reel motion editing, caption copywriting, client review.</div>
+          </div>
+          <div class="workflow-card">
+            <div class="workflow-step-num">STEP 04</div>
+            <div class="workflow-step-title">Launch & Scale</div>
+            <div class="workflow-step-desc">Scheduled publishing, live Meta ad optimization, and monthly performance reports.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GOVERNANCE & REVISION STANDARDS -->
+      <div class="governance-card">
+        <div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase;">Creative Revisions:</span>
+          <p style="font-size:9.5px; color:var(--swb-charcoal); line-height:1.3; margin-top:1px;">Includes up to 2 rounds of design revisions on static posts and video reels prior to publishing.</p>
+        </div>
+        <div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase;">Asset Ownership:</span>
+          <p style="font-size:9.5px; color:var(--swb-charcoal); line-height:1.3; margin-top:1px;">100% ownership of final creative assets transferred to client upon milestone settlement.</p>
+        </div>
+        <div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase;">No Long-Term Lock-in:</span>
+          <p style="font-size:9.5px; color:var(--swb-charcoal); line-height:1.3; margin-top:1px;">Monthly plans can be adjusted or paused with 14 days notice prior to the next billing cycle.</p>
+        </div>
+      </div>
+
+      <!-- DIRECT INQUIRIES & AUTHORIZATION -->
+      <div class="contact-auth-grid">
+        <div class="contact-card">
+          <div class="contact-title">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Direct Studio Inquiries
+          </div>
+          <div class="contact-details-grid">
+            <div class="contact-row">
+              <div class="contact-icon-pill call"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div><span style="font-size:8px; color:var(--swb-muted);">CALL:</span> <span class="contact-val">+91 77568 98550</span></div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon-pill wa"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+              <div><span style="font-size:8px; color:var(--swb-muted);">WHATSAPP:</span> <span class="contact-val">+91 75886 66776</span></div>
+            </div>
+            <div class="contact-row" style="grid-column: span 2;">
+              <span style="font-size:8.5px; color:var(--swb-charcoal);"><strong style="color:var(--swb-ink);">EMAIL:</strong> sowebuild.in@gmail.com · <strong style="color:var(--swb-ink);">WEB:</strong> sowebuild.in</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-card">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div class="auth-header">Client Authorization</div>
+            <span style="font-family:var(--font-mono); font-size:7.5px; color:var(--swb-muted);">CONFIRM TO KICKOFF</span>
+          </div>
+          <div class="auth-sub">Sign or reply with confirmation to initiate monthly onboarding.</div>
+          <div class="auth-lines">
+            <div class="auth-field">
+              <div class="auth-field-space"></div>
+              <span class="auth-field-label">AUTHORIZED SIGNATURE</span>
+            </div>
+            <div class="auth-field">
+              <div class="auth-field-space"></div>
+              <span class="auth-field-label">DATE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 2 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 02 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

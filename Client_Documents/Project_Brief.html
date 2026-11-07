@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Project Discovery Brief</title>
+  <link rel="stylesheet" href="../pdf-templates/styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 11mm 14mm 9mm 14mm !important;
+    }
+    .page-content-wrapper {
+      gap: 9.5px;
+    }
+    .header-bar {
+      padding-bottom: 3.5mm !important;
+      margin-bottom: 2px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 3.5mm !important;
+    }
+    .hero-section {
+      margin-bottom: 2px !important;
+    }
+    .two-line-headline {
+      margin-bottom: 3px !important;
+    }
+    .two-line-headline .line-1 {
+      font-size: 22px !important;
+    }
+    .two-line-headline .line-2 {
+      font-size: 25px !important;
+    }
+    .section-summary {
+      font-size: 11.5px !important;
+      margin-bottom: 6px !important;
+      line-height: 1.45 !important;
+    }
+
+    /* Brief Card Styling */
+    .brief-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+      box-shadow: var(--shadow-subtle);
+      position: relative;
+    }
+    .brief-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .brief-card-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .brief-card-badge {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      background: var(--swb-lavender-mist);
+      padding: 2px 7px;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* Form Fields */
+    .fields-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 14px;
+    }
+    .fields-3col {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 6px 12px;
+    }
+    .field-item {
+      display: flex;
+      flex-direction: column;
+      border-bottom: 1px solid var(--swb-hairline);
+      padding-bottom: 2px;
+    }
+    .field-label {
+      font-family: var(--font-mono);
+      font-size: 7.8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1px;
+    }
+    .field-value-placeholder {
+      font-size: 10.2px;
+      color: var(--swb-muted);
+      height: 15px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .field-textarea-placeholder {
+      font-size: 10px;
+      color: var(--swb-muted);
+      min-height: 22px;
+      line-height: 1.38;
+      border-bottom: 1px dashed var(--swb-hairline);
+      margin-bottom: 3px;
+    }
+
+    /* Feature selection grid */
+    .scope-disciplines-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .discipline-box {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 8px;
+      padding: 7px 10px;
+    }
+    .discipline-title {
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10.2px;
+      color: var(--swb-ink);
+      font-weight: 500;
+      margin-bottom: 3px;
+    }
+    .check-square {
+      width: 11px;
+      height: 11px;
+      border: 1.5px solid var(--swb-royal-violet);
+      border-radius: 2.5px;
+      background: var(--swb-lavender-mist);
+      flex-shrink: 0;
+    }
+
+    /* Standards Banner */
+    .standards-banner {
+      background: linear-gradient(135deg, rgba(124, 58, 237, 0.05) 0%, rgba(147, 51, 234, 0.03) 100%);
+      border: 1px solid rgba(124, 58, 237, 0.2);
+      border-radius: 9px;
+      padding: 8px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .standards-pill {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      background: var(--swb-white);
+      border: 1px solid rgba(124, 58, 237, 0.2);
+      padding: 2.5px 8px;
+      border-radius: 9999px;
+      text-transform: uppercase;
+    }
+
+    /* Roadmap grid */
+    .steps-3col {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+    }
+    .step-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 8px;
+      padding: 7px 10px;
+    }
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      margin-bottom: 2px;
+    }
+    .step-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      margin-bottom: 3px;
+    }
+    .step-desc {
+      font-size: 10px;
+      color: var(--swb-charcoal);
+      line-height: 1.38;
+    }
+
+    /* Authorization card */
+    .auth-box {
+      background: var(--swb-white);
+      border: 1px dashed var(--swb-hairline);
+      border-radius: 9px;
+      padding: 9px 13px;
+    }
+    .auth-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================
+       PAGE 1: DISCOVERY & STRATEGIC FOUNDATIONS
+       ========================================== -->
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="page-content-wrapper">
+      
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box" style="width:30px; height:30px;">
+            <svg viewBox="0 0 40 60" width="18" height="26" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashBrf1)" />
+              <defs>
+                <linearGradient id="swbSlashBrf1" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name" style="font-size:16px;">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline" style="font-size:7.5px;">ENGINEERED FROM ZERO TO PRODUCTION</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill" style="font-size:8.5px; padding:3px 8px;">DOC-SWB-CLT-BRF</span>
+          <span class="meta-pill active" style="font-size:8.5px; padding:3px 8px;">DISCOVERY SPECIFICATION</span>
+        </div>
+      </header>
+
+      <!-- HERO INTRO -->
+      <div class="hero-section">
+        <div class="eyebrow" style="font-size:8.5px; padding:2px 8px; margin-bottom:4px;">
+          <span class="eyebrow-dot" style="width:5px; height:5px;"></span>
+          PROJECT DISCOVERY & INTAKE
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Project Discovery Brief.</span>
+          <span class="line-2">Define requirements, user journeys & technical constraints.</span>
+        </div>
+
+        <p class="section-summary">
+          This discovery specification structures your business objectives, user journeys, technical constraints, and aesthetic benchmarks before engineering kickoff. Precise input ensures rapid prototype delivery with zero architectural misalignment.
+        </p>
+      </div>
+
+      <!-- CARD 1: CLIENT & STAKEHOLDER PROFILE -->
+      <div class="brief-card">
+        <div class="brief-card-header">
+          <div class="brief-card-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            1. Client & Stakeholder Information
+          </div>
+          <span class="brief-card-badge">ORGANIZATION DATA</span>
+        </div>
+        <div class="fields-3col">
+          <div class="field-item">
+            <span class="field-label">Company / Brand Name</span>
+            <span class="field-value-placeholder">[e.g. Acme Corporation Pvt Ltd]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Primary Stakeholder & Title</span>
+            <span class="field-value-placeholder">[e.g. John Doe, Founder / Managing Director]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Direct Phone & WhatsApp</span>
+            <span class="field-value-placeholder">[e.g. +91 98765 43210]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Official Work Email</span>
+            <span class="field-value-placeholder">[e.g. founder@acmecorp.in]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Current Domain / Website</span>
+            <span class="field-value-placeholder">[e.g. https://acmecorp.in or Greenfield]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Industry & Target Market</span>
+            <span class="field-value-placeholder">[e.g. B2B SaaS, HealthTech, Luxury DTC]</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2: BUSINESS VISION & CORE PROBLEM ARCHITECTURE -->
+      <div class="brief-card">
+        <div class="brief-card-header">
+          <div class="brief-card-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+            2. Executive Vision & Problem Architecture
+          </div>
+          <span class="brief-card-badge">CORE OBJECTIVES</span>
+        </div>
+        <div>
+          <span class="field-label">Primary Business Objective (What is the single most important goal this initiative must achieve?):</span>
+          <div class="field-textarea-placeholder">[e.g. Replace our fragmented manual order booking with an automated web portal integrated with WhatsApp and Razorpay, or scale inbound qualified client inquiries from 10 to 60 per month through optimized landing page and paid Meta campaigns...]</div>
+        </div>
+        <div>
+          <span class="field-label">Current Operational Bottlenecks & Failure Points (Where is manual friction or revenue loss occurring?):</span>
+          <div class="field-textarea-placeholder">[e.g. Leads slipping through unmonitored WhatsApp chats; outdated WordPress theme failing mobile responsiveness and loading slower than 4 seconds; lack of centralized client analytics...]</div>
+        </div>
+        <div style="margin-bottom: 2px;">
+          <span class="field-label">Measurable Success Metrics & KPIs:</span>
+          <div class="field-textarea-placeholder">[e.g. Target conversion rate: >4.5%; API response latency: <200ms; Meta Ads ROAS target: 3.5x; Zero manual data entry between WhatsApp and CRM...]</div>
+        </div>
+      </div>
+
+      <!-- CARD 3: TARGET AUDIENCE & USER PERSONAS -->
+      <div class="brief-card">
+        <div class="brief-card-header">
+          <div class="brief-card-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            3. Target Audience & User Journey Architecture
+          </div>
+          <span class="brief-card-badge">USER BEHAVIOR</span>
+        </div>
+        <div class="fields-2col">
+          <div class="field-item">
+            <span class="field-label">Primary End-User Persona</span>
+            <span class="field-value-placeholder">[e.g. Urban professionals aged 25-45 seeking luxury home styling]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Internal Operators & Stakeholders</span>
+            <span class="field-value-placeholder">[e.g. 3 sales executives reviewing WhatsApp leads via Admin Dashboard]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Primary Inbound Discovery Channel</span>
+            <span class="field-value-placeholder">[e.g. Instagram Reels, Meta Ads, Organic Google Search, Direct Referral]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Primary Call to Action (Conversion Event)</span>
+            <span class="field-value-placeholder">[e.g. Book Discovery Call, WhatsApp Instant Chat, Complete Checkout]</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 4: AESTHETIC DIRECTION & BENCHMARK REFERENCES -->
+      <div class="brief-card">
+        <div class="brief-card-header">
+          <div class="brief-card-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/></svg>
+            4. Aesthetic Identity & Benchmark References
+          </div>
+          <span class="brief-card-badge">DESIGN MOOD</span>
+        </div>
+        <div class="fields-2col">
+          <div class="field-item">
+            <span class="field-label">Benchmark Website / App #1 (What do you like?)</span>
+            <span class="field-value-placeholder">[e.g. linear.app: High-speed micro-interactions and dark sleek UI]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Benchmark Website / App #2 (What do you like?)</span>
+            <span class="field-value-placeholder">[e.g. stripe.com: Editorial typography and high-trust documentation]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Desired Visual Tone & Brand Mood</span>
+            <span class="field-value-placeholder">[e.g. Modern Minimalist, High-Tech Dark, Warm Editorial, Bold DTC]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Existing Creative Assets Status</span>
+            <span class="field-value-placeholder">[e.g. SVG Logo and Brand Guidelines ready; Studio to shoot reels and photos]</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUALITY STANDARDS BANNER -->
+      <div class="standards-banner">
+        <div>
+          <div style="font-size:9.5px; font-weight:700; color:var(--swb-ink);">SoWeBuild Engineering Discovery Protocol</div>
+          <div style="font-size:8.2px; color:var(--swb-muted); margin-top:1px;">Every project is engineered with modular architecture, strict type-safety, responsive design, and 100% intellectual property ownership.</div>
+        </div>
+        <span class="standards-pill">PRODUCTION GRADE</span>
+      </div>
+
+      <!-- RUNNING FOOTER -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand" style="font-size:9.5px;">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline" style="font-size:8px;">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline" style="font-size:8px;">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num" style="font-size:8px; padding:2px 6px;">PAGE 01 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PAGE 2: SCOPE SPECIFICATION & AUTHORIZATION
+       ========================================== -->
+  <section class="page" id="page-2">
+    <div class="bg-ambient-glow"></div>
+    <div class="page-content-wrapper">
+      
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box" style="width:30px; height:30px;">
+            <svg viewBox="0 0 40 60" width="18" height="26" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashBrf2)" />
+              <defs>
+                <linearGradient id="swbSlashBrf2" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name" style="font-size:16px;">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline" style="font-size:7.5px;">ENGINEERED FROM ZERO TO PRODUCTION</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill" style="font-size:8.5px; padding:3px 8px;">SCOPE SPECIFICATION</span>
+          <span class="meta-pill active" style="font-size:8.5px; padding:3px 8px;">ENGINEERING BLUEPRINT</span>
+        </div>
+      </header>
+
+      <!-- HERO SUBHEAD -->
+      <div class="hero-section">
+        <div class="eyebrow" style="font-size:8.5px; padding:2px 8px; margin-bottom:4px;">
+          <span class="eyebrow-dot" style="width:5px; height:5px;"></span>
+          FUNCTIONAL MODULES & TECHNICAL CONSTRAINTS
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Functional Scope & Boundaries.</span>
+          <span class="line-2">Eliminating ambiguity across development sprints.</span>
+        </div>
+
+        <p class="section-summary">
+          Select all applicable capabilities required for your project. This checklist establishes the technical scope boundaries referenced in the formal commercial quotation and execution sprints.
+        </p>
+      </div>
+
+      <!-- CARD 5: DISCIPLINE FEATURE CHECKLIST -->
+      <div class="brief-card">
+        <div class="brief-card-header">
+          <div class="brief-card-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            5. Required Deliverables & Capability Matrix (Mark all that apply)
+          </div>
+          <span class="brief-card-badge">DISCIPLINE MATRIX</span>
+        </div>
+        <div class="scope-disciplines-grid">
+          <!-- Web Discipline -->
+          <div class="discipline-box">
+            <div class="discipline-title">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              Website & Landing Pages
+            </div>
+            <div class="check-item"><div class="check-square"></div><span>Custom Responsive UI/UX (Mobile & Desktop)</span></div>
+            <div class="check-item"><div class="check-square"></div><span>High-Converting Landing Page with WhatsApp CTA</span></div>
+            <div class="check-item"><div class="check-square"></div><span>On-Page SEO, Meta Titles & Google Search Console</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Content Management System (CMS) / Blog Setup</span></div>
+          </div>
+          <!-- Software Discipline -->
+          <div class="discipline-box">
+            <div class="discipline-title">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Software & Cloud Systems
+            </div>
+            <div class="check-item"><div class="check-square"></div><span>Secure User Authentication (JWT, OAuth & RBAC)</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Admin Operations Portal & Data Dashboards</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Payment Gateway Integration (Razorpay, Stripe)</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Containerized Deployment (Docker, CI/CD Pipelines)</span></div>
+          </div>
+          <!-- AI & Automation Discipline -->
+          <div class="discipline-box">
+            <div class="discipline-title">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              AI Automation & Workflows
+            </div>
+            <div class="check-item"><div class="check-square"></div><span>WhatsApp & Telegram Business Chatbot Assistant</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Custom LLM AI Agent with Vector Knowledge Base</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Automated CRM Sync (Zoho, HubSpot, Notion)</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Webhook Orchestration & Data Pipeline Automation</span></div>
+          </div>
+          <!-- Social & Growth Discipline -->
+          <div class="discipline-box">
+            <div class="discipline-title">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+              Social Media & Meta Ads
+            </div>
+            <div class="check-item"><div class="check-square"></div><span>Standard Social Media Management (8 Posts, 4 Reels)</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Premium Social Media Management (3h DOP Shoot, 6 Reels)</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Meta Ads Campaign Setup, Pixel & Conversion Tracking</span></div>
+            <div class="check-item"><div class="check-square"></div><span>Monthly Analytics Report, ROAS & Funnel Audits</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 6: TECHNICAL CONSTRAINTS & INTEGRATIONS -->
+      <div class="brief-card">
+        <div class="brief-card-header">
+          <div class="brief-card-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+            6. Technical Constraints, Integrations & Compliance
+          </div>
+          <span class="brief-card-badge">INFRASTRUCTURE</span>
+        </div>
+        <div class="fields-2col">
+          <div class="field-item">
+            <span class="field-label">Preferred Cloud Hosting / Server Infrastructure</span>
+            <span class="field-value-placeholder">[e.g. AWS, Vercel, Supabase, Railway, Hostinger, or Studio Choice]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Third-Party APIs & External Integrations</span>
+            <span class="field-value-placeholder">[e.g. Razorpay, WhatsApp Cloud API, SendGrid, Shiprocket]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Security & Data Privacy Requirements</span>
+            <span class="field-value-placeholder">[e.g. End-to-end SSL, JWT auth, automated daily database backups]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Legacy Data Migration / Existing Database</span>
+            <span class="field-value-placeholder">[e.g. Migrate 1,500 customer records from Excel/SQL or Clean Greenfield]</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 7: TIMELINE, MILESTONES & BUDGET RANGE -->
+      <div class="brief-card">
+        <div class="brief-card-header">
+          <div class="brief-card-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            7. Delivery Timeline & Commercial Parameters
+          </div>
+          <span class="brief-card-badge">DELIVERY TARGETS</span>
+        </div>
+        <div class="fields-2col">
+          <div class="field-item">
+            <span class="field-label">Target Production Launch Date / Hard Deadlines</span>
+            <span class="field-value-placeholder">[e.g. Live in 3 weeks, Investor Demo on 15th December, Product Launch]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Stakeholder Review & Feedback Turnaround SLA</span>
+            <span class="field-value-placeholder">[Standard 48 to 72 business hours review on staging demos]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">Target Investment Allocation Range</span>
+            <span class="field-value-placeholder">[e.g. ₹25,000 - ₹50,000 / ₹50,000 - ₹1,50,000 / Custom Quote]</span>
+          </div>
+          <div class="field-item">
+            <span class="field-label">MVP (Phase 1) vs Future Enhancements (Phase 2)</span>
+            <span class="field-value-placeholder">[Prioritize core conversion flows for immediate launch velocity]</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 8: NEXT STEPS ONBOARDING PROTOCOL -->
+      <div class="brief-card">
+        <div class="brief-card-header">
+          <div class="brief-card-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            8. Discovery to Production Velocity Protocol
+          </div>
+          <span class="brief-card-badge">NEXT 72 HOURS</span>
+        </div>
+        <div class="steps-3col">
+          <div class="step-card">
+            <div class="step-num">STAGE 01 · 24 HOURS</div>
+            <div class="step-title">Scope Ingestion & Audit</div>
+            <div class="step-desc">Om Thakur audits business workflows, API requirements, and target timeline to build technical architecture.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">STAGE 02 · 48 HOURS</div>
+            <div class="step-title">Blueprint & Commercials</div>
+            <div class="step-desc">Delivery of itemized milestone quotation, database schema plan, and sprint deliverable schedule.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">STAGE 03 · 72 HOURS</div>
+            <div class="step-title">Sprint Kickoff & Staging</div>
+            <div class="step-desc">Protected Git repo setup, dedicated WhatsApp channel launch, and Week 01 core sprint begins.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 9: NEXT STEPS & SIGN-OFF -->
+      <div class="auth-box">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:5px;">
+          <div>
+            <div style="font-size:9.5px; font-weight:700; color:var(--swb-ink);">Discovery Brief Sign-Off & Review Authorization</div>
+            <div style="font-size:8px; color:var(--swb-muted);">Submission authorizes SoWeBuild to initiate architecture scoping and prepare the sprint proposal.</div>
+          </div>
+          <span class="brief-card-badge">MUTUAL CONFIRMATION</span>
+        </div>
+        <div class="auth-grid">
+          <div>
+            <div style="font-family:var(--font-mono); font-size:7px; font-weight:700; color:var(--swb-royal-violet); margin-bottom:2px;">SUBMITTED & AUTHORIZED BY (CLIENT):</div>
+            <div style="font-size:9.5px; font-weight:700; color:var(--swb-ink);">[Client Authorized Representative]</div>
+            <div style="border-bottom:1px solid var(--swb-hairline); height:11px; margin-bottom:2px;"></div>
+            <div style="font-family:var(--font-mono); font-size:7px; color:var(--swb-muted);">Signature & Date</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-mono); font-size:7px; font-weight:700; color:var(--swb-royal-violet); margin-bottom:2px;">REVIEWED & ACCEPTED BY (SOWEBUILD):</div>
+            <div style="font-size:9.5px; font-weight:700; color:var(--swb-ink);">Om Thakur (Lead Software Engineer & Founder)</div>
+            <div style="border-bottom:1px solid var(--swb-hairline); height:11px; margin-bottom:2px;"></div>
+            <div style="font-family:var(--font-mono); font-size:7px; color:var(--swb-muted);">Proposal & Sprint Architecture Scheduling</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand" style="font-size:9.5px;">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline" style="font-size:8px;">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline" style="font-size:8px;">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num" style="font-size:8px; padding:2px 6px;">PAGE 02 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

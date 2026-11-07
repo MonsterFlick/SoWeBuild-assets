@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Client Project Proposal Template</title>
+  <link rel="stylesheet" href="../pdf-templates/styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 11mm 14mm 9mm 14mm !important;
+    }
+    .page-content-wrapper {
+      gap: 9.5px;
+    }
+    .header-bar {
+      padding-bottom: 3.5mm !important;
+      margin-bottom: 2px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 3.5mm !important;
+    }
+    .hero-section {
+      margin-bottom: 2px !important;
+    }
+    .two-line-headline {
+      margin-bottom: 4px !important;
+    }
+    .two-line-headline .line-1 {
+      font-size: 22px !important;
+    }
+    .two-line-headline .line-2 {
+      font-size: 25px !important;
+    }
+    .section-summary {
+      font-size: 11.5px !important;
+      margin-bottom: 7px !important;
+      line-height: 1.45 !important;
+    }
+
+    /* Client Metadata Bar */
+    .meta-box-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .meta-box-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 9px;
+      padding: 7px 10px;
+      display: flex;
+      flex-direction: column;
+    }
+    .meta-box-label {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      font-weight: 700;
+      color: var(--swb-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 2px;
+    }
+    .meta-box-val {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      line-height: 1.25;
+    }
+
+    /* Objectives card */
+    .objectives-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+      margin-bottom: 4px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .objectives-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 5px;
+    }
+    .obj-item-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      margin-bottom: 2px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .obj-item-desc {
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.42;
+    }
+
+    /* 3 Phase Cards */
+    .prp-grid-3col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .prp-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 12px;
+    }
+    .prp-step-num {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      letter-spacing: 0.06em;
+      margin-bottom: 2px;
+    }
+    .prp-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      margin-bottom: 5px;
+    }
+    .prp-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 3.5px;
+    }
+    .prp-list li {
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.4;
+      display: flex;
+      align-items: flex-start;
+      gap: 5px;
+    }
+    .prp-list li::before {
+      content: "";
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--swb-royal-violet);
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+
+    /* Tech Stack Banner */
+    .tech-arch-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 8px 12px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .tech-arch-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .tech-arch-label {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .tech-arch-val {
+      font-size: 10.5px;
+      color: var(--swb-charcoal);
+      line-height: 1.35;
+    }
+
+    /* Page 2 Styles */
+    .pricing-table-container {
+      margin-bottom: 6px;
+    }
+    .pricing-table th {
+      padding: 7px 12px;
+      font-size: 8.5px;
+    }
+    .pricing-table td {
+      padding: 8.5px 12px;
+      font-size: 11px;
+    }
+
+    .total-invest-card {
+      background: var(--swb-lavender-mist);
+      border: 1.5px solid rgba(124, 58, 237, 0.35);
+      border-radius: 9px;
+      padding: 8px 12px;
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .total-invest-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+    .total-invest-val {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+    }
+
+    .governance-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px 16px;
+      margin-bottom: 6px;
+    }
+    .gov-item {
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.42;
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+    .gov-item svg {
+      color: var(--swb-royal-violet);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .dual-auth-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 4px;
+    }
+    .dual-auth-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .dual-auth-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .auth-entity-box {
+      display: flex;
+      flex-direction: column;
+    }
+    .auth-entity-title {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 3px;
+    }
+    .auth-name {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+    .auth-line {
+      height: 22px;
+      border-bottom: 1px solid var(--swb-hairline);
+      margin-bottom: 3px;
+    }
+    .auth-footnote {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      color: var(--swb-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: PROPOSAL OVERVIEW, OBJECTIVES & SCOPE ARCHITECTURE
+       ========================================================================= -->
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashPrp1)" />
+              <defs>
+                <linearGradient id="swbSlashPrp1" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-PRP-2026</span>
+          <span class="meta-pill active">OFFICIAL PROPOSAL</span>
+        </div>
+      </header>
+
+      <!-- PROPOSAL METADATA BAR -->
+      <div class="meta-box-grid">
+        <div class="meta-box-card">
+          <span class="meta-box-label">PREPARED FOR</span>
+          <span class="meta-box-val">[Client Company / Name]</span>
+        </div>
+        <div class="meta-box-card">
+          <span class="meta-box-label">PROJECT TITLE</span>
+          <span class="meta-box-val">[Digital Product & Engineering]</span>
+        </div>
+        <div class="meta-box-card">
+          <span class="meta-box-label">DATE OF ISSUE</span>
+          <span class="meta-box-val">[Proposal Issue Date]</span>
+        </div>
+        <div class="meta-box-card">
+          <span class="meta-box-label">LEAD ARCHITECT</span>
+          <span class="meta-box-val">Om Thakur (SoWeBuild)</span>
+        </div>
+      </div>
+
+      <!-- HERO INTRO -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Engineering & Commercial Proposal
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Project Execution Proposal.</span>
+          <span class="line-2">& Structured Milestone Roadmap.</span>
+        </div>
+
+        <p class="section-summary">
+          This document establishes the technical blueprint, phased delivery architecture, milestone schedule, and commercial terms designed to engineer your digital platform from concept to production.
+        </p>
+      </div>
+
+      <!-- EXECUTIVE SUMMARY & OBJECTIVES CARD -->
+      <div class="objectives-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+          <span style="font-family:var(--font-mono); font-size:8.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase; letter-spacing:0.08em; display:flex; align-items:center; gap:5px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+            Executive Summary & Strategic Objectives
+          </span>
+          <span class="tier-badge" style="font-size:7.5px;">Strategic Alignment</span>
+        </div>
+        <div class="objectives-grid">
+          <div>
+            <div class="obj-item-title">1. Business Challenge</div>
+            <p class="obj-item-desc">Overcoming manual bottlenecks, legacy software friction, and suboptimal conversion channels with modern systems.</p>
+          </div>
+          <div>
+            <div class="obj-item-title">2. Engineered Solution</div>
+            <p class="obj-item-desc">Bespoke digital architecture engineered for lightning load speed, mobile fluidity, and automated operational workflows.</p>
+          </div>
+          <div>
+            <div class="obj-item-title">3. Measurable Outcome</div>
+            <p class="obj-item-desc">Maximized operational throughput, higher enquiry conversions, 100% intellectual property ownership, and zero agency lock-in.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-PHASE EXECUTION ARCHITECTURE -->
+      <div style="font-family:var(--font-mono); font-size:9px; font-weight:700; text-transform:uppercase; color:var(--swb-royal-violet); margin-bottom:4px; letter-spacing:0.08em; display:flex; align-items:center; gap:5px;">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        Phased Execution Architecture
+      </div>
+      <div class="prp-grid-3col">
+        <div class="prp-card">
+          <div class="prp-step-num">PHASE 01 · SPRINT 1</div>
+          <div class="prp-title">Discovery & System Design</div>
+          <ul class="prp-list">
+            <li>User journey mapping and requirements blueprint.</li>
+            <li>Database schema modeling & entity relationships.</li>
+            <li>Interactive Figma high-fidelity UI prototypes.</li>
+            <li>API integration endpoints specification.</li>
+            <li>Staging infrastructure and Git repository setup.</li>
+          </ul>
+        </div>
+        <div class="prp-card">
+          <div class="prp-step-num">PHASE 02 · SPRINT 2-3</div>
+          <div class="prp-title">Core Engineering & Build</div>
+          <ul class="prp-list">
+            <li>Modern frontend build (React / Next.js / Tailwind).</li>
+            <li>Secure backend API development & database indexing.</li>
+            <li>Third-party webhook routing & payment gateways.</li>
+            <li>Automated test suites & continuous integration.</li>
+            <li>Bi-weekly client staging review sessions.</li>
+          </ul>
+        </div>
+        <div class="prp-card">
+          <div class="prp-step-num">PHASE 03 · SPRINT 4</div>
+          <div class="prp-title">Testing, Deploy & Handover</div>
+          <ul class="prp-list">
+            <li>Cross-browser QA and security penetration audits.</li>
+            <li>Production cloud cutover with zero downtime.</li>
+            <li>SSL certificates, analytics & Google Console setup.</li>
+            <li>100% source repository transfer & credentials keys.</li>
+            <li>30-day complimentary post-launch warranty.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- TECHNOLOGY STACK & ARCHITECTURE STANDARDS -->
+      <div class="tech-arch-card">
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">FRONTEND ARCHITECTURE</span>
+          <span class="tech-arch-val">React, Next.js, TypeScript, Tailwind CSS, sub-second performance.</span>
+        </div>
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">BACKEND & DATABASE</span>
+          <span class="tech-arch-val">Node.js, Python FastAPI, PostgreSQL, Redis in-memory caching.</span>
+        </div>
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">DEVOPS & CLOUD</span>
+          <span class="tech-arch-val">Docker containerization, GitHub Actions CI/CD, AWS / GCP hosting.</span>
+        </div>
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">SECURITY & ASSURANCE</span>
+          <span class="tech-arch-val">OWASP Top 10 compliance, TLS 1.3 encryption, 30-day warranty SLA.</span>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 1 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency & Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 01 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 2: INVESTMENT, COMMERCIAL TERMS & ACCEPTANCE
+       ========================================================================= -->
+  <section class="page" id="page-2">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashPrp2)" />
+              <defs>
+                <linearGradient id="swbSlashPrp2" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">COMMERCIAL SCHEDULE</span>
+          <span class="meta-pill active">MILESTONE TIED</span>
+        </div>
+      </header>
+
+      <!-- SECTION TITLE -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Commercial Investment
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Milestone Investment Schedule.</span>
+          <span class="line-2">Fixed milestone deliverables, zero surprise costs.</span>
+        </div>
+
+        <p class="section-summary">
+          Predictable, milestone-gated disbursements ensuring absolute transparency and aligning payment releases directly with verified deliverables.
+        </p>
+      </div>
+
+      <!-- COMMERCIAL MILESTONE TABLE -->
+      <div class="pricing-table-container">
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th style="width: 32%;">Project Milestone</th>
+              <th style="width: 44%;">Deliverables & Verification Criteria</th>
+              <th style="width: 12%;">Timeline</th>
+              <th style="width: 12%; text-align: right;">Disbursement</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlighted">
+              <td>
+                <div class="plan-name">
+                  Milestone 1: Architecture
+                  <span class="tier-badge">Advance</span>
+                </div>
+                <div class="plan-desc">40% upon proposal signing & kickoff</div>
+              </td>
+              <td>Technical specification, DB schema, interactive Figma UI prototypes approved.</td>
+              <td>Week 1-2</td>
+              <td class="plan-price" style="text-align: right;">[₹ Amount]</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="plan-name">Milestone 2: Staging Preview</div>
+                <div class="plan-desc">30% upon functional preview delivery</div>
+              </td>
+              <td>Frontend and backend features live on password-protected staging URL for client review.</td>
+              <td>Week 3-5</td>
+              <td class="plan-price" style="text-align: right;">[₹ Amount]</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="plan-name">Milestone 3: Production Launch</div>
+                <div class="plan-desc">30% upon live launch and code transfer</div>
+              </td>
+              <td>Production cloud deployment, SSL, 100% repository transfer & 30-day warranty kickoff.</td>
+              <td>Week 6-8</td>
+              <td class="plan-price" style="text-align: right;">[₹ Amount]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- TOTAL PROPOSED INVESTMENT CALLOUT -->
+      <div class="total-invest-card">
+        <div>
+          <div class="total-invest-label">Total Proposed Project Investment:</div>
+          <div style="font-size:9px; color:var(--swb-muted);">Fixed turnkey commercial scope · Applicable taxes extra</div>
+        </div>
+        <div class="total-invest-val">[₹ Total Fixed Investment]</div>
+      </div>
+
+      <!-- SCOPE GOVERNANCE & INCLUSION POLICY -->
+      <div class="governance-card">
+        <div class="gov-item">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <div><strong>Defined Scope Boundaries:</strong> Inclusions are strictly governed by agreed functional specification. Additional modules are quoted via written Change Order.</div>
+        </div>
+        <div class="gov-item">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <div><strong>100% Client IP Ownership:</strong> Complete source code, deployment scripts, and database credentials become exclusive client property upon final milestone settlement.</div>
+        </div>
+        <div class="gov-item">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <div><strong>Direct 3rd-Party Spend:</strong> Cloud infrastructure (AWS, GCP, Railway), domain, and API token billing are paid directly by client accounts with zero agency markup.</div>
+        </div>
+        <div class="gov-item">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <div><strong>30-Day Launch Warranty:</strong> Includes 30 days of zero-cost bug resolution and technical stabilization covering all custom modules built under this proposal.</div>
+        </div>
+      </div>
+
+      <!-- ACCEPTANCE & DUAL SIGN-OFF BLOCK -->
+      <div class="dual-auth-card">
+        <div class="dual-auth-header">
+          <div>
+            <div style="font-size:11.5px; font-weight:700; color:var(--swb-ink);">Mutual Project Authorization & Acceptance</div>
+            <div style="font-size:9.5px; color:var(--swb-charcoal);">Signing below confirms scope approval, validates the milestone schedule, and authorizes Phase 01 kickoff.</div>
+          </div>
+          <span style="font-family:var(--font-mono); font-size:8px; font-weight:700; color:var(--swb-royal-violet); background:var(--swb-lavender-mist); padding:2px 7px; border-radius:9999px;">VALID FOR 30 DAYS</span>
+        </div>
+        <div class="dual-auth-grid">
+          <div class="auth-entity-box">
+            <span class="auth-entity-title">FOR SOWEBUILD STUDIO:</span>
+            <div class="auth-name">Om Thakur (Lead Software Engineer)</div>
+            <div class="auth-line"></div>
+            <div class="auth-footnote">AUTHORIZED SIGNATURE & DATE</div>
+          </div>
+          <div class="auth-entity-box">
+            <span class="auth-entity-title">FOR CLIENT / COMPANY:</span>
+            <div class="auth-name">[Authorized Representative Name]</div>
+            <div class="auth-line"></div>
+            <div class="auth-footnote">AUTHORIZED SIGNATURE & DATE</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STUDIO INQUIRIES -->
+      <div class="contact-card" style="padding: 7px 11px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; font-size:9.5px;">
+          <div><strong style="color:var(--swb-ink);">Direct Contact:</strong> +91 77568 98550 · +91 75886 66776</div>
+          <div><strong style="color:var(--swb-ink);">Email:</strong> sowebuild.in@gmail.com · <strong style="color:var(--swb-ink);">Web:</strong> sowebuild.in</div>
+          <div style="font-family:var(--font-mono); color:var(--swb-muted); font-size:8.5px;">Mumbai, India</div>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 2 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 02 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

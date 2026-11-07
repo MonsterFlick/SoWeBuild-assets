@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Client Onboarding Guide</title>
+  <link rel="stylesheet" href="../pdf-templates/styles/proposal-base.css">
+  <style>
+    /* Document-specific styling conforming strictly to proposal-base.css standards */
+    .onb-welcome-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 11px;
+      padding: 12px 15px;
+      box-shadow: var(--shadow-subtle);
+      position: relative;
+    }
+    .onb-welcome-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      bottom: 10px;
+      width: 3.5px;
+      background: var(--swb-royal-violet);
+      border-radius: 0 3px 3px 0;
+    }
+
+    .comm-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 9px;
+    }
+    .comm-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 11px 12px;
+      box-shadow: var(--shadow-subtle);
+      display: flex;
+      flex-direction: column;
+    }
+    .comm-icon-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 5px;
+    }
+    .comm-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+    .comm-desc {
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.45;
+    }
+
+    .cadence-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 11px;
+      padding: 11px 14px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .cadence-col {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .cadence-title {
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .cadence-desc {
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.42;
+    }
+
+    .rules-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 11px;
+      padding: 11px 14px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .rules-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 7px;
+    }
+    .rules-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px 16px;
+    }
+    .rule-item {
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.42;
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+    }
+    .rule-item svg {
+      color: var(--swb-royal-violet);
+      flex-shrink: 0;
+      margin-top: 2.5px;
+    }
+
+    .standards-banner {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .standard-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .standard-title {
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .standard-desc {
+      font-size: 10.5px;
+      color: var(--swb-charcoal);
+      line-height: 1.4;
+    }
+
+    /* Page 2 Styles */
+    .checklist-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 11px;
+      padding: 11px 14px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .checklist-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px 16px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 10.5px;
+      color: var(--swb-charcoal);
+      line-height: 1.4;
+    }
+    .check-box {
+      width: 13px;
+      height: 13px;
+      border: 1.5px solid var(--swb-royal-violet);
+      border-radius: 3px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      background: var(--swb-lavender-mist);
+    }
+
+    .workflow-grid-4col {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .workflow-card-onb {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 11px;
+      display: flex;
+      flex-direction: column;
+    }
+    .workflow-card-onb .step-num {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      letter-spacing: 0.06em;
+      margin-bottom: 2px;
+    }
+    .workflow-card-onb .step-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      margin-bottom: 3px;
+    }
+    .workflow-card-onb .step-desc {
+      font-size: 10px;
+      color: var(--swb-charcoal);
+      line-height: 1.38;
+    }
+
+    .tools-ecosystem-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .tool-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .tool-label {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .tool-val {
+      font-size: 10.2px;
+      color: var(--swb-charcoal);
+      line-height: 1.35;
+    }
+
+    .support-matrix-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .onb-sign-card {
+      background: var(--swb-white);
+      border: 1px dashed var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: WELCOME, OPERATIONAL STANDARDS & COMMUNICATION
+       ========================================================================= -->
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashOnb1)" />
+              <defs>
+                <linearGradient id="swbSlashOnb1" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-CLT-ONB</span>
+          <span class="meta-pill active">CLIENT WELCOME GUIDE</span>
+        </div>
+      </header>
+
+      <!-- HERO INTRO -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Studio Onboarding & Governance
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Client Onboarding Guide.</span>
+          <span class="line-2">Direct engineer access, zero agency telephone games.</span>
+        </div>
+
+        <p class="section-summary">
+          Welcome to SoWeBuild. We are a direct engineering and digital studio. You communicate directly with the developers, designers, and growth strategists executing your project with total milestone accountability.
+        </p>
+      </div>
+
+      <!-- FOUNDER WELCOME STATEMENT -->
+      <div class="onb-welcome-card">
+        <div style="font-family:var(--font-mono); font-size:8.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:3px;">A DIRECT NOTE FROM THE FOUNDER</div>
+        <div style="font-size:12.5px; font-weight:700; color:var(--swb-ink); margin-bottom:4px;">"We build software, brands, and automation systems the way engineers should: with direct access, zero fluff, and total milestone accountability."</div>
+        <div style="font-size:10.8px; color:var(--swb-charcoal); line-height:1.45;">
+          At SoWeBuild, we cut out account manager layers, bureaucratic telephone games, and marked-up third-party fees. You interface directly with the creators building your codebase and media assets. Every sprint is demonstrated on live staging environments, and every asset, line of code, and production credential belongs 100% to your firm upon completion.
+        </div>
+        <div style="margin-top:5px; font-size:10px; font-weight:700; color:var(--swb-royal-violet);">— Om Thakur, Founder & Lead Software Engineer (omthakur.in · Mumbai, India)</div>
+      </div>
+
+      <!-- COMMUNICATION CHANNELS -->
+      <div>
+        <div style="font-family:var(--font-mono); font-size:9px; font-weight:700; text-transform:uppercase; color:var(--swb-royal-violet); margin-bottom:4px; letter-spacing:0.08em; display:flex; align-items:center; gap:5px;">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Our Direct Communication Channels & Protocols
+        </div>
+        <div class="comm-grid">
+          <div class="comm-card">
+            <div class="comm-icon-row">
+              <div class="contact-icon-pill wa" style="width:20px; height:20px;">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <span class="comm-title">Dedicated WhatsApp</span>
+            </div>
+            <p class="comm-desc">Private project group with lead engineers for real-time queries, screen recordings, daily progress updates, and rapid design decisions.</p>
+          </div>
+          <div class="comm-card">
+            <div class="comm-icon-row">
+              <div class="contact-icon-pill call" style="width:20px; height:20px;">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <span class="comm-title">Official Email</span>
+            </div>
+            <p class="comm-desc">Formal milestone sign-offs, contractual documentation, change orders, and invoice dispatch strictly routed through <strong>sowebuild.in@gmail.com</strong>.</p>
+          </div>
+          <div class="comm-card">
+            <div class="comm-icon-row">
+              <div class="contact-icon-pill" style="width:20px; height:20px; background:var(--swb-lavender-mist); border:1px solid var(--swb-hairline); color:var(--swb-royal-violet);">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+              </div>
+              <span class="comm-title">Live Staging Demos</span>
+            </div>
+            <p class="comm-desc">Bi-weekly video walkthroughs and interactive staging links showcasing working code and reels before public deployment.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- OPERATING CADENCE & HOURS -->
+      <div class="cadence-card">
+        <div class="cadence-col">
+          <span class="cadence-title">WORKING CADENCE</span>
+          <span class="cadence-desc">Monday to Friday, 10:00 AM to 7:00 PM IST. Two-week delivery sprints with clear measurable targets.</span>
+        </div>
+        <div class="cadence-col">
+          <span class="cadence-title">RESPONSE SLA</span>
+          <span class="cadence-desc">Standard inquiries answered within 2 to 4 business hours. Sprint-blocking technical hurdles resolved same day.</span>
+        </div>
+        <div class="cadence-col">
+          <span class="cadence-title">24/7 SERVER MONITORING</span>
+          <span class="cadence-desc">Automated server health and uptime monitoring active 24/7/365 for all deployed client applications.</span>
+        </div>
+      </div>
+
+      <!-- 4 GOLDEN RULES OF COLLABORATION -->
+      <div class="rules-card">
+        <div class="rules-header">
+          <span style="font-family:var(--font-mono); font-size:9px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase; letter-spacing:0.08em; display:flex; align-items:center; gap:5px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            The 4 Studio Principles for High-Velocity Delivery
+          </span>
+          <span class="tier-badge">Studio Protocol</span>
+        </div>
+        <div class="rules-grid">
+          <div class="rule-item">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <div><strong>Prompt Feedback Loop:</strong> Consolidate design and sprint feedback within 48 to 72 hours to prevent milestone blockage and sustain launch momentum.</div>
+          </div>
+          <div class="rule-item">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <div><strong>Written Single Source of Truth:</strong> Feature changes must be documented in written change orders to eliminate ambiguity and scope creep.</div>
+          </div>
+          <div class="rule-item">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <div><strong>Staging-First Verification:</strong> Features are verified on private staging URLs before client authorizes public production release.</div>
+          </div>
+          <div class="rule-item">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <div><strong>Complete IP Ownership:</strong> Direct developer access, pure-cost third-party infrastructure billing, and zero vendor lock-in.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ENGINEERING PRINCIPLES & EXPECTATIONS BANNER -->
+      <div class="standards-banner">
+        <div class="standard-col">
+          <span class="standard-title">ZERO JARGON PROTOCOL</span>
+          <span class="standard-desc">We speak plain language and focus on working software, demonstrable growth, and ROI.</span>
+        </div>
+        <div class="standard-col">
+          <span class="standard-title">STAGING BEFORE PROD</span>
+          <span class="standard-desc">Zero code is pushed live without your team's visual review and formal milestone approval.</span>
+        </div>
+        <div class="standard-col">
+          <span class="standard-title">COMPLETE IP HANDOVER</span>
+          <span class="standard-desc">Full Git repositories, design files, and production credentials belong 100% to your firm.</span>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 1 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency & Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 01 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 2: ASSET INTAKE CHECKLIST & 14-DAY ROADMAP
+       ========================================================================= -->
+  <section class="page" id="page-2">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlashOnb2)" />
+              <defs>
+                <linearGradient id="swbSlashOnb2" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">INTAKE CHECKLIST</span>
+          <span class="meta-pill active">SPRINT READINESS</span>
+        </div>
+      </header>
+
+      <!-- SECTION TITLE -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Kickoff Prerequisites & Milestones
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Asset Intake & 14-Day Roadmap.</span>
+          <span class="line-2">Everything needed to initiate sprint production.</span>
+        </div>
+
+        <p class="section-summary">
+          A seamless kickoff requires key digital assets and access credentials. Once received, our engineering team executes against our structured 14-day production protocol to reach your first live demo.
+        </p>
+      </div>
+
+      <!-- INTERACTIVE PRINTABLE CHECKLIST CARD (8 ITEMS) -->
+      <div class="checklist-card">
+        <div class="checklist-header">
+          <span style="font-family:var(--font-mono); font-size:9px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase; letter-spacing:0.08em; display:flex; align-items:center; gap:5px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            Pre-Kickoff Deliverables from Client
+          </span>
+          <span class="tier-badge">Client Action Required</span>
+        </div>
+        <div class="checklist-grid">
+          <div class="check-item">
+            <div class="check-box"></div>
+            <div><strong>Vector Brand Assets:</strong> High-res SVG / PNG logo files, typography choices, and existing brand guidelines.</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box"></div>
+            <div><strong>Domain & DNS Access:</strong> Access to domain registrar (GoDaddy, Namecheap, Cloudflare) for SSL & DNS cutover.</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box"></div>
+            <div><strong>Meta Business Suite:</strong> Partner or admin access to Instagram handle, Facebook page, and Meta Ads ID.</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box"></div>
+            <div><strong>Product & Service Copy:</strong> Official service blurbs, high-res photos, pricing structure, and company bio.</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box"></div>
+            <div><strong>Payment Gateway API Keys:</strong> Test and live API keys for Razorpay, Stripe, or Cashfree for checkout sync.</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box"></div>
+            <div><strong>Design Inspirations:</strong> 2 to 3 benchmark websites or accounts illustrating preferred aesthetic and interaction feel.</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box"></div>
+            <div><strong>CRM & Database Access:</strong> API tokens or invite access for HubSpot, Zoho, Notion, or Supabase integrations.</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box"></div>
+            <div><strong>Authorized Billing Point:</strong> Designated primary contact and email address for milestone invoice approvals.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 14-DAY KICKOFF ROADMAP (4 CARDS) -->
+      <div>
+        <div style="font-family:var(--font-mono); font-size:9px; font-weight:700; text-transform:uppercase; color:var(--swb-royal-violet); margin-bottom:5px; letter-spacing:0.08em; display:flex; align-items:center; gap:5px;">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+          Your First 14 Days with SoWeBuild
+        </div>
+        <div class="workflow-grid-4col">
+          <div class="workflow-card-onb">
+            <div class="step-num">DAYS 01 - 03</div>
+            <div class="step-title">Intake & Setup</div>
+            <div class="step-desc">WhatsApp group launch, asset ingestion, repository initialization, and database schema specification.</div>
+          </div>
+          <div class="workflow-card-onb">
+            <div class="step-num">DAYS 04 - 07</div>
+            <div class="step-title">Wireframes & Staging</div>
+            <div class="step-desc">Interactive UI mockup approval, protected staging server deployment, and initial migrations.</div>
+          </div>
+          <div class="workflow-card-onb">
+            <div class="step-num">DAYS 08 - 11</div>
+            <div class="step-title">Core Sprint Build</div>
+            <div class="step-desc">Frontend assembly, API hookups, initial reel/post production, and integration testing.</div>
+          </div>
+          <div class="workflow-card-onb">
+            <div class="step-num">DAYS 12 - 14</div>
+            <div class="step-title">Demo & Review</div>
+            <div class="step-desc">Live staging walkthrough, feedback consolidation, and Phase 2 sprint velocity planning.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STUDIO TOOLING ECOSYSTEM -->
+      <div class="tools-ecosystem-card">
+        <div class="tool-col">
+          <span class="tool-label">COMMUNICATION</span>
+          <span class="tool-val">Private WhatsApp Group, Google Meet & Email.</span>
+        </div>
+        <div class="tool-col">
+          <span class="tool-label">DESIGN & MOCKUPS</span>
+          <span class="tool-val">Figma High-Fidelity Prototypes & Adobe Suite.</span>
+        </div>
+        <div class="tool-col">
+          <span class="tool-label">CODE & VERSIONING</span>
+          <span class="tool-val">GitHub / GitLab CI/CD, Docker Containers.</span>
+        </div>
+        <div class="tool-col">
+          <span class="tool-label">STAGING CLOUD</span>
+          <span class="tool-val">Protected Vercel, AWS & Railway Environments.</span>
+        </div>
+      </div>
+
+      <!-- ESCALATION & SUPPORT MATRIX -->
+      <div class="support-matrix-card">
+        <div>
+          <div style="font-family:var(--font-mono); font-size:8.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase; margin-bottom:2px;">STANDARD SPRINT SUPPORT:</div>
+          <div style="font-size:10.5px; color:var(--swb-charcoal); line-height:1.4;">Dedicated WhatsApp group with lead engineering team. Standard responses delivered within 2 hours during studio hours.</div>
+        </div>
+        <div>
+          <div style="font-family:var(--font-mono); font-size:8.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase; margin-bottom:2px;">CRITICAL ESCALATION LINE:</div>
+          <div style="font-size:10.5px; color:var(--swb-charcoal); line-height:1.4;">Direct founder telephone hotline (+91 77568 98550) for live production emergencies with guaranteed sub-1-hour triage.</div>
+        </div>
+      </div>
+
+      <!-- ONBOARDING RECEIPT & SIGN-OFF -->
+      <div class="onb-sign-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:5px;">
+          <div>
+            <div style="font-size:11px; font-weight:700; color:var(--swb-ink);">Client Onboarding Acknowledgement</div>
+            <div style="font-size:9.5px; color:var(--swb-charcoal);">Signing confirms receipt of onboarding protocols and initiates Day 01 sprint setup.</div>
+          </div>
+          <span class="tier-badge">KICKOFF CONFIRMED</span>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+          <div>
+            <div style="border-bottom:1px solid var(--swb-hairline); height:15px; margin-bottom:2px;"></div>
+            <div style="font-family:var(--font-mono); font-size:7.5px; color:var(--swb-muted);">CLIENT AUTHORIZED SIGNATURE</div>
+          </div>
+          <div>
+            <div style="border-bottom:1px solid var(--swb-hairline); height:15px; margin-bottom:2px;"></div>
+            <div style="font-family:var(--font-mono); font-size:7.5px; color:var(--swb-muted);">DATE</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 2 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India · sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 02 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

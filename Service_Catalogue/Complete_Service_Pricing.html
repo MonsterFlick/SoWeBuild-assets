@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Complete Service Catalogue & Pricing</title>
+  <link rel="stylesheet" href="../pdf-templates/styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 11mm 14mm 9mm 14mm !important;
+    }
+    .page-content-wrapper {
+      gap: 9.5px;
+    }
+    .header-bar {
+      padding-bottom: 3.5mm !important;
+      margin-bottom: 2px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 3.5mm !important;
+    }
+    .hero-section {
+      margin-bottom: 2px !important;
+    }
+    .two-line-headline {
+      margin-bottom: 4px !important;
+    }
+    .two-line-headline .line-1 {
+      font-size: 22px !important;
+    }
+    .two-line-headline .line-2 {
+      font-size: 25px !important;
+    }
+    .section-summary {
+      font-size: 11.5px !important;
+      margin-bottom: 7px !important;
+      line-height: 1.45 !important;
+    }
+    .hero-stats-bar {
+      margin-bottom: 6px !important;
+      gap: 8px !important;
+    }
+    .hero-stat-card {
+      padding: 7px 11px !important;
+    }
+    .hero-stat-card .stat-num {
+      font-size: 13.5px !important;
+    }
+    .hero-stat-card .stat-desc {
+      font-size: 9px !important;
+    }
+
+    /* Section titles */
+    .cat-section-header {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--swb-royal-violet);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Catalogue Tables */
+    .cat-table-container {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 9px;
+      overflow: hidden;
+      box-shadow: var(--shadow-subtle);
+      margin-bottom: 5px;
+    }
+    .cat-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    .cat-table th {
+      background: var(--swb-lavender-mist);
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--swb-ink);
+      padding: 6.5px 10px;
+      border-bottom: 1px solid var(--swb-hairline);
+    }
+    .cat-table td {
+      padding: 7px 10px;
+      font-size: 10.5px;
+      color: var(--swb-charcoal);
+      border-bottom: 1px solid var(--swb-hairline-light);
+      vertical-align: middle;
+    }
+    .cat-table tr:last-child td {
+      border-bottom: none;
+    }
+    .cat-table .service-name {
+      font-weight: 700;
+      color: var(--swb-ink);
+      font-size: 11.5px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .cat-table .service-desc {
+      font-size: 9.5px;
+      color: var(--swb-muted);
+      margin-top: 1.5px;
+    }
+    .cat-table .service-price {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      text-align: right;
+    }
+    .cat-table tr.featured {
+      background: rgba(124, 58, 237, 0.03);
+    }
+    .cat-table tr.featured .service-price {
+      color: var(--swb-royal-violet);
+    }
+
+    /* Policy and notes callout */
+    .ad-policy-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 9px;
+      padding: 7px 11px;
+      box-shadow: var(--shadow-subtle);
+      margin-bottom: 5px;
+    }
+    .ad-policy-title {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 3px;
+    }
+    .ad-policy-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px 12px;
+      font-size: 9.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.32;
+    }
+
+    /* Standards Banner */
+    .standards-banner {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 7px 11px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .standard-col {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .standard-title {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .standard-desc {
+      font-size: 9.5px;
+      color: var(--swb-charcoal);
+      line-height: 1.34;
+    }
+
+    /* Page 2 Styles */
+    .governance-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 8px 12px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+    .contact-auth-grid {
+      gap: 10px;
+      margin-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: DIGITAL PRESENCE, SOCIAL MEDIA & WEB ENGINEERING
+       ========================================================================= -->
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbCatSlashP1)" />
+              <defs>
+                <linearGradient id="swbCatSlashP1" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-CAT-2026</span>
+          <span class="meta-pill active">MASTER SERVICE CATALOGUE</span>
+        </div>
+      </header>
+
+      <!-- HERO INTRO -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Agency Service Portfolio
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Complete Service Catalogue.</span>
+          <span class="line-2">& Structured Investment Standards.</span>
+        </div>
+
+        <p class="section-summary">
+          Transparent, milestone-based pricing across digital strategy, content production, web engineering, custom software development, and intelligent workflow automation.
+        </p>
+
+        <!-- STATS BAR -->
+        <div class="hero-stats-bar">
+          <div class="hero-stat-card">
+            <span class="stat-num">5 Core</span>
+            <span class="stat-desc">Service Disciplines</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">100% IP</span>
+            <span class="stat-desc">Complete Client Handover</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">Milestones</span>
+            <span class="stat-desc">Sprint-Based Billing</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">Direct Dev</span>
+            <span class="stat-desc">Zero Account Middlemen</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 1: SOCIAL MEDIA & VIDEO PRODUCTION -->
+      <div>
+        <div class="cat-section-header">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          1. Social Media Management & Video Production
+        </div>
+        <div class="cat-table-container">
+          <table class="cat-table">
+            <thead>
+              <tr>
+                <th style="width:36%;">Package Name</th>
+                <th style="width:44%;">Key Inclusions & Deliverables</th>
+                <th style="width:20%; text-align:right;">Investment</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="service-name">
+                    Standard SMM & Meta Ads
+                    <span class="tier-badge">Popular</span>
+                  </div>
+                  <div class="service-desc">Ongoing brand presence & growth</div>
+                </td>
+                <td>8 Static Posts, 4 Edited Reels, Reel Scripting, Festival Calendar, Meta Ads Setup & Monthly Reports.</td>
+                <td class="service-price">₹14,999<span style="font-size:9px; color:var(--swb-muted);">/mo</span></td>
+              </tr>
+              <tr class="featured">
+                <td>
+                  <div class="service-name">
+                    Premium SMM + Camera Shoot
+                    <span class="tier-badge" style="background:var(--swb-lavender-mist); color:var(--swb-royal-violet);">Shoot + SMM</span>
+                  </div>
+                  <div class="service-desc">On-location video production</div>
+                </td>
+                <td><strong>3h Camera Shoot & DOP</strong>, 10 Static Posts, 6 Edited Reels, Reel Scripting, Meta Ads & Reports.</td>
+                <td class="service-price">₹21,499<span style="font-size:9px; color:var(--swb-muted);">/mo</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">
+                    Reel Production Retainer
+                    <span class="tier-badge">Video Only</span>
+                  </div>
+                  <div class="service-desc">High-volume vertical video pipeline</div>
+                </td>
+                <td>Scriptwriting, dynamic motion graphics titles, color grading, sound design, and batch export formatting.</td>
+                <td class="service-price" style="font-size:12px;">Custom Quote</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- META ADS POLICY CALLOUT -->
+        <div class="ad-policy-card">
+          <div class="ad-policy-title">
+            <span>Meta Advertising Budget Policy (Separate from Agency Fees)</span>
+            <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-mint); background:var(--swb-mint-bg); padding:1.5px 6px; border-radius:9999px;">Direct to Meta</span>
+          </div>
+          <div class="ad-policy-grid">
+            <div>• Client selects preferred ad budget, paid directly by client to Meta. Zero agency markup.</div>
+            <div>• Meta advertising charges are completely separate from agency management fees.</div>
+            <div>• Campaign reach and results depend on selected budget, audience targeting, and market conditions.</div>
+            <div>• Total = Package Service Fee + Client-Selected Meta Ad Spend + Applicable Taxes.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 2: WEB DESIGN & DEVELOPMENT -->
+      <div>
+        <div class="cat-section-header">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          2. Website Design & Development Solutions
+        </div>
+        <div class="cat-table-container">
+          <table class="cat-table">
+            <thead>
+              <tr>
+                <th style="width:36%;">Website Type</th>
+                <th style="width:44%;">Deliverables & Engineering Scope</th>
+                <th style="width:20%; text-align:right;">Investment</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="service-name">
+                    Business Website / Landing Page
+                    <span class="tier-badge">Baseline</span>
+                  </div>
+                  <div class="service-desc">High-converting digital identity</div>
+                </td>
+                <td>Custom layout, 100% mobile responsive, WhatsApp CTA, 5 SEO blog articles, 1st-year domain/hosting/SSL.</td>
+                <td class="service-price">₹25,000<span style="font-size:9px; color:var(--swb-muted);">+</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">Multi-page Custom Website</div>
+                  <div class="service-desc">Expanded corporate architecture</div>
+                </td>
+                <td>5-15 pages, individual service silos, dynamic CMS, case studies, structured on-page SEO, speed optimization.</td>
+                <td class="service-price" style="font-size:12px;">Custom Quote</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">E-commerce Website</div>
+                  <div class="service-desc">Full online transaction suite</div>
+                </td>
+                <td>Product catalog, shopping cart, checkout, payment gateway integration (Razorpay/Stripe), automated orders.</td>
+                <td class="service-price" style="font-size:12px;">Custom Quote</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">Web Application / Client Portal</div>
+                  <div class="service-desc">Bespoke interactive portal</div>
+                </td>
+                <td>User authentication, client dashboards, custom database backend, role-based access, and API integrations.</td>
+                <td class="service-price" style="font-size:12px;">Custom Quote</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PERFORMANCE STANDARDS BANNER -->
+      <div class="standards-banner">
+        <div class="standard-col">
+          <span class="standard-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            Sub-Second Performance
+          </span>
+          <p class="standard-desc">90+ Google PageSpeed score target with semantic HTML5 and next-gen WebP assets.</p>
+        </div>
+        <div class="standard-col">
+          <span class="standard-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Clean Engineering
+          </span>
+          <p class="standard-desc">Built with modern tech stacks (React, Next.js, WordPress) for long-term scalability.</p>
+        </div>
+        <div class="standard-col">
+          <span class="standard-title">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            100% IP Ownership
+          </span>
+          <p class="standard-desc">Full code, credentials, domain, and design asset ownership transferred upon launch.</p>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 1 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency & Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 01 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 2: SOFTWARE, AI AUTOMATION, POLICIES & AUTHORIZATION
+       ========================================================================= -->
+  <section class="page" id="page-2">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbCatSlashP2)" />
+              <defs>
+                <linearGradient id="swbCatSlashP2" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">ENGINEERING & AI</span>
+          <span class="meta-pill active">COMMERCIAL STANDARDS</span>
+        </div>
+      </header>
+
+      <!-- SECTION 3: SOFTWARE DEVELOPMENT -->
+      <div>
+        <div class="cat-section-header">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          3. Custom Software Development & Cloud Engineering
+        </div>
+        <div class="cat-table-container">
+          <table class="cat-table">
+            <thead>
+              <tr>
+                <th style="width:36%;">Engagement Model</th>
+                <th style="width:44%;">Scope & Technical Inclusions</th>
+                <th style="width:20%; text-align:right;">Investment</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="service-name">Fixed-Scope Project Sprint</div>
+                  <div class="service-desc">MVP, SaaS application, or portal build</div>
+                </td>
+                <td>Frontend UI, PostgreSQL/MongoDB, secure auth, business logic, CI/CD pipeline & staging UAT.</td>
+                <td class="service-price" style="font-size:12px;">Custom Quote</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">Dedicated Engineering Pod</div>
+                  <div class="service-desc">Full-time cross-functional engineering team</div>
+                </td>
+                <td>Senior full-stack developers, UI designer, DevOps engineer, sprint delivery, and bi-weekly releases.</td>
+                <td class="service-price" style="font-size:12px;">Monthly Retainer</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">Mobile Application (iOS & Android)</div>
+                  <div class="service-desc">Cross-platform Flutter / React Native</div>
+                </td>
+                <td>Native device access, push notifications, offline SQLite persistence, and store deployment.</td>
+                <td class="service-price" style="font-size:12px;">Custom Quote</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">DevOps & Cloud Advisory Retainer</div>
+                  <div class="service-desc">24/7 uptime monitoring & SLA scaling</div>
+                </td>
+                <td>AWS/GCP infrastructure, Kubernetes clusters, security patches, backups, and APM error alerts.</td>
+                <td class="service-price" style="font-size:12px;">Monthly Retainer</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- SECTION 4: AI & WORKFLOW AUTOMATION -->
+      <div>
+        <div class="cat-section-header">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/></svg>
+          4. AI & Workflow Automation Solutions
+        </div>
+        <div class="cat-table-container">
+          <table class="cat-table">
+            <thead>
+              <tr>
+                <th style="width:36%;">Automation Tier</th>
+                <th style="width:44%;">Capabilities & Integrations</th>
+                <th style="width:20%; text-align:right;">Investment</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="service-name">Targeted Single Workflow</div>
+                  <div class="service-desc">Direct 2-3 tool automated pipeline</div>
+                </td>
+                <td>WhatsApp Cloud API auto-responders, lead capture into CRM/Sheets, automated notification triggers.</td>
+                <td class="service-price" style="font-size:12px;">Custom Quote</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">Custom AI Agent & RAG Pipeline</div>
+                  <div class="service-desc">Autonomous LLM workflow</div>
+                </td>
+                <td>OpenAI/Gemini agent logic, vector DB retrieval, document synthesis, data enrichment, fail-safe retries.</td>
+                <td class="service-price" style="font-size:12px;">Custom Quote</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">Enterprise Operations Suite</div>
+                  <div class="service-desc">Company-wide workflow automation</div>
+                </td>
+                <td>Self-hosted n8n / custom brokers linking sales, finance, support, and internal ERP systems.</td>
+                <td class="service-price" style="font-size:12px;">Custom Quote</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name">Model Governance & Retainer</div>
+                  <div class="service-desc">Prompt tuning, upgrades & monitoring</div>
+                </td>
+                <td>Prompt regression testing, model version migrations, token optimization, and 24/7 failure monitoring.</td>
+                <td class="service-price" style="font-size:12px;">Monthly Retainer</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 4-STEP ENGAGEMENT LIFECYCLE -->
+      <div class="workflow-section">
+        <div class="workflow-header">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+          Agency Project Lifecycle & Delivery Framework
+        </div>
+        <div class="workflow-grid" style="grid-template-columns: repeat(4, 1fr);">
+          <div class="workflow-card">
+            <div class="workflow-step-num">STEP 01</div>
+            <div class="workflow-step-title">Discovery Brief</div>
+            <div class="workflow-step-desc">Requirements intake, scope definition, deliverable mapping, and fixed quotation.</div>
+          </div>
+          <div class="workflow-card">
+            <div class="workflow-step-num">STEP 02</div>
+            <div class="workflow-step-title">Milestone Agreement</div>
+            <div class="workflow-step-desc">Signed agreement, milestone disbursement schedule, and dedicated team onboarding.</div>
+          </div>
+          <div class="workflow-card">
+            <div class="workflow-step-num">STEP 03</div>
+            <div class="workflow-step-title">Iterative Sprints</div>
+            <div class="workflow-step-desc">Bi-weekly development sprints, live staging demo reviews, and QA verification.</div>
+          </div>
+          <div class="workflow-card">
+            <div class="workflow-step-num">STEP 04</div>
+            <div class="workflow-step-title">Handoff & Warranty</div>
+            <div class="workflow-step-desc">Production deployment, 100% credential handover, and 30-day warranty kickoff.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNIVERSAL POLICIES -->
+      <div class="governance-card">
+        <div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase;">100% Client IP:</span>
+          <p style="font-size:9.2px; color:var(--swb-charcoal); line-height:1.3; margin-top:1px;">Complete code, design assets, and accounts handed over with zero agency lock-in.</p>
+        </div>
+        <div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase;">Zero Markup:</span>
+          <p style="font-size:9.2px; color:var(--swb-charcoal); line-height:1.3; margin-top:1px;">Meta ad spend, cloud servers, and AI tokens billed directly at pure platform cost.</p>
+        </div>
+        <div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase;">Milestone Billing:</span>
+          <p style="font-size:9.2px; color:var(--swb-charcoal); line-height:1.3; margin-top:1px;">Clear progress disbursements tied directly to verified staging preview deliveries.</p>
+        </div>
+        <div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase;">30-Day Warranty:</span>
+          <p style="font-size:9.2px; color:var(--swb-charcoal); line-height:1.3; margin-top:1px;">Complimentary bug-fixing and technical stabilization on all custom engineering builds.</p>
+        </div>
+      </div>
+
+      <!-- DIRECT INQUIRIES & AUTHORIZATION -->
+      <div class="contact-auth-grid">
+        <div class="contact-card">
+          <div class="contact-title">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Direct Studio Inquiries & Project Booking
+          </div>
+          <div class="contact-details-grid">
+            <div class="contact-row">
+              <div class="contact-icon-pill call"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              <div><span style="font-size:8px; color:var(--swb-muted);">CALL:</span> <span class="contact-val">+91 77568 98550</span></div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon-pill wa"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+              <div><span style="font-size:8px; color:var(--swb-muted);">WHATSAPP:</span> <span class="contact-val">+91 75886 66776</span></div>
+            </div>
+            <div class="contact-row" style="grid-column: span 2;">
+              <span style="font-size:8.5px; color:var(--swb-charcoal);"><strong style="color:var(--swb-ink);">EMAIL:</strong> sowebuild.in@gmail.com · <strong style="color:var(--swb-ink);">WEB:</strong> sowebuild.in</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-card">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div class="auth-header">Client Authorization</div>
+            <span style="font-family:var(--font-mono); font-size:7.5px; color:var(--swb-muted);">CONFIRM TO KICKOFF</span>
+          </div>
+          <div class="auth-sub">Sign or reply with confirmation to initiate project consultation and custom quote.</div>
+          <div class="auth-lines">
+            <div class="auth-field">
+              <div class="auth-field-space"></div>
+              <span class="auth-field-label">AUTHORIZED SIGNATURE</span>
+            </div>
+            <div class="auth-field">
+              <div class="auth-field-space"></div>
+              <span class="auth-field-label">DATE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 2 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 02 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

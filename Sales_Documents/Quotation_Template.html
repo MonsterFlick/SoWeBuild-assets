@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Commercial Quotation Template</title>
+  <link rel="stylesheet" href="../pdf-templates/styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 11mm 14mm 9mm 14mm !important;
+    }
+    .page-content-wrapper {
+      gap: 9.5px;
+    }
+    .header-bar {
+      padding-bottom: 3.5mm !important;
+      margin-bottom: 2px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 3.5mm !important;
+    }
+
+    .qot-client-bar {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 10px;
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 10px 14px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .qot-box-title {
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 2px;
+    }
+    .qot-name {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--swb-ink);
+      line-height: 1.25;
+    }
+    .qot-sub {
+      font-size: 10.5px;
+      color: var(--swb-charcoal);
+      line-height: 1.4;
+    }
+
+    .hero-section {
+      margin-bottom: 2px !important;
+    }
+    .two-line-headline {
+      margin-bottom: 3px !important;
+    }
+    .two-line-headline .line-1 {
+      font-size: 22px !important;
+    }
+    .two-line-headline .line-2 {
+      font-size: 25px !important;
+    }
+
+    .qot-table-container {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-subtle);
+    }
+    .qot-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    .qot-table th {
+      background: var(--swb-lavender-mist);
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--swb-ink);
+      padding: 7px 11px;
+      border-bottom: 1px solid var(--swb-hairline);
+    }
+    .qot-table td {
+      padding: 8px 11px;
+      font-size: 10.5px;
+      color: var(--swb-charcoal);
+      border-bottom: 1px solid var(--swb-hairline-light);
+      vertical-align: middle;
+    }
+    .qot-table tr:last-child td {
+      border-bottom: none;
+    }
+    .qot-table .num-col {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      text-align: right;
+    }
+
+    /* Split Block: Financials on Left, Milestones on Right */
+    .qot-split-block {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 10px;
+    }
+
+    .financial-summary-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .fin-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 3px 0;
+      font-size: 10.5px;
+      color: var(--swb-charcoal);
+    }
+    .fin-row.total {
+      border-top: 1.5px solid var(--swb-hairline);
+      margin-top: 4px;
+      padding-top: 5px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--swb-ink);
+    }
+    .fin-row.total .fin-val {
+      font-family: var(--font-mono);
+      color: var(--swb-royal-violet);
+      font-size: 14px;
+    }
+
+    .milestone-mini-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+    }
+    .milestone-mini-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .milestone-mini-title {
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--swb-royal-violet);
+      letter-spacing: 0.06em;
+    }
+    .milestone-mini-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .ms-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9.8px;
+      color: var(--swb-charcoal);
+      border-bottom: 1px solid var(--swb-hairline-light);
+      padding-bottom: 3.5px;
+    }
+    .ms-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .ms-badge {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      font-size: 11px;
+    }
+
+    /* Banking Card */
+    .bank-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 8px 13px;
+    }
+    .bank-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 3px;
+    }
+    .bank-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+    .bank-label {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--swb-muted);
+    }
+    .bank-val {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+
+    /* Terms banner */
+    .terms-banner {
+      background: var(--swb-lavender-mist);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 8px;
+      padding: 6px 12px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      font-size: 9.5px;
+      color: var(--swb-charcoal);
+    }
+
+    /* Authorization Card */
+    .qot-auth-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 13px;
+    }
+  </style>
+</head>
+<body>
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="page-content-wrapper">
+      
+      <!-- HEADER -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbQotSlash)" />
+              <defs>
+                <linearGradient id="swbQotSlash" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="meta-pill">SWB-QT-2026-XXXX</span>
+          <span class="meta-pill active">OFFICIAL QUOTATION</span>
+        </div>
+      </header>
+
+      <!-- CLIENT & QUOTATION PARTICULARS -->
+      <div class="qot-client-bar">
+        <div>
+          <div class="qot-box-title">QUOTATION ISSUED TO:</div>
+          <div class="qot-name">[Client Organization / Individual Name]</div>
+          <div class="qot-sub">[Attention: Name / Department] · [Billing Address]</div>
+          <div class="qot-sub">[Email: client@domain.com] · [GSTIN / PAN: Applicable]</div>
+        </div>
+        <div style="text-align:right;">
+          <div class="qot-box-title">QUOTATION PARTICULARS:</div>
+          <div style="font-family:var(--font-mono); font-size:11.5px; font-weight:700; color:var(--swb-ink);">QUOTE #: SWB-QT-2026-XXXX</div>
+          <div class="qot-sub">Date: [Date of Issue]</div>
+          <div class="qot-sub" style="font-weight:700; color:var(--swb-royal-violet);">Valid Until: [Date + 30 Days]</div>
+        </div>
+      </div>
+
+      <!-- TITLE -->
+      <div class="hero-section">
+        <div class="two-line-headline">
+          <span class="line-1">Commercial Quotation.</span>
+          <span class="line-2">Itemized scope & investment estimate.</span>
+        </div>
+      </div>
+
+      <!-- ITEMIZED QUOTATION TABLE -->
+      <div class="qot-table-container">
+        <table class="qot-table">
+          <thead>
+            <tr>
+              <th style="width:36px;">#</th>
+              <th>Item / Deliverable Description</th>
+              <th style="text-align:center; width:85px;">Qty</th>
+              <th style="text-align:right; width:100px;">Rate (₹)</th>
+              <th style="text-align:right; width:105px;">Amount (₹)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="num-col" style="text-align:left;">01</td>
+              <td>
+                <strong style="color:var(--swb-ink); font-size:11px;">Core System Architecture & UI/UX Design</strong>
+                <div style="font-size:9px; color:var(--swb-muted); margin-top:1px;">Technical blueprint, DB schema, responsive layout & interactive wireframes</div>
+              </td>
+              <td style="text-align:center;">1 Unit</td>
+              <td class="num-col">[Rate]</td>
+              <td class="num-col">[Amount]</td>
+            </tr>
+            <tr>
+              <td class="num-col" style="text-align:left;">02</td>
+              <td>
+                <strong style="color:var(--swb-ink); font-size:11px;">Full-Stack Web / Software Development</strong>
+                <div style="font-size:9px; color:var(--swb-muted); margin-top:1px;">Custom frontend + backend build, REST APIs, business logic & third-party integrations</div>
+              </td>
+              <td style="text-align:center;">1 Build</td>
+              <td class="num-col">[Rate]</td>
+              <td class="num-col">[Amount]</td>
+            </tr>
+            <tr>
+              <td class="num-col" style="text-align:left;">03</td>
+              <td>
+                <strong style="color:var(--swb-ink); font-size:11px;">On-Page SEO & Content Integration</strong>
+                <div style="font-size:9px; color:var(--swb-muted); margin-top:1px;">Meta tags, speed optimization, search console setup & 5 SEO-focused articles</div>
+              </td>
+              <td style="text-align:center;">1 Set</td>
+              <td class="num-col">[Rate]</td>
+              <td class="num-col">[Amount]</td>
+            </tr>
+            <tr>
+              <td class="num-col" style="text-align:left;">04</td>
+              <td>
+                <strong style="color:var(--swb-ink); font-size:11px;">1st Year Domain, Cloud Hosting & SSL</strong>
+                <div style="font-size:9px; color:var(--swb-muted); margin-top:1px;">Domain registration, production cloud hosting, SSL certification & DNS setup</div>
+              </td>
+              <td style="text-align:center;">1 Year</td>
+              <td class="num-col">Included</td>
+              <td class="num-col">₹0.00</td>
+            </tr>
+            <tr>
+              <td class="num-col" style="text-align:left;">05</td>
+              <td>
+                <strong style="color:var(--swb-ink); font-size:11px;">Testing, Cloud Deployment & Code Handover</strong>
+                <div style="font-size:9px; color:var(--swb-muted); margin-top:1px;">Security audits, CI/CD pipeline, live launch & 100% intellectual property transfer</div>
+              </td>
+              <td style="text-align:center;">1 Package</td>
+              <td class="num-col">[Rate]</td>
+              <td class="num-col">[Amount]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- SPLIT: FINANCIALS & MILESTONES -->
+      <div class="qot-split-block">
+        <!-- Financial Summary -->
+        <div class="financial-summary-card">
+          <div class="fin-row">
+            <span>Subtotal</span>
+            <span style="font-family:var(--font-mono); font-weight:700;">[₹ Subtotal]</span>
+          </div>
+          <div class="fin-row">
+            <span>Applicable Discount</span>
+            <span style="font-family:var(--font-mono); color:var(--swb-mint); font-weight:700;">- [₹ Discount]</span>
+          </div>
+          <div class="fin-row">
+            <span>Applicable Taxes (GST 18%)</span>
+            <span style="font-family:var(--font-mono); font-weight:600;">[₹ Taxes]</span>
+          </div>
+          <div class="fin-row total">
+            <span>Grand Total</span>
+            <span class="fin-val">[₹ Grand Total]</span>
+          </div>
+        </div>
+
+        <!-- Milestones Structure -->
+        <div class="milestone-mini-card">
+          <div class="milestone-mini-header">
+            <span class="milestone-mini-title">Milestone Payment Terms</span>
+            <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-mint); background:var(--swb-mint-bg); padding:1.5px 6px; border-radius:9999px;">Direct Settlement</span>
+          </div>
+          <div class="milestone-mini-list">
+            <div class="ms-item">
+              <span><strong>Tranche 1: Mobilization</strong> (Scope sign-off & architecture)</span>
+              <span class="ms-badge">50%</span>
+            </div>
+            <div class="ms-item">
+              <span><strong>Tranche 2: Staging Demo</strong> (Functional build preview)</span>
+              <span class="ms-badge">30%</span>
+            </div>
+            <div class="ms-item">
+              <span><strong>Tranche 3: Handover</strong> (Live rollout & IP transfer)</span>
+              <span class="ms-badge">20%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TERMS BANNER -->
+      <div class="terms-banner">
+        <div><strong>100% IP Transfer:</strong> Full source code, keys & domain handed over on final settlement.</div>
+        <div><strong>Direct 3rd Party Spend:</strong> Cloud, ads & APIs billed directly to client with zero markup.</div>
+        <div><strong>30-Day Warranty:</strong> Complimentary bug resolution covering all custom features developed.</div>
+      </div>
+
+      <!-- BANKING CREDENTIALS -->
+      <div class="bank-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
+          <div style="font-size:10px; font-weight:700; color:var(--swb-ink); display:flex; align-items:center; gap:5px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            Official Banking & Remittance Credentials
+          </div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-mint); background:var(--swb-mint-bg); padding:1.5px 6px; border-radius:9999px;">Verified Studio Account</span>
+        </div>
+        <div class="bank-grid">
+          <div class="bank-col">
+            <span class="bank-label">Beneficiary:</span>
+            <span class="bank-val">SoWeBuild Studio / Om Thakur</span>
+          </div>
+          <div class="bank-col">
+            <span class="bank-label">Account Number:</span>
+            <span class="bank-val">[Bank Account Number]</span>
+          </div>
+          <div class="bank-col">
+            <span class="bank-label">IFSC Code:</span>
+            <span class="bank-val">[IFSC Code]</span>
+          </div>
+          <div class="bank-col">
+            <span class="bank-label">UPI ID / VPA:</span>
+            <span class="bank-val">[UPI ID / Handle]</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUOTATION ACCEPTANCE SIGN-OFF -->
+      <div class="qot-auth-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+          <div>
+            <div style="font-size:10.5px; font-weight:700; color:var(--swb-ink);">Quotation Acceptance & Kickoff Authorization</div>
+            <div style="font-size:8.8px; color:var(--swb-muted);">Signing below approves this quotation and authorizes issuance of Tranche 1 invoice.</div>
+          </div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); background:var(--swb-lavender-mist); padding:1.5px 6px; border-radius:9999px;">VALID FOR 30 DAYS</span>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+          <div>
+            <div style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); margin-bottom:2px;">ISSUED BY (SOWEBUILD):</div>
+            <div style="font-size:10px; font-weight:700; color:var(--swb-ink);">Om Thakur (Founder & Lead Engineer)</div>
+            <div style="border-bottom:1px solid var(--swb-hairline); height:14px; margin-bottom:2px;"></div>
+            <div style="font-family:var(--font-mono); font-size:7px; color:var(--swb-muted);">Authorized Signature & Date</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); margin-bottom:2px;">ACCEPTED & CONFIRMED BY (CLIENT):</div>
+            <div style="font-size:10px; font-weight:700; color:var(--swb-ink);">[Authorized Client Name & Title]</div>
+            <div style="border-bottom:1px solid var(--swb-hairline); height:14px; margin-bottom:2px;"></div>
+            <div style="font-family:var(--font-mono); font-size:7px; color:var(--swb-muted);">Authorized Signature & Date</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India · sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">COMMERCIAL QUOTATION</div>
+      </footer>
+
+    </div>
+  </section>
+</body>
+</html>

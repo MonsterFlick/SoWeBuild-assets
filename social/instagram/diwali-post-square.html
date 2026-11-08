@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>SoWeBuild - Happy Diwali Instagram Post Square (1080x1080)</title>
+  <title>SoWeBuild - Instagram Post Template Square (1080x1080)</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
@@ -43,6 +43,7 @@
       position: relative;
     }
 
+    /* Ambient Brand Radial Glows */
     .bg-ambient-top {
       position: absolute;
       top: -100px;
@@ -68,6 +69,7 @@
       z-index: 0;
     }
 
+    /* Subtle Architectural Grid Lines */
     .grid-lines {
       position: absolute;
       inset: 0;
@@ -79,6 +81,7 @@
       z-index: 1;
     }
 
+    /* Outer Boundary Hairline Frame with Coordinate Crosshairs */
     .frame-border {
       position: absolute;
       top: 36px;
@@ -104,6 +107,7 @@
     .corner-mark.bl { bottom: -8px; left: -6px; }
     .corner-mark.br { bottom: -8px; right: -6px; }
 
+    /* Main Content Wrapper (Preserves Safe Margins for Header, Sides & Footer) */
     .post-wrapper {
       position: relative;
       z-index: 10;
@@ -115,7 +119,9 @@
       justify-content: space-between;
     }
 
-    /* Header */
+    /* --------------------------------------------------------------------------
+       HEADER BAR
+       -------------------------------------------------------------------------- */
     .header-bar {
       display: flex;
       align-items: center;
@@ -191,150 +197,33 @@
       background: var(--swb-royal-violet);
     }
 
-    /* Main Showcase */
-    .hero-stage {
+    /* --------------------------------------------------------------------------
+       EMPTY INSIDE CONTENT CANVAS (READY FOR CUSTOM CONTENT / GRAPHICS)
+       -------------------------------------------------------------------------- */
+    .empty-stage {
+      flex: 1;
       display: flex;
       flex-direction: column;
       align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 24px 0;
+      position: relative;
+    }
+
+    .content-canvas {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
       text-align: center;
     }
 
-    .diya-art-card {
-      width: 100%;
-      max-width: 950px;
-      background: var(--swb-white);
-      border: 1px solid var(--swb-hairline);
-      border-radius: 20px;
-      padding: 24px 36px 20px 36px;
-      box-shadow: 
-        0 1px 3px rgba(22, 17, 36, 0.04), 
-        0 12px 30px -5px rgba(124, 58, 237, 0.08);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      position: relative;
-      margin-bottom: 16px;
-    }
-
-    .diya-art-card::before {
-      content: "";
-      position: absolute;
-      top: -1px;
-      left: 30%;
-      right: 30%;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, var(--swb-royal-violet), var(--swb-electric-flare), transparent);
-    }
-
-    .eyebrow-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: var(--font-mono);
-      font-size: 10.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--swb-royal-violet);
-      background: var(--swb-lavender-mist);
-      border: 1px solid var(--swb-hairline);
-      padding: 4px 14px;
-      border-radius: 9999px;
-      margin-bottom: 16px;
-    }
-
-    .diya-svg-container {
-      position: relative;
-      width: 200px;
-      height: 145px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 10px;
-    }
-
-    .headline-block {
-      margin-bottom: 10px;
-    }
-
-    .headline-line-1 {
-      display: block;
-      font-family: var(--font-sans);
-      font-size: 40px;
-      font-weight: 800;
-      letter-spacing: -0.035em;
-      color: var(--swb-ink);
-      line-height: 1.12;
-    }
-
-    .headline-line-2 {
-      display: block;
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 50px;
-      font-weight: 400;
-      color: var(--swb-royal-violet);
-      line-height: 1.1;
-      margin-top: 1px;
-    }
-
-    .editorial-message {
-      font-size: 15.5px;
-      line-height: 1.55;
-      color: var(--swb-charcoal);
-      max-width: 720px;
-      font-weight: 400;
-      letter-spacing: -0.01em;
-    }
-
-    .editorial-message strong {
-      color: var(--swb-ink);
-      font-weight: 700;
-    }
-
-    /* Pillars */
-    .pillars-grid {
-      width: 100%;
-      max-width: 950px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-
-    .pillar-card {
-      background: var(--swb-white);
-      border: 1px solid var(--swb-hairline);
-      border-radius: 14px;
-      padding: 16px 18px;
-      box-shadow: 0 1px 3px rgba(22, 17, 36, 0.03), 0 6px 16px -3px rgba(124, 58, 237, 0.05);
-      display: flex;
-      flex-direction: column;
-      text-align: left;
-    }
-
-    .pillar-num {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 700;
-      color: var(--swb-royal-violet);
-      letter-spacing: 0.08em;
-      margin-bottom: 3px;
-    }
-
-    .pillar-title {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--swb-ink);
-      margin-bottom: 4px;
-    }
-
-    .pillar-desc {
-      font-size: 11.5px;
-      color: var(--swb-charcoal);
-      line-height: 1.45;
-    }
-
-    /* Footer */
+    /* --------------------------------------------------------------------------
+       FOOTER BAR
+       -------------------------------------------------------------------------- */
     .footer-bar {
       display: flex;
       align-items: center;
@@ -399,10 +288,12 @@
 </head>
 <body>
 
+  <!-- Ambient background glow layers -->
   <div class="bg-ambient-top"></div>
   <div class="bg-ambient-center"></div>
   <div class="grid-lines"></div>
 
+  <!-- Geometric Frame Border with Corner Crosshairs -->
   <div class="frame-border">
     <span class="corner-mark tl">+</span>
     <span class="corner-mark tr">+</span>
@@ -435,120 +326,23 @@
 
       <div class="header-meta-pill">
         <span class="pill-dot"></span>
-        Festival of Lights · 2026
+        <span class="pill-text">Festival of Lights · 2026</span>
       </div>
     </header>
 
-    <!-- Center Hero Section -->
-    <main class="hero-stage">
-      
-      <!-- Elevated Diya Card -->
-      <div class="diya-art-card">
-        
-        <div class="eyebrow-tag">
-          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.5"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          Clarity over complexity · Light over darkness
-        </div>
-
-        <!-- Sacred Geometric Vector Diya -->
-        <div class="diya-svg-container">
-          <svg viewBox="0 0 240 180" width="200" height="145" fill="none" style="overflow:visible;">
-            <defs>
-              <linearGradient id="ivoryDiyaBodySq" x1="30" y1="110" x2="210" y2="165" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#9333EA" />
-                <stop offset="50%" stop-color="#7C3AED" />
-                <stop offset="100%" stop-color="#6D28D9" />
-              </linearGradient>
-
-              <linearGradient id="ivoryDiyaRimSq" x1="30" y1="110" x2="210" y2="110" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#C084FC" />
-                <stop offset="50%" stop-color="#FFFFFF" />
-                <stop offset="100%" stop-color="#A855F7" />
-              </linearGradient>
-
-              <linearGradient id="ivoryFlameCoreSq" x1="120" y1="15" x2="120" y2="105" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#9333EA" />
-                <stop offset="40%" stop-color="#7C3AED" />
-                <stop offset="85%" stop-color="#F5EDFA" />
-                <stop offset="100%" stop-color="#FFFFFF" />
-              </linearGradient>
-
-              <filter id="softVioletGlowSq" x="-50%" y="-50%" width="200%" height="200%">
-                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur1" />
-                <feGaussianBlur in="SourceGraphic" stdDeviation="20" result="blur2" />
-                <feMerge>
-                  <feMergeNode in="blur2" />
-                  <feMergeNode in="blur1" />
-                  <feMergeNode in="SourceGraphic" />
-                </feMerge>
-              </filter>
-            </defs>
-
-            <circle cx="120" cy="62" r="54" fill="#F5EDFA" opacity="0.8" />
-            <circle cx="120" cy="62" r="38" fill="#E8DFF2" opacity="0.6" filter="url(#softVioletGlowSq)" />
-            <circle cx="120" cy="62" r="22" fill="#C084FC" opacity="0.3" filter="url(#softVioletGlowSq)" />
-
-            <!-- Pedestal -->
-            <path d="M85 152 C85 166, 96 172, 120 172 C144 172, 155 166, 155 152 Z" fill="#F5EDFA" stroke="#E8DFF2" stroke-width="1.5" />
-            <line x1="95" y1="172" x2="145" y2="172" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" />
-
-            <!-- Diya Body -->
-            <path d="M30 110 C40 156, 85 164, 120 164 C155 164, 200 156, 210 110 C185 124, 145 132, 120 132 C95 132, 55 124, 30 110 Z" fill="url(#ivoryDiyaBodySq)" />
-
-            <!-- Oil Basin -->
-            <ellipse cx="120" cy="112" rx="90" ry="11" fill="#161124" />
-            <ellipse cx="120" cy="111" rx="89" ry="9" fill="#2E1065" />
-            <ellipse cx="120" cy="110" rx="90" ry="10" fill="none" stroke="url(#ivoryDiyaRimSq)" stroke-width="2" />
-
-            <polygon points="123,126 128,126 117,148 112,148" fill="#FFFFFF" opacity="0.6" />
-
-            <!-- Flame -->
-            <path d="M120 15 C104 52, 90 78, 90 98 C90 114, 103 124, 120 124 C137 124, 150 114, 150 98 C150 78, 136 52, 120 15 Z" fill="#7C3AED" opacity="0.25" filter="url(#softVioletGlowSq)" />
-            <path d="M120 22 C108 56, 96 80, 96 98 C96 112, 107 120, 120 120 C133 120, 144 112, 144 98 C144 80, 132 56, 120 22 Z" fill="url(#ivoryFlameCoreSq)" />
-            <path d="M120 50 C114 68, 108 82, 108 94 C108 103, 113 109, 120 109 C127 109, 132 103, 132 94 C132 82, 126 68, 120 50 Z" fill="#FFFFFF" />
-
-            <circle cx="120" cy="8" r="3" fill="#7C3AED" filter="url(#softVioletGlowSq)" />
-            <circle cx="120" cy="8" r="1.5" fill="#FFFFFF" />
-          </svg>
-        </div>
-
-        <div class="headline-block">
-          <span class="headline-line-1">Illuminating every build.</span>
-          <span class="headline-line-2">Happy Diwali from SoWeBuild.</span>
-        </div>
-
-        <p class="editorial-message">
-          May the festival of lights bring <strong>sharp clarity to your vision</strong>, resilience to your digital systems, and <strong>enduring prosperity</strong> to everything your team creates this year.
-        </p>
-
+    <!-- Center Content Stage (Empty Canvas Slot for Your Custom Content, Visuals, or Graphics) -->
+    <main class="empty-stage">
+      <div class="content-canvas">
+        <!-- INSERT YOUR CUSTOM POST GRAPHICS, TEXT, OR CARDS HERE -->
+        <!-- Example: <img src="your-artwork.png" style="max-width: 100%; max-height: 720px; object-fit: contain; border-radius: 16px;" alt="Post Graphic" /> -->
       </div>
-
-      <!-- Pillars -->
-      <div class="pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-num">PILLAR 01</div>
-          <div class="pillar-title">Clarity of Vision</div>
-          <div class="pillar-desc">Cutting out fluff to focus on core architecture and direct communication.</div>
-        </div>
-        <div class="pillar-card">
-          <div class="pillar-num">PILLAR 02</div>
-          <div class="pillar-title">Resilient Systems</div>
-          <div class="pillar-desc">Engineering software and automations built to scale reliably into production.</div>
-        </div>
-        <div class="pillar-card">
-          <div class="pillar-num">PILLAR 03</div>
-          <div class="pillar-title">Enduring Growth</div>
-          <div class="pillar-desc">Empowering brands with 100% intellectual property ownership.</div>
-        </div>
-      </div>
-
     </main>
 
     <!-- Footer Bar -->
     <footer class="footer-bar">
       <div class="footer-left">
         <div class="founder-note">
-          Engineered with craft · <strong>Om Thakur & Team</strong>
+          Engineered with craft · <strong>SoWeBuild</strong>
         </div>
       </div>
 

@@ -18,7 +18,7 @@ In software, design, and product engineering, the greatest breakthroughs come wh
 May this festival of lights bring sharp clarity to your vision, resilience to your digital systems, and compounding prosperity to everything your team builds this year.
 
 Engineered with craft,
-Om Thakur and the SoWeBuild Team.
+The SoWeBuild Team.
 
 —
 Explore our work, studio standards, and builds at sowebuild.in.

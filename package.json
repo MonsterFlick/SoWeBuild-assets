@@ -1,0 +1,12 @@
+{
+  "name": "sowebuild-assets",
+  "version": "1.0.0",
+  "description": "SoWeBuild Studio Brand & Media Assets Suite",
+  "scripts": {
+    "build:catalogue": "node scripts/build-catalogue-images.cjs",
+    "build:social": "node scripts/build-social.cjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.16.0"
+  }
+}

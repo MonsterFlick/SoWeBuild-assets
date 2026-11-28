@@ -1,29 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" fill="none">
-  <!-- Background Warm Ivory -->
-  <rect width="1080" height="1080" fill="#FAF8F5" />
-  <!-- Border -->
-  <rect width="1080" height="1080" stroke="#E8DFF2" stroke-width="8" />
-  <!-- Ambient Radial Glow -->
-  <circle cx="540" cy="540" r="480" fill="url(#bgGlow)" />
-  <!-- Safe Zone Border -->
-  <circle cx="540" cy="540" r="490" stroke="#E8DFF2" stroke-width="2" />
-  <!-- Center Slash Symbol -->
-  <g transform="translate(380, 300) scale(8)">
-    <polygon points="26,2 38,2 14,58 2,58" fill="url(#symbolGrad)" filter="url(#glowFilter)" />
-  </g>
   <defs>
-    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+    
+      <linearGradient id="avg-b1" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#9333EA" />
+        <stop offset="52%" stop-color="#7C3AED" />
+        <stop offset="100%" stop-color="#5B21B6" />
+      </linearGradient>
+      <linearGradient id="avg-b2" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#A78BFA" />
+        <stop offset="55%" stop-color="#7C3AED" />
+        <stop offset="100%" stop-color="#4C1D95" />
+      </linearGradient>
+      <linearGradient id="avg-bevel" x1="34" y1="7" x2="12" y2="57" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
+        <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      </linearGradient>
+    
+    <radialGradient id="avg-aura" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.16" />
-      <stop offset="60%" stop-color="#9333EA" stop-opacity="0.06" />
+      <stop offset="55%" stop-color="#9333EA" stop-opacity="0.05" />
       <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="symbolGrad" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#9333EA" />
-      <stop offset="60%" stop-color="#7C3AED" />
-      <stop offset="100%" stop-color="#6D28D9" />
-    </linearGradient>
-    <filter id="glowFilter" x="-50%" y="-50%" width="200%" height="200%">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#7C3AED" flood-opacity="0.35" />
+    <filter id="avg-shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#6D28D9" flood-opacity="0.22" />
     </filter>
   </defs>
+  <rect width="1080" height="1080" fill="#FAF8F5" />
+  <circle cx="540" cy="540" r="460" fill="url(#avg-aura)" />
+  <circle cx="540" cy="540" r="484" stroke="#E6DDF5" stroke-width="3" />
+  <g transform="translate(240, 240) scale(9.375)" filter="url(#avg-shadow)">
+    
+    <path d="M 32.46 8.01 Q 33.35 6.00 35.55 6.00 L 44.15 6.00 Q 46.35 6.00 45.46 8.01 L 24.24 55.99 Q 23.35 58.00 21.15 58.00 L 12.55 58.00 Q 10.35 58.00 11.24 55.99 Z" fill="url(#avg-b1)" />
+    <path d="M 33.47 7.93 Q 33.80 7.20 34.60 7.20 L 35.70 7.20 Q 36.50 7.20 36.17 7.93 L 14.73 56.07 Q 14.40 56.80 13.60 56.80 L 12.50 56.80 Q 11.70 56.80 12.03 56.07 Z" fill="url(#avg-bevel)" />
+    <path d="M 39.73 30.01 Q 40.62 28.00 42.82 28.00 L 51.42 28.00 Q 53.62 28.00 52.73 30.01 L 41.24 55.99 Q 40.35 58.00 38.15 58.00 L 29.55 58.00 Q 27.35 58.00 28.24 55.99 Z" fill="url(#avg-b2)" />
+  
+  </g>
 </svg>

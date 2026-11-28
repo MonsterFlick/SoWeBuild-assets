@@ -1,0 +1,282 @@
+/**
+ * SoWeBuild Book & eBook Publishing Stylesheet (v2.0)
+ * Imports tokens/brand.tokens.css directly.
+ * Default Trim: 6in x 9in Trade Book (add class="format-a4" on <body> for A4 Digital Playbooks).
+ */
+
+@import url('../tokens/brand.tokens.css');
+
+@page {
+  size: 6in 9in;
+  margin: 0;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  background: #E4E1DB;
+  font-family: var(--font-sans);
+  color: var(--swb-ink);
+}
+
+/* ==========================================================================
+   BOOK PAGE CONTAINER (6in x 9in default, A4 optional)
+   ========================================================================== */
+.book-page {
+  width: 6in;
+  height: 9in;
+  max-height: 9in;
+  min-height: 9in;
+  margin: 0 auto;
+  padding: 17mm 16mm 18mm 18mm;
+  background: var(--swb-alabaster);
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+  display: flex;
+  flex-direction: column;
+}
+
+body.format-a4 .book-page {
+  width: 210mm;
+  height: 297mm;
+  max-height: 297mm;
+  min-height: 297mm;
+  padding: 20mm 18mm 20mm 22mm;
+}
+
+.book-page.paper {
+  background: var(--swb-paper);
+}
+
+.book-page.cover-dark {
+  background: var(--swb-ink);
+  color: var(--swb-alabaster);
+}
+
+@media screen {
+  body { padding: 24px 0; }
+  .book-page { box-shadow: 0 14px 44px rgba(20, 14, 36, 0.14); margin-bottom: 24px; }
+}
+
+@media print {
+  html, body { background: transparent; padding: 0; }
+  .book-page { box-shadow: none; margin: 0; }
+}
+
+/* Subtle Ambient Glow & Hairline Frame */
+.book-glow {
+  position: absolute;
+  top: -80px; right: -80px;
+  width: 320px; height: 320px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.10) 0%, rgba(147, 51, 234, 0.04) 48%, transparent 72%);
+  pointer-events: none;
+}
+
+.book-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(109, 40, 217, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(109, 40, 217, 0.035) 1px, transparent 1px);
+  background-size: 36px 36px;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   COVER PAGE LAYOUT
+   ========================================================================== */
+.cover-wrap {
+  position: relative; z-index: 2;
+  height: 100%;
+  display: flex; flex-direction: column; justify-content: space-between;
+  border: 1px solid var(--swb-hairline);
+  border-radius: 14px;
+  padding: 28px 30px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.cover-top {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-bottom: 16px; border-bottom: 1px solid var(--swb-hairline);
+}
+
+.book-eyebrow {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-mono); font-size: 7.5pt; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.12em;
+  color: var(--swb-deep-violet); background: var(--swb-lilac);
+  border: 1px solid var(--swb-hairline); padding: 4px 11px; border-radius: 9999px;
+}
+
+.cover-title-block {
+  margin: auto 0;
+}
+
+.cover-title-1 {
+  font-size: 33pt; font-weight: 800; letter-spacing: -0.04em;
+  line-height: 1.06; color: var(--swb-ink); display: block;
+}
+
+.cover-title-2 {
+  font-family: var(--font-serif); font-style: italic; font-weight: 400;
+  font-size: 36pt; line-height: 1.04; color: var(--swb-royal-violet);
+  display: block; margin-top: 4px;
+}
+
+.cover-subtitle {
+  margin-top: 16px; font-size: 10.5pt; line-height: 1.58; color: var(--swb-charcoal);
+  max-width: 92%;
+}
+
+.cover-rule {
+  height: 2px; width: 72px; background: var(--swb-grad-emblem);
+  border-radius: 2px; margin: 20px 0 14px;
+}
+
+.cover-footer {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  border-top: 1px solid var(--swb-hairline); padding-top: 16px;
+}
+
+.cover-author { font-size: 10pt; font-weight: 700; color: var(--swb-ink); }
+.cover-imprint {
+  font-family: var(--font-mono); font-size: 7.5pt; color: var(--swb-muted);
+  text-transform: uppercase; letter-spacing: 0.1em; margin-top: 2px;
+}
+
+/* ==========================================================================
+   RUNNING HEADER & PAGE FOLIO
+   ========================================================================== */
+.running-header {
+  display: flex; justify-content: space-between; align-items: center;
+  font-family: var(--font-mono); font-size: 7pt; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.1em; color: var(--swb-muted);
+  padding-bottom: 8px; margin-bottom: 14px;
+  border-bottom: 1px solid var(--swb-hairline-light);
+  flex-shrink: 0;
+}
+
+.running-footer {
+  margin-top: auto;
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 10px; border-top: 1px solid var(--swb-hairline-light);
+  font-family: var(--font-mono); font-size: 7.5pt; color: var(--swb-muted);
+  flex-shrink: 0;
+}
+
+.page-folio {
+  font-weight: 700; color: var(--swb-deep-violet);
+  background: var(--swb-lilac); border: 1px solid var(--swb-hairline);
+  padding: 2px 8px; border-radius: 9999px;
+}
+
+/* ==========================================================================
+   TABLE OF CONTENTS
+   ========================================================================== */
+.toc-list {
+  display: flex; flex-direction: column; gap: 10px; margin-top: 16px;
+}
+
+.toc-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+  padding: 10px 14px; background: var(--swb-white);
+  border: 1px solid var(--swb-hairline); border-radius: 10px;
+}
+
+.toc-num {
+  font-family: var(--font-mono); font-size: 8pt; font-weight: 700;
+  color: var(--swb-royal-violet); min-width: 28px;
+}
+
+.toc-info { flex: 1; }
+.toc-title { font-size: 10.5pt; font-weight: 700; color: var(--swb-ink); }
+.toc-desc { font-size: 8.5pt; color: var(--swb-charcoal); margin-top: 2px; }
+
+.toc-page {
+  font-family: var(--font-mono); font-size: 9pt; font-weight: 700; color: var(--swb-ink);
+}
+
+/* ==========================================================================
+   CHAPTER OPENER & EDITORIAL READING TYPOGRAPHY
+   ========================================================================== */
+.chapter-opener {
+  margin-top: 8px; margin-bottom: 16px;
+  padding-bottom: 14px; border-bottom: 1px solid var(--swb-hairline);
+}
+
+.chapter-title {
+  font-size: 24pt; font-weight: 800; letter-spacing: -0.03em;
+  line-height: 1.12; color: var(--swb-ink); margin-top: 10px;
+}
+
+.chapter-subtitle {
+  font-family: var(--font-serif); font-style: italic; font-weight: 400;
+  font-size: 25pt; line-height: 1.1; color: var(--swb-royal-violet); margin-top: 2px;
+}
+
+.prose p {
+  font-size: 9.8pt; line-height: 1.62; color: var(--swb-charcoal);
+  margin-bottom: 10px;
+}
+
+.prose p strong { color: var(--swb-ink); font-weight: 700; }
+
+.prose h2 {
+  font-size: 13pt; font-weight: 700; letter-spacing: -0.02em;
+  color: var(--swb-ink); margin: 14px 0 6px;
+}
+
+.prose h3 {
+  font-size: 10.5pt; font-weight: 700; color: var(--swb-deep-violet);
+  margin: 10px 0 4px;
+}
+
+/* Studio Pull-Quote */
+.pull-quote {
+  margin: 14px 0; padding: 12px 16px;
+  border-top: 1px solid var(--swb-hairline);
+  border-bottom: 1px solid var(--swb-hairline);
+  text-align: center;
+}
+
+.pull-quote p {
+  font-family: var(--font-serif); font-style: italic; font-weight: 400;
+  font-size: 16.5pt; line-height: 1.3; color: var(--swb-deep-violet); margin: 0;
+}
+
+/* Studio Callout Box */
+.callout-box {
+  margin: 12px 0; padding: 11px 14px;
+  background: var(--swb-lilac);
+  border: 1px solid var(--swb-hairline);
+  border-left: 3.5px solid var(--swb-royal-violet);
+  border-radius: 10px;
+}
+
+.callout-label {
+  font-family: var(--font-mono); font-size: 7.5pt; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.1em; color: var(--swb-deep-violet);
+  margin-bottom: 4px;
+}
+
+.callout-box p { font-size: 9.2pt; line-height: 1.52; color: var(--swb-ink); margin: 0; }
+
+/* Dark Aubergine Code Block */
+.code-block {
+  margin: 12px 0; padding: 12px 14px;
+  background: var(--swb-ink); color: var(--swb-alabaster);
+  border: 1px solid var(--swb-hairline-dark); border-radius: 10px;
+  font-family: var(--font-mono); font-size: 7.8pt; line-height: 1.55;
+  white-space: pre; overflow: hidden;
+}
+
+.code-kw { color: #CEB5FD; font-weight: 600; }
+.code-fn { color: #A78BFA; }
+.code-str { color: #34D399; }
+.code-cmt { color: #8A7FA0; }

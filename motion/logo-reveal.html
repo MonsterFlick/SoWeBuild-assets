@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild v2.0 — GSAP Brand Motion Showcase</title>
+  <link rel="stylesheet" href="../tokens/brand.tokens.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: var(--swb-alabaster);
+      color: var(--swb-ink);
+      font-family: var(--font-sans);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(109, 40, 217, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(109, 40, 217, 0.04) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    .aura {
+      position: absolute;
+      width: 540px; height: 540px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.16) 0%, rgba(147, 51, 234, 0.05) 45%, transparent 72%);
+      transform: scale(0.6); opacity: 0;
+    }
+    .stage {
+      position: relative; z-index: 2;
+      display: flex; flex-direction: column; align-items: center; gap: 28px;
+    }
+    .lockup {
+      display: flex; align-items: center; gap: 24px;
+    }
+    .wordmark-mask { overflow: hidden; }
+    .wordmark {
+      font-size: 64px; font-weight: 800; letter-spacing: -0.04em; color: var(--swb-ink);
+      line-height: 1.05;
+    }
+    .wordmark .dot { color: var(--swb-royal-violet); }
+    .tagline-mask { overflow: hidden; }
+    .tagline {
+      font-family: var(--font-serif); font-style: italic; font-size: 32px; color: var(--swb-royal-violet);
+    }
+    .meta {
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--swb-muted);
+      background: var(--swb-white); border: 1px solid var(--swb-hairline);
+      padding: 8px 18px; border-radius: 9999px; box-shadow: var(--shadow-subtle);
+      opacity: 0;
+    }
+    .replay {
+      position: fixed; bottom: 28px; right: 28px; z-index: 10;
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.1em; background: var(--swb-ink); color: var(--swb-alabaster);
+      border: none; padding: 10px 18px; border-radius: 9999px; cursor: pointer;
+    }
+    .replay:hover { background: var(--swb-deep-violet); }
+  </style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="aura" id="aura"></div>
+
+  <div class="stage">
+    <div class="lockup">
+      <svg id="emblem" viewBox="0 0 64 64" width="84" height="84" fill="none">
+        <defs>
+          <linearGradient id="m-b1" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#9333EA" />
+            <stop offset="52%" stop-color="#7C3AED" />
+            <stop offset="100%" stop-color="#5B21B6" />
+          </linearGradient>
+          <linearGradient id="m-b2" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#A78BFA" />
+            <stop offset="55%" stop-color="#7C3AED" />
+            <stop offset="100%" stop-color="#4C1D95" />
+          </linearGradient>
+        </defs>
+        <path id="blade-1" d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#m-b1)" />
+        <path id="blade-2" d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#m-b2)" />
+      </svg>
+      <div class="wordmark-mask">
+        <div class="wordmark" id="wordmark">SoWeBuild<span class="dot">.</span></div>
+      </div>
+    </div>
+
+    <div class="tagline-mask">
+      <div class="tagline" id="tagline">Engineered from zero to production.</div>
+    </div>
+
+    <div class="meta" id="meta">sowebuild.in &middot; brand system v2.0</div>
+  </div>
+
+  <button class="replay" onclick="playReveal()">Replay Motion</button>
+
+  <script>
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let tl;
+
+    function playReveal() {
+      if (tl) tl.kill();
+      if (reduced) {
+        gsap.set(['#aura', '#blade-1', '#blade-2', '#wordmark', '#tagline', '#meta'], { clearProps: 'all', opacity: 1 });
+        return;
+      }
+      tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
+      tl.fromTo('#aura', { scale: 0.55, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.25 })
+        .fromTo('#blade-1', { y: 42, opacity: 0 }, { y: 0, opacity: 1, duration: 0.75 }, 0.1)
+        .fromTo('#blade-2', { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7 }, 0.22)
+        .fromTo('#wordmark', { y: '105%', opacity: 0 }, { y: '0%', opacity: 1, duration: 0.85 }, 0.28)
+        .fromTo('#tagline', { y: '110%', opacity: 0 }, { y: '0%', opacity: 1, duration: 0.8 }, 0.48)
+        .fromTo('#meta', { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: 'power3.out' }, 0.65);
+    }
+
+    window.addEventListener('load', playReveal);
+  </script>
+</body>
+</html>

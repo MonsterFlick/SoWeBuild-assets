@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SoWeBuild — Instagram Story / Reel Cover Template (1080x1920)</title>
+  <link rel="stylesheet" href="../social-base.css">
+  <style>
+    .story-mid { display: flex; flex-direction: column; gap: 26px; width: 100%; }
+    .story-card { padding: 48px 44px; border-radius: 26px; }
+    .story-emblem {
+      width: 132px; height: 132px; border-radius: 32px;
+      background: var(--swb-alabaster); border: 1.5px solid var(--swb-hairline);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: var(--shadow-card); margin-bottom: 28px;
+    }
+    .story-list {
+      width: 100%; display: flex; flex-direction: column; gap: 14px;
+    }
+    .story-row {
+      background: var(--swb-white); border: 1px solid var(--swb-hairline);
+      border-radius: 18px; padding: 22px 26px; box-shadow: var(--shadow-subtle);
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .sr-left { display: flex; align-items: center; gap: 16px; }
+    .sr-num {
+      font-family: var(--font-mono); font-size: 13px; font-weight: 700;
+      color: var(--swb-deep-violet); background: var(--swb-lilac);
+      border: 1px solid var(--swb-hairline); padding: 6px 12px; border-radius: 10px;
+    }
+    .sr-title { font-size: 20px; font-weight: 700; color: var(--swb-ink); }
+    .sr-sub { font-size: 14px; color: var(--swb-charcoal); margin-top: 2px; }
+    .cta-pill {
+      align-self: center;
+      background: var(--swb-ink); color: var(--swb-alabaster);
+      font-family: var(--font-mono); font-size: 16px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 18px 38px; border-radius: 9999px; box-shadow: var(--shadow-elevated);
+    }
+  </style>
+</head>
+<body class="canvas-story">
+  <div class="bg-ambient-top"></div>
+  <div class="bg-ambient-bottom"></div>
+  <div class="grid-lines"></div>
+  <div class="frame-border">
+    <span class="corner-mark tl">+</span>
+    <span class="corner-mark tr">+</span>
+    <span class="corner-mark bl">+</span>
+    <span class="corner-mark br">+</span>
+  </div>
+
+  <div class="post-wrapper">
+    <header class="header-bar">
+      <div class="brand-lockup">
+        <div class="brand-symbol-box">
+          <svg viewBox="0 0 64 64" width="32" height="32" fill="none">
+            <defs>
+              <linearGradient id="st-b1" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/>
+              </linearGradient>
+              <linearGradient id="st-b2" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/>
+              </linearGradient>
+            </defs>
+            <path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#st-b1)"/>
+            <path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#st-b2)"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+          <div class="brand-tagline">Engineered from zero to production</div>
+        </div>
+      </div>
+      <div class="header-meta-pill"><span class="pill-dot"></span>Studio Update</div>
+    </header>
+
+    <main class="story-mid">
+      <div class="hero-card story-card">
+        <div class="story-emblem">
+          <svg viewBox="0 0 64 64" width="80" height="80" fill="none">
+            <defs>
+              <linearGradient id="stc-b1" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/>
+              </linearGradient>
+              <linearGradient id="stc-b2" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/>
+              </linearGradient>
+            </defs>
+            <path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#stc-b1)"/>
+            <path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#stc-b2)"/>
+          </svg>
+        </div>
+        <div class="eyebrow-tag" style="font-size:12.5px;">Direct Engineering Studio</div>
+        <span class="headline-line-1">Ready to build?</span>
+        <span class="headline-line-2">Let's ship it together.</span>
+        <p class="editorial-message" style="font-size:21px;margin-top:18px;">
+          Websites, custom software, AI agents, and high-converting Meta growth under one roof.
+        </p>
+      </div>
+
+      <div class="story-list">
+        <div class="story-row">
+          <div class="sr-left">
+            <span class="sr-num">01</span>
+            <div>
+              <div class="sr-title">Websites &amp; Landing Pages</div>
+              <div class="sr-sub">Responsive builds starting at &#8377;25,000</div>
+            </div>
+          </div>
+        </div>
+        <div class="story-row">
+          <div class="sr-left">
+            <span class="sr-num">02</span>
+            <div>
+              <div class="sr-title">Custom Software &amp; AI Automation</div>
+              <div class="sr-sub">Full-stack apps, WhatsApp bots &amp; CRM pipelines</div>
+            </div>
+          </div>
+        </div>
+        <div class="story-row">
+          <div class="sr-left">
+            <span class="sr-num">03</span>
+            <div>
+              <div class="sr-title">Social Media &amp; Video Production</div>
+              <div class="sr-sub">Monthly packages starting at &#8377;14,999/mo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-pill">DM "BUILD" OR VISIT SOWEBUILD.IN</div>
+    </main>
+
+    <footer class="footer-bar">
+      <div class="founder-note" style="font-size:16px;"><strong>@sowebuild.in</strong> &middot; Mumbai, India</div>
+      <div class="status-badge" style="font-size:12px;"><span class="status-dot"></span>BOOKING Q4 SPRINTS</div>
+    </footer>
+  </div>
+</body>
+</html>

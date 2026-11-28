@@ -2,312 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>SoWeBuild - Instagram Post Template Portrait (1080x1350)</title>
+  <title>SoWeBuild — Happy Diwali Instagram Post (1080x1350)</title>
+  <link rel="stylesheet" href="../social-base.css">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
-
-    :root {
-      --swb-ivory: #FAF8F5;
-      --swb-white: #FFFFFF;
-      --swb-ink: #161124;
-      --swb-royal-violet: #7C3AED;
-      --swb-deep-violet: #6D28D9;
-      --swb-electric-flare: #9333EA;
-      --swb-lavender-mist: #F5EDFA;
-      --swb-hairline: #E8DFF2;
-      --swb-charcoal: #5A5068;
-      --swb-muted: #8C8299;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-serif: 'Instrument Serif', Georgia, serif;
-      --font-mono: 'JetBrains Mono', monospace;
+    .diya-stage {
+      position: relative; width: 220px; height: 165px;
+      display: flex; align-items: center; justify-content: center;
+      margin: 4px 0 14px;
     }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    body {
-      width: 1080px;
-      height: 1350px;
-      background: var(--swb-ivory);
-      color: var(--swb-ink);
-      font-family: var(--font-sans);
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
-
-    /* Ambient Brand Radial Glows */
-    .bg-ambient-top {
-      position: absolute;
-      top: -120px;
-      right: -100px;
-      width: 700px;
-      height: 700px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(124, 58, 237, 0.09) 0%, rgba(147, 51, 234, 0.04) 45%, transparent 70%);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .bg-ambient-center {
-      position: absolute;
-      top: 380px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 650px;
-      height: 650px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(124, 58, 237, 0.08) 0%, rgba(245, 237, 250, 0.5) 40%, transparent 70%);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .bg-ambient-bottom {
-      position: absolute;
-      bottom: -150px;
-      left: -100px;
-      width: 600px;
-      height: 600px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(124, 58, 237, 0.06) 0%, transparent 70%);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* Subtle Architectural Grid Lines */
-    .grid-lines {
-      position: absolute;
-      inset: 0;
-      background-image: 
-        linear-gradient(to right, rgba(124, 58, 237, 0.035) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(124, 58, 237, 0.035) 1px, transparent 1px);
-      background-size: 80px 80px;
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    /* Outer Boundary Hairline Frame with Coordinate Crosshairs */
-    .frame-border {
-      position: absolute;
-      top: 44px;
-      left: 44px;
-      right: 44px;
-      bottom: 44px;
-      border: 1px solid var(--swb-hairline);
-      border-radius: 28px;
-      pointer-events: none;
-      z-index: 2;
-    }
-
-    .corner-mark {
-      position: absolute;
-      font-family: var(--font-mono);
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--swb-royal-violet);
-      opacity: 0.7;
-    }
-    .corner-mark.tl { top: -8px; left: -6px; }
-    .corner-mark.tr { top: -8px; right: -6px; }
-    .corner-mark.bl { bottom: -8px; left: -6px; }
-    .corner-mark.br { bottom: -8px; right: -6px; }
-
-    /* Main Content Wrapper (Preserves Safe Margins for Header, Sides & Footer) */
-    .post-wrapper {
-      position: relative;
-      z-index: 10;
-      width: 100%;
-      height: 100%;
-      padding: 76px 80px 68px 80px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    /* --------------------------------------------------------------------------
-       HEADER BAR
-       -------------------------------------------------------------------------- */
-    .header-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--swb-hairline);
-    }
-
-    .brand-lockup {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .brand-symbol-box {
-      width: 54px;
-      height: 54px;
-      background: var(--swb-white);
-      border: 1px solid var(--swb-hairline);
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 10px rgba(124, 58, 237, 0.08);
-    }
-
-    .brand-text-block {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .brand-name {
-      font-family: var(--font-sans);
-      font-size: 27px;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      color: var(--swb-ink);
-      line-height: 1.1;
-    }
-
-    .brand-name .dot {
-      color: var(--swb-royal-violet);
-    }
-
-    .brand-tagline {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--swb-muted);
-    }
-
-    .header-meta-pill {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--swb-royal-violet);
-      background: var(--swb-lavender-mist);
-      border: 1px solid var(--swb-hairline);
-      padding: 7px 18px;
-      border-radius: 9999px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .pill-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--swb-royal-violet);
-    }
-
-    /* --------------------------------------------------------------------------
-       EMPTY INSIDE CONTENT CANVAS (READY FOR CUSTOM CONTENT / GRAPHICS)
-       -------------------------------------------------------------------------- */
-    .empty-stage {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      padding: 32px 0;
-      position: relative;
-    }
-
-    .content-canvas {
-      width: 100%;
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
-
-    /* --------------------------------------------------------------------------
-       FOOTER BAR
-       -------------------------------------------------------------------------- */
-    .footer-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 24px;
-      border-top: 1px solid var(--swb-hairline);
-    }
-
-    .footer-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .founder-note {
-      font-size: 14.5px;
-      color: var(--swb-charcoal);
-      font-weight: 500;
-    }
-
-    .founder-note strong {
-      color: var(--swb-ink);
-      font-weight: 700;
-    }
-
-    .footer-right {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .status-badge {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 700;
-      color: #059669;
-      background: #ECFDF5;
-      border: 1px solid #A7F3D0;
-      padding: 5px 12px;
-      border-radius: 9999px;
-      letter-spacing: 0.06em;
-    }
-
-    .status-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #10B981;
-    }
-
-    .domain-url {
-      font-family: var(--font-mono);
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--swb-royal-violet);
-      letter-spacing: 0.04em;
-    }
+    .hero-stack { display: flex; flex-direction: column; gap: 20px; width: 100%; }
   </style>
 </head>
-<body>
-
-  <!-- Ambient background glow layers -->
+<body class="canvas-portrait">
   <div class="bg-ambient-top"></div>
-  <div class="bg-ambient-center"></div>
   <div class="bg-ambient-bottom"></div>
   <div class="grid-lines"></div>
-
-  <!-- Geometric Frame Border with Corner Crosshairs -->
   <div class="frame-border">
     <span class="corner-mark tl">+</span>
     <span class="corner-mark tr">+</span>
@@ -316,60 +25,101 @@
   </div>
 
   <div class="post-wrapper">
-
-    <!-- Header Bar -->
     <header class="header-bar">
       <div class="brand-lockup">
         <div class="brand-symbol-box">
-          <svg viewBox="0 0 40 60" width="22" height="34" fill="none">
-            <polygon points="26,2 38,2 14,58 2,58" fill="url(#brandSlash)" />
+          <svg viewBox="0 0 64 64" width="32" height="32" fill="none">
             <defs>
-              <linearGradient id="brandSlash" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#9333EA" />
-                <stop offset="50%" stop-color="#7C3AED" />
-                <stop offset="100%" stop-color="#6D28D9" />
+              <linearGradient id="dp-b1" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/>
+              </linearGradient>
+              <linearGradient id="dp-b2" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/>
               </linearGradient>
             </defs>
+            <path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#dp-b1)"/>
+            <path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#dp-b2)"/>
           </svg>
         </div>
-        <div class="brand-text-block">
+        <div>
           <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
           <div class="brand-tagline">Engineered from zero to production</div>
         </div>
       </div>
-
-      <div class="header-meta-pill">
-        <span class="pill-dot"></span>
-        <span class="pill-text">Festival of Lights · 2026</span>
-      </div>
+      <div class="header-meta-pill"><span class="pill-dot"></span>Festival of Lights &middot; 2026</div>
     </header>
 
-    <!-- Center Content Stage (Empty Canvas Slot for Your Custom Content, Visuals, or Graphics) -->
-    <main class="empty-stage">
-      <div class="content-canvas">
-        <!-- INSERT YOUR CUSTOM POST GRAPHICS, TEXT, OR CARDS HERE -->
-        <!-- Example: <img src="your-artwork.png" style="max-width: 100%; max-height: 860px; object-fit: contain; border-radius: 20px;" alt="Post Graphic" /> -->
+    <main class="hero-stack">
+      <div class="hero-card">
+        <div class="eyebrow-tag">Clarity over complexity &middot; Light over darkness</div>
+
+        <div class="diya-stage">
+          <svg viewBox="0 0 240 180" width="220" height="165" fill="none" style="overflow:visible;">
+            <defs>
+              <linearGradient id="diya-body" x1="30" y1="110" x2="210" y2="165" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9333EA"/><stop offset="50%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/>
+              </linearGradient>
+              <linearGradient id="diya-rim" x1="30" y1="110" x2="210" y2="110" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#CEB5FD"/><stop offset="50%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#A78BFA"/>
+              </linearGradient>
+              <linearGradient id="flame-core" x1="120" y1="15" x2="120" y2="108" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9333EA"/><stop offset="42%" stop-color="#7C3AED"/><stop offset="86%" stop-color="#F3EEFF"/><stop offset="100%" stop-color="#FFFFFF"/>
+              </linearGradient>
+              <filter id="v-glow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="b1"/>
+                <feGaussianBlur in="SourceGraphic" stdDeviation="20" result="b2"/>
+                <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <circle cx="120" cy="62" r="56" fill="#F3EEFF" opacity="0.85"/>
+            <circle cx="120" cy="62" r="38" fill="#E4D7FE" opacity="0.65" filter="url(#v-glow)"/>
+            <path d="M86 152 C86 166, 97 172, 120 172 C143 172, 154 166, 154 152 Z" fill="#F3EEFF" stroke="#E6DDF5" stroke-width="1.5"/>
+            <line x1="96" y1="172" x2="144" y2="172" stroke="#6D28D9" stroke-width="2" stroke-linecap="round"/>
+            <path d="M30 110 C40 156, 85 164, 120 164 C155 164, 200 156, 210 110 C185 124, 145 132, 120 132 C95 132, 55 124, 30 110 Z" fill="url(#diya-body)"/>
+            <ellipse cx="120" cy="112" rx="90" ry="11" fill="#140E24"/>
+            <ellipse cx="120" cy="111" rx="89" ry="9" fill="#2E1065"/>
+            <ellipse cx="120" cy="110" rx="90" ry="10" fill="none" stroke="url(#diya-rim)" stroke-width="2"/>
+            <path d="M120 15 C104 52, 90 78, 90 98 C90 114, 103 124, 120 124 C137 124, 150 114, 150 98 C150 78, 136 52, 120 15 Z" fill="#7C3AED" opacity="0.22" filter="url(#v-glow)"/>
+            <path d="M120 22 C108 56, 96 80, 96 98 C96 112, 107 120, 120 120 C133 120, 144 112, 144 98 C144 80, 132 56, 120 22 Z" fill="url(#flame-core)"/>
+            <path d="M120 50 C114 68, 108 82, 108 94 C108 103, 113 109, 120 109 C127 109, 132 103, 132 94 C132 82, 126 68, 120 50 Z" fill="#FFFFFF"/>
+            <circle cx="120" cy="8" r="3" fill="#7C3AED" filter="url(#v-glow)"/>
+          </svg>
+        </div>
+
+        <span class="headline-line-1">Illuminating every build.</span>
+        <span class="headline-line-2">Happy Diwali from SoWeBuild.</span>
+
+        <p class="editorial-message">
+          May the festival of lights bring <strong>sharp clarity to your vision</strong>, resilience to your digital systems, and <strong>enduring prosperity</strong> to everything your team ships this year.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-num">PILLAR 01</div>
+          <div class="pillar-title">Clarity of Vision</div>
+          <div class="pillar-desc">Cutting out agency fluff to focus on core product architecture and measurable growth.</div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-num">PILLAR 02</div>
+          <div class="pillar-title">Resilient Systems</div>
+          <div class="pillar-desc">Engineering software, AI automations, and web platforms built to scale into production.</div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-num">PILLAR 03</div>
+          <div class="pillar-title">Enduring Growth</div>
+          <div class="pillar-desc">Empowering founders with 100% intellectual property ownership and zero lock-in.</div>
+        </div>
       </div>
     </main>
 
-    <!-- Footer Bar -->
     <footer class="footer-bar">
-      <div class="footer-left">
-        <div class="founder-note">
-          Engineered with craft · <strong>SoWeBuild</strong>
-        </div>
-      </div>
-
+      <div class="founder-note">Engineered with craft &middot; <strong>Om Thakur &amp; Team</strong></div>
       <div class="footer-right">
-        <div class="status-badge">
-          <span class="status-dot"></span>
-          ACTIVE STUDIO
-        </div>
+        <div class="status-badge"><span class="status-dot"></span>ACTIVE STUDIO</div>
         <div class="domain-url">sowebuild.in</div>
       </div>
     </footer>
-
   </div>
-
 </body>
 </html>

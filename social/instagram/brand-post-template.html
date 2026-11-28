@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SoWeBuild — Brand Showcase Post Template (1080x1350)</title>
+  <link rel="stylesheet" href="../social-base.css">
+  <style>
+    .hero-stack { display: flex; flex-direction: column; gap: 22px; width: 100%; }
+    .emblem-orb {
+      width: 124px; height: 124px; border-radius: 30px;
+      background: var(--swb-alabaster); border: 1.5px solid var(--swb-hairline);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: var(--shadow-card); margin-bottom: 22px;
+    }
+    .spec-strip {
+      width: 100%; background: var(--swb-ink); color: var(--swb-alabaster);
+      border-radius: 18px; padding: 22px 28px;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: left;
+    }
+    .sp-lbl {
+      font-family: var(--font-mono); font-size: 10px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.1em; color: #A78BFA; margin-bottom: 4px;
+    }
+    .sp-val { font-size: 15px; font-weight: 700; color: #FAF8F5; }
+  </style>
+</head>
+<body class="canvas-portrait">
+  <div class="bg-ambient-top"></div>
+  <div class="bg-ambient-bottom"></div>
+  <div class="grid-lines"></div>
+  <div class="frame-border">
+    <span class="corner-mark tl">+</span>
+    <span class="corner-mark tr">+</span>
+    <span class="corner-mark bl">+</span>
+    <span class="corner-mark br">+</span>
+  </div>
+
+  <div class="post-wrapper">
+    <header class="header-bar">
+      <div class="brand-lockup">
+        <div class="brand-symbol-box">
+          <svg viewBox="0 0 64 64" width="32" height="32" fill="none">
+            <defs>
+              <linearGradient id="bp-b1" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/>
+              </linearGradient>
+              <linearGradient id="bp-b2" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/>
+              </linearGradient>
+            </defs>
+            <path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#bp-b1)"/>
+            <path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#bp-b2)"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+          <div class="brand-tagline">Engineered from zero to production</div>
+        </div>
+      </div>
+      <div class="header-meta-pill"><span class="pill-dot"></span>Brand System v2.0</div>
+    </header>
+
+    <main class="hero-stack">
+      <div class="hero-card" style="padding:44px 44px 38px;">
+        <div class="emblem-orb">
+          <svg viewBox="0 0 64 64" width="76" height="76" fill="none">
+            <defs>
+              <linearGradient id="bpc-b1" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/>
+              </linearGradient>
+              <linearGradient id="bpc-b2" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/>
+              </linearGradient>
+            </defs>
+            <path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#bpc-b1)"/>
+            <path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#bpc-b2)"/>
+          </svg>
+        </div>
+
+        <div class="eyebrow-tag">Websites &middot; Custom Software &middot; AI Automation</div>
+        <span class="headline-line-1">Built by Engineers.</span>
+        <span class="headline-line-2">Owned 100% by your business.</span>
+        <p class="editorial-message">
+          Zero account-manager telephone games. You work directly with the developers and designers shipping your product from <strong>first wireframe to live production</strong>.
+        </p>
+      </div>
+
+      <div class="spec-strip">
+        <div>
+          <div class="sp-lbl">Web &amp; UI</div>
+          <div class="sp-val">Next.js + GSAP</div>
+        </div>
+        <div>
+          <div class="sp-lbl">Automation</div>
+          <div class="sp-val">AI &amp; WhatsApp</div>
+        </div>
+        <div>
+          <div class="sp-lbl">Delivery</div>
+          <div class="sp-val">Milestone Sprints</div>
+        </div>
+        <div>
+          <div class="sp-lbl">Ownership</div>
+          <div class="sp-val">100% Source IP</div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer-bar">
+      <div class="founder-note">Direct Studio Inquiry &middot; <strong>+91 77568 98550</strong></div>
+      <div class="footer-right">
+        <div class="status-badge"><span class="status-dot"></span>OPEN FOR PROJECTS</div>
+        <div class="domain-url">sowebuild.in</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

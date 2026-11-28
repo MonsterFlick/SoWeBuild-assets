@@ -1,99 +1,88 @@
-# SoWeBuild Brand Assets & Media Kit
+# SoWeBuild Brand System & Media Kit (v2.0)
 
-Official repository for high-resolution logos, vector lockups, social media kits, avatars, banners, and motion graphics for [SoWeBuild](https://sowebuild.in).
+Official single source of truth for **SoWeBuild** (`https://sowebuild.in`) — design tokens, outlined vector logos, 4K brand avatars and banners, agency PDFs, Book/eBook templates, motion specs, and social media generators.
 
-> 📘 **Brand Guidelines & Design System**: Read the complete [BRAND-GUIDELINES.md](BRAND-GUIDELINES.md) for full font specifications, the 2-line headline standard, color palette rules, and UI component standards.
+> **Master Brand & Engineering Bible:** Read [BRAND-GUIDELINES.md](BRAND-GUIDELINES.md) for the complete v2.0 specification covering **Websites** (Next.js + Tailwind v4 + Lenis + GSAP + Motion + Animate UI Hugeicons/Lucide), **Books & eBooks**, **Agency PDFs**, and **Social Media Posts**.
 
 ---
 
-## 🎨 Color Tokens (Ivory Violet)
+## Color System (Electric Royal Violet on Warm Alabaster)
 
-| Token Name | Hex | OKLCH | RGB | Role |
+| Token Name | CSS Variable | Hex | OKLCH | Role |
 | :--- | :--- | :--- | :--- | :--- |
-| **Warm Ivory** | `#FAF8F5` | `oklch(0.98 0.008 80)` | `250, 248, 245` | Canvas background |
-| **Deep Purple Ink** | `#161124` | `oklch(0.18 0.04 300)` | `22, 17, 36` | Headings, bold text, dark surface (Zero pure black) |
-| **Royal Violet** | `#7C3AED` | `oklch(0.58 0.24 290)` | `124, 58, 237` | Primary studio accent, brand glyphs, CTA |
-| **Accent Hover** | `#6D28D9` | `oklch(0.51 0.23 290)` | `109, 40, 217` | Hover states, active rings |
-| **Hairline Border**| `#E8DFF2` | `oklch(0.91 0.02 310)` | `232, 223, 242` | Frame borders, divider strokes |
-| **Pure Surface** | `#FFFFFF` | `oklch(1.0 0 0)` | `255, 255, 255` | Card surfaces, modals |
+| **Warm Alabaster** | `--swb-alabaster` | `#FAF8F5` | `oklch(0.980 0.007 80)` | Primary off-white canvas (web, PDFs, social) |
+| **Warm Paper** | `--swb-paper` | `#F4F1EA` | `oklch(0.958 0.011 82)` | Editorial / book surface & alternating web bands |
+| **Pure Surface** | `--swb-white` | `#FFFFFF` | `oklch(1.000 0 0)` | Elevated cards, modals, pricing tables |
+| **Soft Lilac** | `--swb-lilac` | `#F3EEFF` | `oklch(0.955 0.028 295)` | Eyebrow pills, icon containers, soft tints |
+| **Deep Aubergine Ink** | `--swb-ink` | `#140E24` | `oklch(0.168 0.044 295)` | Headings, dark buttons, dark canvas (**zero pure black**) |
+| **Royal Violet** | `--swb-royal-violet` | `#7C3AED` | `oklch(0.541 0.246 293)` | Brand accent, logo period, italic serif highlights |
+| **Deep Royal Violet** | `--swb-deep-violet` | `#6D28D9` | `oklch(0.491 0.243 292)` | Accessible primary CTA buttons & small violet text |
+| **Electric Flare** | `--swb-electric-flare` | `#9333EA` | `oklch(0.558 0.252 302)` | Emblem top highlight & ambient glow aura |
+| **Hairline Violet** | `--swb-hairline` | `#E6DDF5` | `oklch(0.905 0.030 298)` | Card borders, rules, and table grids |
 
 ---
 
-## 📂 Directory Structure
+## Typography, Icons & Web Motion Stack
 
-```
+- **Typography Trio (Google Fonts):** `Plus Jakarta Sans` (Display / UI / Body) + `Instrument Serif Italic` (Editorial Payoff & Pull-Quotes) + `JetBrains Mono` (Eyebrows, Prices, Code & Folios)
+- **Animated & Static Icons:** [Animate UI Hugeicons](https://animate-ui.com/docs/icons/hugeicons) (primary) + [Animate UI Lucide](https://animate-ui.com/docs/icons/lucide-icons) (utility fallback), standardized at `1.75px` rounded stroke
+- **Web Motion Stack:** **Lenis** smooth scroll synced directly to **GSAP's ticker** (`ScrollTrigger` for scroll choreography) + **Motion (`motion/react`)** for React UI transitions and Animate UI icon physics
+
+---
+
+## Directory Structure
+
+```text
 SoWeBuild-assets/
-├── BRAND-GUIDELINES.md # Full design system, fonts, colors & component rules
-├── logos/              # Official SVG & PNG wordmarks, symbols, and stacked lockups
-├── avatars/            # 4K UHD profile pictures, circular crops, and glow marks
-├── banners/            # High-res social covers (LinkedIn, Twitter/X)
-├── motion/             # 1080p 60fps lossless animated video (MP4) and GIF loop
-└── scripts/            # Node.js Canvas generation scripts for 4K media kit
+├── BRAND-GUIDELINES.md     # Single master guideline (Web, Books, PDFs, Social, Icons, Motion)
+├── tokens/
+│   ├── brand.tokens.json   # W3C machine-readable design tokens
+│   ├── brand.tokens.css    # Drop-in CSS custom properties + dark theme
+│   └── motion.tokens.ts    # Canonical Lenis, GSAP & Motion physics constants
+├── logos/                  # Elevated Precision Emblem & pure outlined SoWeBuild. SVGs, 4K PNGs, ICO
+├── avatars/                # 4K UHD (2160x2160) profile pictures & Apple Touch Icon
+├── banners/                # v2.0 Open Graph (1200x630), LinkedIn (3168x792), X (3000x1000)
+├── motion/                 # Interactive GSAP logo reveal (logo-reveal.html) & motion loops
+├── books/                  # 6in x 9in & A4 Book/eBook publishing CSS & starter playbook PDF
+├── PDFs/                   # All 11 centralized production agency PDFs
+├── pdf-templates/          # Source templates, proposal-base.css & build-pdf.cjs
+├── Service_Catalogue/      # Complete Service Pricing Catalogue source & PDF
+├── Sales_Documents/        # Proposal & Quotation Templates source & PDFs
+├── Client_Documents/       # Terms & Conditions, Client Onboarding & Project Brief
+├── social/                 # Unified social-base.css & Instagram 4:5, 1:1, 9:16 templates/PNGs
+└── scripts/                # Master Node/Puppeteer builders (brand kit, books, social)
 ```
 
 ---
 
-## 🏛️ Logos & Marks (`/logos`)
+## Logos & Marks (`/logos`)
 
-| Preview | Asset | Format | Dimensions | Usage |
-| :---: | :--- | :---: | :---: | :--- |
-| <img src="logos/sowebuild-logo-light.svg" width="180" /> | [sowebuild-logo-light.svg](logos/sowebuild-logo-light.svg) | SVG | Vector | Primary horizontal lockup for light/ivory backgrounds |
-| <img src="logos/sowebuild-logo-light.png" width="180" /> | [sowebuild-logo-light.png](logos/sowebuild-logo-light.png) | PNG | 3840×1080 | 4K raster lockup for presentations & documents |
-| <img src="logos/sowebuild-logo-dark.svg" width="180" /> | [sowebuild-logo-dark.svg](logos/sowebuild-logo-dark.svg) | SVG | Vector | Horizontal lockup for dark surfaces |
-| <img src="logos/sowebuild-logo-dark.png" width="180" /> | [sowebuild-logo-dark.png](logos/sowebuild-logo-dark.png) | PNG | 3840×1080 | 4K raster dark lockup |
-| <img src="logos/sowebuild-logo-stacked.svg" width="120" /> | [sowebuild-logo-stacked.svg](logos/sowebuild-logo-stacked.svg) | SVG | Vector | Centered stacked lockup |
-| <img src="logos/sowebuild-symbol.svg" width="60" /> | [sowebuild-symbol.svg](logos/sowebuild-symbol.svg) | SVG | Vector | Standalone 56° slash glyph |
-| <img src="logos/sowebuild-symbol.png" width="60" /> | [sowebuild-symbol.png](logos/sowebuild-symbol.png) | PNG | 2160×2160 | 4K standalone glyph raster |
-| <img src="logos/sowebuild-symbol-glow.svg" width="60" /> | [sowebuild-symbol-glow.svg](logos/sowebuild-symbol-glow.svg) | SVG | Vector | Glyph with radial violet drop shadow |
-| [sowebuild-icon.svg](logos/sowebuild-icon.svg) | SVG | Vector | Scalable vector favicon for browser tabs |
-| [sowebuild-icon.png](logos/sowebuild-icon.png) | PNG | 32×32 | Standard raster web favicon |
-| [sowebuild-favicon.ico](logos/sowebuild-favicon.ico) | ICO | Multi (48/32/16) | Native Windows/Browser favicon ICO |
+All SVG wordmarks are **100% pure outlined `<path>` vectors** (zero `<text>` nodes) compiled from `Plus Jakarta Sans ExtraBold` so they never suffer font fallback on any system.
 
----
-
-## 👤 Profile Pictures & Avatars (`/avatars`)
-
-All avatar masters are generated at **2160×2160 UHD (4K)** to guarantee crystal clarity on Retina and high-DPI displays.
-
-| Asset | Format | Resolution | Description |
+| Asset | Format | Resolution | Usage |
 | :--- | :---: | :---: | :--- |
-| [sowebuild-avatar-glow.png](avatars/sowebuild-avatar-glow.png) | PNG | 2160×2160 | Universal 4K avatar master on Warm Ivory with soft violet aura |
-| [sowebuild-avatar-glow.svg](avatars/sowebuild-avatar-glow.svg) | SVG | 1080×1080 | Scalable vector avatar master |
-| [sowebuild-instagram-pfp.png](avatars/sowebuild-instagram-pfp.png) | PNG | 2160×2160 | Optimized circular crop profile avatar |
-| [sowebuild-instagram-pfp-ring.png](avatars/sowebuild-instagram-pfp-ring.png) | PNG | 2160×2160 | Profile avatar with royal violet outer ring |
-| [sowebuild-avatar-stacked.png](avatars/sowebuild-avatar-stacked.png) | PNG | 2160×2160 | Full lockup avatar with "SoWeBuild" wordmark |
-| [sowebuild-avatar-minimal.png](avatars/sowebuild-avatar-minimal.png) | PNG | 2160×2160 | Clean unbordered slash mark |
-| [sowebuild-avatar-transparent.png](avatars/sowebuild-avatar-transparent.png) | PNG | 2160×2160 | Transparent background PNG |
-| [sowebuild-avatar-white.png](avatars/sowebuild-avatar-white.png) | PNG | 2160×2160 | Pure white background avatar |
+| [sowebuild-logo-light.svg](logos/sowebuild-logo-light.svg) / [.png](logos/sowebuild-logo-light.png) | SVG / PNG | Vector / 3840×1080 | Primary horizontal `SoWeBuild.` lockup for light surfaces |
+| [sowebuild-logo-dark.svg](logos/sowebuild-logo-dark.svg) / [.png](logos/sowebuild-logo-dark.png) | SVG / PNG | Vector / 3840×1080 | Primary horizontal `SoWeBuild.` lockup for dark ink surfaces |
+| [sowebuild-logo-stacked.svg](logos/sowebuild-logo-stacked.svg) / [-dark.svg](logos/sowebuild-logo-stacked-dark.svg) | SVG | Vector | Centered stacked lockups (light & dark) |
+| [sowebuild-symbol.svg](logos/sowebuild-symbol.svg) / [.png](logos/sowebuild-symbol.png) | SVG / PNG | Vector / 2160×2160 | Standalone Elevated Precision Emblem |
+| [sowebuild-symbol-dark.svg](logos/sowebuild-symbol-dark.svg) | SVG | Vector | Luminous emblem for dark backgrounds |
+| [sowebuild-symbol-badge.svg](logos/sowebuild-symbol-badge.svg) | SVG | Vector | Elevated squircle app badge with subtle violet aura |
+| [sowebuild-symbol-mono-ink.svg](logos/sowebuild-symbol-mono-ink.svg) / [-white.svg](logos/sowebuild-symbol-mono-white.svg) | SVG | Vector | 1-color print, stamp & foil masters |
+| [sowebuild-icon.svg](logos/sowebuild-icon.svg) / [.png](logos/sowebuild-icon.png) / [favicon.ico](logos/sowebuild-favicon.ico) | SVG / PNG / ICO | 512×512 / Multi-size | Browser favicons & PWA icons |
 
 ---
 
-## 🖼️ Social Banners & Open Graph (`/banners`)
+## Build Commands
 
-| Asset | Format | Dimensions | Platform |
-| :--- | :---: | :---: | :--- |
-| [sowebuild-og-image.png](banners/sowebuild-og-image.png) | PNG | 1200×630 (1.91:1) | Website Open Graph & Twitter summary large image card |
-| [sowebuild-banner-linkedin.png](banners/sowebuild-banner-linkedin.png) | PNG | 3168×792 (4:1) | LinkedIn Company Page cover header |
-| [sowebuild-banner-twitter.png](banners/sowebuild-banner-twitter.png) | PNG | 3000×1000 (3:1) | Twitter / X header banner |
-
----
-
-## 🎬 Motion & Video (`/motion`)
-
-| Asset | Format | Resolution / FPS | Description |
-| :--- | :---: | :---: | :--- |
-| [sowebuild-animated.mp4](motion/sowebuild-animated.mp4) | MP4 | 1920×1080 @ 60 FPS | Lossless H.264 smooth flare reveal loop |
-| [sowebuild-animated.gif](motion/sowebuild-animated.gif) | GIF | 1200×675 @ 25 FPS | Optimized looping GIF for GitHub and embeds |
+```bash
+npm install           # Install opentype.js (uses global Puppeteer + Chrome)
+npm run build:brand   # Rebuild all outlined vector logos, 4K PNGs, ICO, avatars & banners
+npm run build:pdfs    # Rebuild all 11 agency PDFs into /PDFs
+npm run build:book    # Render Book/eBook starter PDF in /books
+npm run build:social  # Render all Instagram 4:5, 1:1 & 9:16 PNGs in /social/instagram
+npm run build:all     # Full end-to-end rebuild of every brand asset
+```
 
 ---
 
-## 📜 Brand Usage Rules
-
-1. **Clear Space**: Always maintain a clear margin around the logo equal to at least half the width of the slash symbol.
-2. **Contrast**: Only display the light lockup on Warm Ivory (`#FAF8F5`) or pure white (`#FFFFFF`). Use the dark lockup on deep ink (`#161124`) or dark surfaces.
-3. **Integrity**: Do not stretch, skew, rotate off the 56° angle, recolor with unauthorized colors, or apply harsh unfeathered drop shadows.
-
----
-
-© SoWeBuild ([sowebuild.in](https://sowebuild.in)). All brand assets reserved.
-
+© SoWeBuild Studio ([sowebuild.in](https://sowebuild.in)). All brand assets, tokens, and guidelines reserved.

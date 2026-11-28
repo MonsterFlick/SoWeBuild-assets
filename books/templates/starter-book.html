@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zero to Production — SoWeBuild Studio Book Starter</title>
+  <link rel="stylesheet" href="../book-base.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: FRONT COVER (6in x 9in Trade Book)
+       ========================================================================= -->
+  <section class="book-page" id="cover">
+    <div class="book-grid"></div>
+    <div class="book-glow"></div>
+
+    <div class="cover-wrap">
+      <div class="cover-top">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <svg viewBox="0 0 64 64" width="28" height="28" fill="none">
+            <defs>
+              <linearGradient id="bk-b1" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/>
+              </linearGradient>
+              <linearGradient id="bk-b2" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/>
+              </linearGradient>
+            </defs>
+            <path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#bk-b1)"/>
+            <path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#bk-b2)"/>
+          </svg>
+          <span style="font-size:15pt;font-weight:800;letter-spacing:-0.03em;color:var(--swb-ink);">SoWeBuild<span style="color:var(--swb-royal-violet);">.</span></span>
+        </div>
+        <span class="book-eyebrow">Edition 01 &middot; 2026</span>
+      </div>
+
+      <div class="cover-title-block">
+        <span class="book-eyebrow" style="margin-bottom:14px;">Engineering Playbook</span>
+        <span class="cover-title-1">Zero to Production.</span>
+        <span class="cover-title-2">Systems built to endure.</span>
+        <div class="cover-rule"></div>
+        <p class="cover-subtitle">
+          A practical handbook on design tokens, Lenis and GSAP motion choreography, scalable web architecture, and shipping digital products with zero agency fluff.
+        </p>
+      </div>
+
+      <div class="cover-footer">
+        <div>
+          <div class="cover-author">Om Thakur &amp; SoWeBuild Studio</div>
+          <div class="cover-imprint">store.sowebuild.in &middot; Mumbai, India</div>
+        </div>
+        <span class="page-folio">SWB-BK-01</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 2: TABLE OF CONTENTS
+       ========================================================================= -->  
+  <section class="book-page paper" id="toc">
+    <div class="running-header">
+      <span>Zero to Production</span>
+      <span>Contents</span>
+    </div>
+
+    <div class="chapter-opener" style="margin-top:4px;">
+      <span class="book-eyebrow">Structure</span>
+      <div class="chapter-title">Table of Contents.</div>
+      <div class="chapter-subtitle">Four foundations of studio craft.</div>
+    </div>
+
+    <div class="toc-list">
+      <div class="toc-row">
+        <span class="toc-num">01</span>
+        <div class="toc-info">
+          <div class="toc-title">One Token System Across Every Surface</div>
+          <div class="toc-desc">Eliminating visual drift between websites, books, PDFs, and social media.</div>
+        </div>
+        <span class="toc-page">03</span>
+      </div>
+      <div class="toc-row">
+        <span class="toc-num">02</span>
+        <div class="toc-info">
+          <div class="toc-title">Tactile Motion with Lenis, GSAP &amp; Animate UI</div>
+          <div class="toc-desc">Frame-locked scrolling, ScrollTrigger timelines, and interactive Hugeicons.</div>
+        </div>
+        <span class="toc-page">14</span>
+      </div>
+      <div class="toc-row">
+        <span class="toc-num">03</span>
+        <div class="toc-info">
+          <div class="toc-title">Production Full-Stack &amp; AI Pipelines</div>
+          <div class="toc-desc">Clean database schemas, resilient webhooks, and zero-markup cloud deployment.</div>
+        </div>
+        <span class="toc-page">28</span>
+      </div>
+      <div class="toc-row">
+        <span class="toc-num">04</span>
+        <div class="toc-info">
+          <div class="toc-title">100% Handover &amp; Long-Term Ownership</div>
+          <div class="toc-desc">Documentation, credential transfer, and building client systems that outlive agencies.</div>
+        </div>
+        <span class="toc-page">42</span>
+      </div>
+    </div>
+
+    <div class="callout-box" style="margin-top:18px;">
+      <div class="callout-label">How to Use This Starter Template</div>
+      <p>Duplicate <strong>starter-book.html</strong> inside <code>books/templates/</code>, add chapters as <code>&lt;section class="book-page"&gt;</code> blocks, and run <code>npm run build:book</code> to export a print-ready vector PDF.</p>
+    </div>
+
+    <div class="running-footer">
+      <span>SoWeBuild Studio Press</span>
+      <span class="page-folio">02</span>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 3: CHAPTER 01 OPENER & EDITORIAL BODY
+       ========================================================================= -->
+  <section class="book-page" id="chapter-1">
+    <div class="running-header">
+      <span>Zero to Production</span>
+      <span>Chapter 01 &middot; Unified Systems</span>
+    </div>
+
+    <div class="chapter-opener" style="margin-top:2px;margin-bottom:11px;padding-bottom:10px;">
+      <span class="book-eyebrow">Chapter 01</span>
+      <div class="chapter-title" style="margin-top:7px;">One Token System.</div>
+      <div class="chapter-subtitle">Consistency engineered at the root.</div>
+    </div>
+
+    <div class="prose">
+      <p style="margin-bottom:8px;">
+        Most digital brands drift within three months of launch. The website uses one shade of purple, proposals use another, social posts invent a third font, and nobody remembers which SVG logo is current. At <strong>SoWeBuild</strong>, we treat brand identity like software architecture: define tokens once, and let every surface inherit them automatically.
+      </p>
+
+      <div class="pull-quote" style="margin:10px 0;padding:9px 14px;">
+        <p>"When color, typography, and motion live in one source of truth, every product feels unmistakably yours."</p>
+      </div>
+
+      <h2 style="margin:10px 0 4px;">Frame-Locked Motion Architecture</h2>
+      <p style="margin-bottom:8px;">
+        High-craft websites never let animation libraries compete for browser frames. We drive <strong>Lenis</strong> directly inside <strong>GSAP's ticker</strong>, reserving <strong>Motion</strong> strictly for React state transitions and Animate UI Hugeicons micro-interactions.
+      </p>
+
+      <div class="code-block" style="margin:9px 0;padding:10px 12px;"><span class="code-cmt">// Sync Lenis directly to GSAP ticker (autoRaf: false)</span>
+<span class="code-kw">const</span> lenis = <span class="code-kw">new</span> <span class="code-fn">Lenis</span>({
+  duration: <span class="code-str">1.15</span>, smoothTouch: <span class="code-kw">false</span>, autoRaf: <span class="code-kw">false</span>
+});
+lenis.<span class="code-fn">on</span>(<span class="code-str">'scroll'</span>, ScrollTrigger.update);
+gsap.ticker.<span class="code-fn">add</span>((t) =&gt; lenis.<span class="code-fn">raf</span>(t * <span class="code-str">1000</span>));
+gsap.ticker.<span class="code-fn">lagSmoothing</span>(<span class="code-str">0</span>);</div>
+
+      <div class="callout-box" style="margin:9px 0 0;padding:9px 12px;">
+        <div class="callout-label">Studio Rule &middot; Accessibility First</div>
+        <p>Every scroll timeline must respect <code>prefers-reduced-motion: reduce</code> and animate GPU-composited properties only (<code>transform</code>, <code>opacity</code>, and <code>clip-path</code>).</p>
+      </div>
+    </div>
+
+    <div class="running-footer">
+      <span>sowebuild.in &middot; Brand System v2.0</span>
+      <span class="page-folio">03</span>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 4: COLOPHON & BACK COVER
+       ========================================================================= -->
+  <section class="book-page cover-dark" id="colophon">
+    <div style="height:100%;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--swb-hairline-dark);border-radius:14px;padding:30px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--swb-hairline-dark);padding-bottom:16px;">
+        <span style="font-size:15pt;font-weight:800;letter-spacing:-0.03em;color:#FAF8F5;">SoWeBuild<span style="color:#A78BFA;">.</span></span>
+        <span style="font-family:var(--font-mono);font-size:7.5pt;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#A78BFA;background:rgba(139,92,246,0.16);border:1px solid #2F244D;padding:4px 11px;border-radius:9999px;">Colophon</span>
+      </div>
+
+      <div style="margin:auto 0;">
+        <div style="font-family:var(--font-serif);font-style:italic;font-size:28pt;line-height:1.15;color:#A78BFA;margin-bottom:16px;">
+          Engineered from zero to production.
+        </div>
+        <p style="font-size:10pt;line-height:1.65;color:#C4BAD6;margin-bottom:16px;">
+          Typeset in <strong style="color:#FAF8F5;">Plus Jakarta Sans</strong>, <strong style="color:#FAF8F5;">Instrument Serif Italic</strong>, and <strong style="color:#FAF8F5;">JetBrains Mono</strong> using the SoWeBuild v2.0 Electric Royal Violet on Warm Alabaster token system.
+        </p>
+        <div style="background:#1F1736;border:1px solid #2F244D;border-radius:12px;padding:14px 16px;font-family:var(--font-mono);font-size:8pt;line-height:1.8;color:#C4BAD6;">
+          <div><span style="color:#A78BFA;">WEB:</span> https://sowebuild.in</div>
+          <div><span style="color:#A78BFA;">STORE:</span> https://store.sowebuild.in</div>
+          <div><span style="color:#A78BFA;">EMAIL:</span> sowebuild.in@gmail.com</div>
+          <div><span style="color:#A78BFA;">DIRECT:</span> +91 77568 98550 &middot; +91 75886 66776</div>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--swb-hairline-dark);padding-top:14px;font-family:var(--font-mono);font-size:7.5pt;color:#8A7FA0;">
+        <span>&copy; 2026 SoWeBuild Studio</span>
+        <span>Mumbai, India</span>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,12 +1,20 @@
 {
-  "name": "sowebuild-assets",
-  "version": "1.0.0",
-  "description": "SoWeBuild Studio Brand & Media Assets Suite",
+  "name": "@sowebuild/brand-system",
+  "version": "2.0.0",
+  "description": "SoWeBuild Brand System v2.0 — Single source-of-truth tokens, outlined vector logos, 4K brand kit, Book/eBook templates, 11 agency PDFs, WhatsApp catalogue, and social media generators.",
+  "private": true,
   "scripts": {
+    "build:brand": "node scripts/build-brand-kit.mjs",
+    "build:pdfs": "node pdf-templates/scripts/build-pdf.cjs",
+    "build:book": "node scripts/build-book.cjs",
+    "build:social": "node scripts/build-social.cjs",
     "build:catalogue": "node scripts/build-catalogue-images.cjs",
-    "build:social": "node scripts/build-social.cjs"
+    "build:all": "npm run build:brand && npm run build:pdfs && npm run build:book && npm run build:social && npm run build:catalogue"
   },
   "dependencies": {
+    "opentype.js": "^1.3.4",
     "puppeteer-core": "^25.16.0"
-  }
+  },
+  "author": "SoWeBuild Studio (https://sowebuild.in)",
+  "license": "UNLICENSED"
 }

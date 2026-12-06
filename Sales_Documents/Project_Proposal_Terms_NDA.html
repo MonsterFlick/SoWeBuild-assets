@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Comprehensive Project Proposal, Timeline, Tech Stack, Terms & NDA</title>
+  <link rel="stylesheet" href="../pdf-templates/styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 12mm 14mm 10mm 14mm !important;
+    }
+    .page-content-wrapper {
+      gap: 11px;
+    }
+    .header-bar {
+      padding-bottom: 4mm !important;
+      margin-bottom: 2px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 4mm !important;
+    }
+    .hero-section {
+      margin-bottom: 2px !important;
+    }
+    .two-line-headline {
+      margin-bottom: 4px !important;
+    }
+    .two-line-headline .line-1 {
+      font-size: 22px !important;
+    }
+    .two-line-headline .line-2 {
+      font-size: 25px !important;
+    }
+    .section-summary {
+      font-size: 11.5px !important;
+      margin-bottom: 6px !important;
+      line-height: 1.45 !important;
+    }
+
+    /* Metadata Bar */
+    .meta-box-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+    .meta-box-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 9px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+    }
+    .meta-box-label {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      font-weight: 700;
+      color: var(--swb-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 2px;
+    }
+    .meta-box-val {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      line-height: 1.25;
+    }
+
+    /* Tables */
+    .pricing-table-container {
+      margin-bottom: 4px;
+    }
+    .pricing-table th {
+      padding: 7px 12px;
+      font-size: 8.5px;
+    }
+    .pricing-table td {
+      padding: 7.5px 12px;
+      font-size: 10.8px;
+      line-height: 1.38;
+    }
+
+    /* Compact Tech Stack Table */
+    .tech-table th {
+      padding: 6px 12px !important;
+      font-size: 8.5px !important;
+    }
+    .tech-table td {
+      padding: 5.5px 12px !important;
+      font-size: 10.2px !important;
+      line-height: 1.32 !important;
+    }
+
+    /* 4-Phase Grid */
+    .phase-grid-4col {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .phase-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 11px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .phase-step-num {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      letter-spacing: 0.06em;
+      margin-bottom: 2px;
+    }
+    .phase-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      margin-bottom: 4px;
+    }
+    .phase-desc {
+      font-size: 9.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.38;
+    }
+
+    /* Tech Highlights Banner */
+    .tech-arch-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 10px 13px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .tech-arch-col {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .tech-arch-label {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .tech-arch-val {
+      font-size: 10px;
+      color: var(--swb-charcoal);
+      line-height: 1.38;
+    }
+
+    /* Complimentary Card */
+    .free-card {
+      background: var(--swb-lavender-mist);
+      border: 1.5px solid rgba(124, 58, 237, 0.3);
+      border-radius: 10px;
+      padding: 11px 14px;
+    }
+    .free-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 6px;
+    }
+    .free-item-title {
+      font-size: 10.8px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      margin-bottom: 2px;
+    }
+    .free-item-desc {
+      font-size: 10px;
+      color: var(--swb-charcoal);
+      line-height: 1.38;
+    }
+
+    /* Total Investment / Highlight Callout */
+    .total-invest-card {
+      background: var(--swb-lavender-mist);
+      border: 1.5px solid rgba(124, 58, 237, 0.35);
+      border-radius: 9px;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .total-invest-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+    .total-invest-val {
+      font-family: var(--font-mono);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+    }
+
+    /* Notice Banner */
+    .notice-card {
+      background: #FFFBEB;
+      border: 1px solid #FCD34D;
+      border-radius: 9px;
+      padding: 9px 13px;
+      font-size: 10.3px;
+      color: #78350F;
+      line-height: 1.45;
+    }
+
+    /* Legal & NDA Clause Cards */
+    .tc-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+    .tc-clause-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 9px 12px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .tc-clause-title {
+      font-size: 10.8px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      margin-bottom: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .tc-clause-num {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      background: var(--swb-lavender-mist);
+      padding: 1.5px 6px;
+      border-radius: 9999px;
+    }
+    .tc-clause-body {
+      font-size: 9.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.4;
+    }
+
+    /* Dual Auth Card */
+    .dual-auth-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      padding: 11px 14px;
+    }
+    .dual-auth-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .dual-auth-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .auth-entity-box {
+      display: flex;
+      flex-direction: column;
+    }
+    .auth-entity-title {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 3px;
+    }
+    .auth-name {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+    .auth-line {
+      height: 24px;
+      border-bottom: 1px solid var(--swb-hairline);
+      margin-bottom: 3px;
+    }
+    .auth-footnote {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      color: var(--swb-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: EXECUTIVE OVERVIEW, SCOPE OF WORK & PRICE BREAKDOWN
+       ========================================================================= -->
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlash1)" />
+              <defs>
+                <linearGradient id="swbSlash1" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-PRP-2026</span>
+          <span class="meta-pill active">PROPOSAL &amp; AGREEMENT</span>
+        </div>
+      </header>
+
+      <div class="meta-box-grid">
+        <div class="meta-box-card">
+          <span class="meta-box-label">PREPARED FOR</span>
+          <span class="meta-box-val">[Client Company / Name]</span>
+        </div>
+        <div class="meta-box-card">
+          <span class="meta-box-label">PROJECT SCOPE</span>
+          <span class="meta-box-val">Mobile App, Web App &amp; Site</span>
+        </div>
+        <div class="meta-box-card">
+          <span class="meta-box-label">DEVELOPMENT FEE</span>
+          <span class="meta-box-val" style="color:var(--swb-royal-violet);">₹28,000 (Fixed)</span>
+        </div>
+        <div class="meta-box-card">
+          <span class="meta-box-label">LEAD ARCHITECT</span>
+          <span class="meta-box-val">Om Thakur (SoWeBuild)</span>
+        </div>
+      </div>
+
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Executive Overview &amp; Scope of Work
+        </div>
+        <div class="two-line-headline">
+          <span class="line-1">Project Proposal &amp; Price Breakdown.</span>
+          <span class="line-2">Mobile App, Web Platform &amp; Marketing Site.</span>
+        </div>
+        <p class="section-summary">
+          This comprehensive proposal outlines the module-wise scope and price breakdown, phased delivery timeline, technology stack, complimentary deliverables, third-party infrastructure costs, Master Terms &amp; Conditions, and Mutual Non-Disclosure Agreement.
+        </p>
+      </div>
+
+      <!-- SCOPE & PRICE BREAKDOWN TABLE -->
+      <div class="pricing-table-container">
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th style="width: 30%;">Module / Phase</th>
+              <th style="width: 52%;">Scope &amp; Deliverables</th>
+              <th style="width: 18%; text-align: right;">Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="plan-name">User Management</div></td>
+              <td>Registration, login, profile management, and role-based access control. Account deletion &amp; user operations managed under Admin + CRM.</td>
+              <td class="plan-price" style="text-align: right;">₹3,400</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">AI Content Integration</div></td>
+              <td>Integration with Google Gemini API for AI-powered content generation workflows.</td>
+              <td class="plan-price" style="text-align: right;">₹3,600</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Zoom Integration</div></td>
+              <td>Live video meetings powered by Zoom Video SDK / API.</td>
+              <td class="plan-price" style="text-align: right;">₹4,800</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Payment Gateway</div></td>
+              <td>Razorpay payment gateway API integration, checkout flow, and transaction verification.</td>
+              <td class="plan-price" style="text-align: right;">₹6,200</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Spin Feature</div></td>
+              <td>Custom interactive spin / user engagement module.</td>
+              <td class="plan-price" style="text-align: right;">₹2,400</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Testing &amp; QA</div></td>
+              <td>End-to-end functional, UI, integration, and final pre-launch testing.</td>
+              <td class="plan-price" style="text-align: right;">₹5,300</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Deployment &amp; Store Prep</div></td>
+              <td>Production VPS deployment, Next.js site launch, and App Store / Play Store submission preparation.</td>
+              <td class="plan-price" style="text-align: right;">₹2,300</td>
+            </tr>
+            <tr class="highlighted">
+              <td><div class="plan-name">Total Development Cost</div></td>
+              <td>Fixed turnkey development fee (100% payable upon completion of Final Testing).</td>
+              <td class="plan-price" style="text-align: right;">₹28,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- COMPLIMENTARY SERVICES -->
+      <div class="free-card">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-family:var(--font-mono); font-size:8.5px; font-weight:700; color:var(--swb-royal-violet); text-transform:uppercase; letter-spacing:0.08em;">
+            Complimentary Value-Adds (Included Free of Cost)
+          </span>
+          <span class="tier-badge">₹0 / FREE</span>
+        </div>
+        <div class="free-grid">
+          <div>
+            <div class="free-item-title">1. Built-in CRM System</div>
+            <div class="free-item-desc">Admin + CRM panel for user management, operations, and account deletion requests.</div>
+          </div>
+          <div>
+            <div class="free-item-title">2. App Legal Docs &amp; Store Compliance</div>
+            <div class="free-item-desc">Terms &amp; Conditions, Privacy Policy, and Account Deletion flow required for Play Store &amp; App Store approval.</div>
+          </div>
+          <div>
+            <div class="free-item-title">3. Store Account Setup Help</div>
+            <div class="free-item-desc">Hands-on assistance setting up Apple &amp; Google Play accounts and submitting the apps.</div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency &amp; Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 01 / 06</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 2: DELIVERY TIMELINE & PHASED EXECUTION ROADMAP
+       ========================================================================= -->
+  <section class="page" id="page-2">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlash2)" />
+              <defs>
+                <linearGradient id="swbSlash2" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">EXECUTION ROADMAP</span>
+          <span class="meta-pill active">DELIVERY TIMELINE</span>
+        </div>
+      </header>
+
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Phased Delivery &amp; Schedule
+        </div>
+        <div class="two-line-headline">
+          <span class="line-1">Project Timeline &amp; Milestones.</span>
+          <span class="line-2">Structured sprints from kickoff to store launch.</span>
+        </div>
+        <p class="section-summary">
+          Working days are Monday–Friday (excluding public holidays). The schedule below includes buffer time for thorough QA, client review, and external app store approvals.
+        </p>
+      </div>
+
+      <!-- 4-PHASE VISUAL CARDS -->
+      <div class="phase-grid-4col">
+        <div class="phase-card">
+          <div class="phase-step-num">PHASE 01 · DAYS 1–5</div>
+          <div class="phase-title">Setup &amp; Architecture</div>
+          <div class="phase-desc">Repo setup, Supabase schema &amp; auth, Expo &amp; Next.js scaffolding, and third-party API credentials onboarding.</div>
+        </div>
+        <div class="phase-card">
+          <div class="phase-step-num">PHASE 02 · DAYS 6–21</div>
+          <div class="phase-title">Core Engineering</div>
+          <div class="phase-desc">User Mgmt, Gemini AI, Zoom SDK, Razorpay, Spin module, Admin + CRM, Account Deletion flow &amp; Next.js site.</div>
+        </div>
+        <div class="phase-card">
+          <div class="phase-step-num">PHASE 03 · DAYS 22–30</div>
+          <div class="phase-title">QA &amp; Final Testing</div>
+          <div class="phase-desc">End-to-end testing, bug resolution, and 5-day Client Final Testing review window prior to payment.</div>
+        </div>
+        <div class="phase-card">
+          <div class="phase-step-num">PHASE 04 · DAYS 31–34</div>
+          <div class="phase-title">Deploy &amp; Store Launch</div>
+          <div class="phase-desc">Production VPS cutover, Next.js live launch, App Store &amp; Play Store submission, followed by store review.</div>
+        </div>
+      </div>
+
+      <!-- DETAILED TIMELINE TABLE -->
+      <div class="pricing-table-container">
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th style="width: 26%;">Phase / Stage</th>
+              <th style="width: 52%;">Key Activities &amp; Exit Criteria</th>
+              <th style="width: 22%; text-align: right;">Timeline</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="plan-name">Phase 1: Kickoff &amp; Foundation</div></td>
+              <td>Project kickoff, GitHub &amp; Supabase setup, database schema, authentication, and navigation structure.</td>
+              <td class="plan-price" style="text-align: right;">5 working days</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Phase 2: Feature &amp; API Build</div></td>
+              <td>Development of User Management, AI Content (Gemini), Zoom Video SDK, Razorpay, Spin feature, Admin + CRM, and Next.js site.</td>
+              <td class="plan-price" style="text-align: right;">16 working days</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Phase 3: QA &amp; Final Testing</div></td>
+              <td>Internal QA, staging stabilization, and <strong>5-working-day Client Final Testing window</strong>. <em>(₹28,000 payment trigger)</em></td>
+              <td class="plan-price" style="text-align: right;">9 working days</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Phase 4: Production &amp; Store Prep</div></td>
+              <td>KVM 2 VPS production deployment, SSL/domain setup, and App Store / Play Store build preparation &amp; submission.</td>
+              <td class="plan-price" style="text-align: right;">2–4 working days</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Phase 5: Store Review Buffer</div></td>
+              <td>External review and approval by Apple App Store &amp; Google Play Store teams.</td>
+              <td class="plan-price" style="text-align: right;">7–10 calendar days</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- FINAL TIMELINE CALLOUT -->
+      <div class="total-invest-card">
+        <div>
+          <div class="total-invest-label">Final Estimated Delivery Timeline:</div>
+          <div style="font-size:9.5px; color:var(--swb-charcoal); margin-top:2px;">From kickoff to production deployment &amp; store submission (+ 7–10 calendar days for external Apple/Google review).</div>
+        </div>
+        <div class="total-invest-val">30–34 Working Days</div>
+      </div>
+
+      <!-- CLIENT ONBOARDING PREREQUISITES -->
+      <div class="tech-arch-card">
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">DAY 1 ASSETS NEEDED</span>
+          <span class="tech-arch-val">Brand logo, color preferences, app name, and domain/VPS access so Phase 1 starts without delay.</span>
+        </div>
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">3RD-PARTY ACCOUNTS</span>
+          <span class="tech-arch-val">Client accounts for Razorpay, Zoom, Gemini API, Apple Developer &amp; Google Play (we assist with setup).</span>
+        </div>
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">TIMELY FEEDBACK</span>
+          <span class="tech-arch-val">Prompt staging reviews ensure the 30–34 working-day launch schedule remains on track.</span>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency &amp; Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 02 / 06</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 3: DEDICATED TECHNOLOGY STACK & ARCHITECTURE
+       ========================================================================= -->
+  <section class="page" id="page-3">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlash3)" />
+              <defs>
+                <linearGradient id="swbSlash3" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">TECHNICAL BLUEPRINT</span>
+          <span class="meta-pill active">TECHNOLOGY STACK</span>
+        </div>
+      </header>
+
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Technology Stack &amp; System Architecture
+        </div>
+        <div class="two-line-headline">
+          <span class="line-1">Production-Grade Tech Stack.</span>
+          <span class="line-2">Unified codebase for Mobile, Web &amp; Cloud.</span>
+        </div>
+        <p class="section-summary">
+          Every layer is engineered with modern, maintainable, and scalable technologies—ensuring fast cross-platform delivery, strict type safety, and zero vendor lock-in.
+        </p>
+      </div>
+
+      <!-- TECH STACK TABLE -->
+      <div class="pricing-table-container">
+        <table class="pricing-table tech-table">
+          <thead>
+            <tr>
+              <th style="width: 26%;">Layer</th>
+              <th style="width: 34%;">Technology</th>
+              <th style="width: 40%;">Purpose / Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="plan-name">Mobile + Web Frontend</div></td>
+              <td><strong>React Native</strong></td>
+              <td>Cross-platform iOS, Android, and Web UI</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Framework</div></td>
+              <td><strong>Expo</strong></td>
+              <td>Managed builds, native APIs &amp; OTA updates</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Language</div></td>
+              <td><strong>TypeScript</strong></td>
+              <td>Type-safe, maintainable application code</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Navigation</div></td>
+              <td><strong>Expo Router</strong></td>
+              <td>File-based routing across mobile and web</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Marketing Website</div></td>
+              <td><strong>Next.js</strong></td>
+              <td>SEO-optimized public website &amp; landing pages</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Backend</div></td>
+              <td><strong>Node.js + Express</strong></td>
+              <td>REST APIs, webhooks &amp; business logic <em>(or existing backend)</em></td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Database</div></td>
+              <td><strong>Supabase PostgreSQL</strong></td>
+              <td>Managed relational database &amp; row-level security</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Authentication</div></td>
+              <td><strong>Supabase Auth</strong></td>
+              <td>Secure user login, sessions &amp; role management</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Push Notifications</div></td>
+              <td><strong>Firebase Cloud Messaging</strong></td>
+              <td>Real-time iOS &amp; Android push alerts</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">AI Engine</div></td>
+              <td><strong>Google Gemini API</strong></td>
+              <td>AI-powered content generation workflows</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Video Meetings</div></td>
+              <td><strong>Zoom Video SDK</strong></td>
+              <td>Embedded live video sessions inside the app</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Payments</div></td>
+              <td><strong>Razorpay API</strong></td>
+              <td>Online checkout, webhooks &amp; payment verification</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Server / Hosting</div></td>
+              <td><strong>KVM 2 VPS</strong></td>
+              <td>Dedicated virtual server for backend &amp; website</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Version Control</div></td>
+              <td><strong>GitHub</strong></td>
+              <td>Source code management &amp; 100% client handover</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">User &amp; Data Ops</div></td>
+              <td><strong>Admin + CRM</strong></td>
+              <td>User management &amp; store-compliant account deletion</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ARCHITECTURE HIGHLIGHTS -->
+      <div class="tech-arch-card">
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">STORE COMPLIANCE READY</span>
+          <span class="tech-arch-val">Built-in Account Deletion flow (in-app + CRM/web) &amp; legal pages required by Apple &amp; Google.</span>
+        </div>
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">ADMIN + CRM CONTROL</span>
+          <span class="tech-arch-val">Centralized dashboard for managing users, deletion requests, payments, and content operations.</span>
+        </div>
+        <div class="tech-arch-col">
+          <span class="tech-arch-label">100% CODE OWNERSHIP</span>
+          <span class="tech-arch-val">Clean GitHub repository transferred directly to the Client upon final settlement.</span>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency &amp; Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 03 / 06</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 4: PAYMENT TERMS & REQUIRED THIRD-PARTY SERVICES
+       ========================================================================= -->
+  <section class="page" id="page-4">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlash4)" />
+              <defs>
+                <linearGradient id="swbSlash4" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">COMMERCIAL SCHEDULE</span>
+          <span class="meta-pill active">COST &amp; 3RD-PARTY BILLING</span>
+        </div>
+      </header>
+
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Investment &amp; Third-Party Infrastructure
+        </div>
+        <div class="two-line-headline">
+          <span class="line-1">Payment Terms &amp; Third-Party Costs.</span>
+          <span class="line-2">Transparent pricing with direct client billing.</span>
+        </div>
+        <p class="section-summary">
+          Fixed engineering fee payable upon completion of Final Testing, paired with direct, zero-markup client billing for all required third-party infrastructure and APIs.
+        </p>
+      </div>
+
+      <div class="total-invest-card">
+        <div>
+          <div class="total-invest-label">Payment Terms: 100% Due Upon Completion of Final Testing</div>
+          <div style="font-size:9.5px; color:var(--swb-charcoal); margin-top:2px;">Payable prior to production deployment &amp; store submission · Complimentary CRM, Legal Docs &amp; Store Setup included free.</div>
+        </div>
+        <div class="total-invest-val">₹28,000</div>
+      </div>
+
+      <!-- THIRD-PARTY SERVICES TABLE -->
+      <div style="font-family:var(--font-mono); font-size:8.5px; font-weight:700; text-transform:uppercase; color:var(--swb-royal-violet); letter-spacing:0.08em; margin-top:4px;">
+        Required Third-Party Services (Paid Directly by Client)
+      </div>
+      <div class="pricing-table-container">
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th style="width: 30%;">Service</th>
+              <th style="width: 34%;">Estimated Cost</th>
+              <th style="width: 16%;">Billing Cycle</th>
+              <th style="width: 20%;">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="plan-name">Server / VPS</div></td>
+              <td>₹500 – ₹2,500</td>
+              <td>Monthly</td>
+              <td>Phase 1 rec: Hostinger KVM 2</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Payment Gateway (Razorpay)</div></td>
+              <td>~2% per payment</td>
+              <td>Per transaction</td>
+              <td>Standard gateway fee</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Apple Developer Account</div></td>
+              <td>$99 (approx. ₹9,000)</td>
+              <td>Yearly</td>
+              <td>Required for iOS App Store</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Google Play Console</div></td>
+              <td>$25 (approx. ₹2,300)</td>
+              <td>One-time</td>
+              <td>Required for Play Store</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Google Gemini API</div></td>
+              <td>Free tier; paid on usage</td>
+              <td>Usage-based</td>
+              <td>AI content generation</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Zoom Meeting SDK / API</div></td>
+              <td>No SDK fee; license if needed</td>
+              <td>Depends on plan</td>
+              <td>Video meeting integration</td>
+            </tr>
+            <tr>
+              <td><div class="plan-name">Domain Name</div></td>
+              <td>₹800 – ₹1,500</td>
+              <td>Yearly</td>
+              <td>Custom domain for site/API</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="notice-card">
+        <strong>Important Billing Notice:</strong> All third-party services listed above are <strong>paid directly by the Client</strong> to the respective service providers with zero markup from SoWeBuild. Any other third-party services, APIs, or tools not included in this list will be <strong>charged separately</strong> upon mutual agreement.
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency &amp; Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 04 / 06</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 5: MASTER TERMS & CONDITIONS (COMPREHENSIVE 10 CLAUSES)
+       ========================================================================= -->
+  <section class="page" id="page-5">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlash5)" />
+              <defs>
+                <linearGradient id="swbSlash5" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">LEGAL GOVERNANCE</span>
+          <span class="meta-pill active">TERMS &amp; CONDITIONS</span>
+        </div>
+      </header>
+
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Master Terms &amp; Conditions
+        </div>
+        <div class="two-line-headline">
+          <span class="line-1">Project Terms &amp; Conditions.</span>
+          <span class="line-2">Clear scope boundaries, IP &amp; delivery governance.</span>
+        </div>
+        <p class="section-summary">
+          These terms govern the engineering, testing, deployment, intellectual property transfer, and support obligations between SoWeBuild and the Client.
+        </p>
+      </div>
+
+      <div class="tc-grid-2col">
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>1. Scope &amp; Change Requests</span>
+            <span class="tc-clause-num">CLAUSE 01</span>
+          </div>
+          <div class="tc-clause-body">SoWeBuild will deliver the modules specified on Page 01. Any new features, UI redesigns, or additional third-party integrations outside the agreed scope will be treated as a Change Request and billed separately with an updated timeline.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>2. Client Responsibilities &amp; Delays</span>
+            <span class="tc-clause-num">CLAUSE 02</span>
+          </div>
+          <div class="tc-clause-body">Working days are Monday–Friday (excluding public holidays). The Client agrees to provide timely feedback, content/assets, and third-party account access. Delays in client approvals or external verifications will shift delivery dates accordingly.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>3. Final Testing Sign-Off</span>
+            <span class="tc-clause-num">CLAUSE 03</span>
+          </div>
+          <div class="tc-clause-body">Upon delivery of the final test build, the Client has <strong>5 working days</strong> to test and report any scope-related bugs. Once Final Testing is completed—or after the 5-day review window with no unresolved scope bugs—the build is deemed accepted.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>4. Payment &amp; Suspension</span>
+            <span class="tc-clause-num">CLAUSE 04</span>
+          </div>
+          <div class="tc-clause-body">The full fee of <strong>₹28,000</strong> is payable upon Final Testing completion, prior to production deployment and store submission. If payment is delayed beyond 7 days, SoWeBuild may pause deployment, store submission, and code handover until settled.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>5. App Store &amp; Play Store Approval</span>
+            <span class="tc-clause-num">CLAUSE 05</span>
+          </div>
+          <div class="tc-clause-body">SoWeBuild prepares and submits builds in compliance with Apple App Store and Google Play Store guidelines (including Account Deletion). Final approval rests solely with Apple and Google; store review delays or policy decisions are not grounds to withhold payment.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>6. Intellectual Property (IP)</span>
+            <span class="tc-clause-num">CLAUSE 06</span>
+          </div>
+          <div class="tc-clause-body">Upon receipt of full payment (₹28,000), 100% of the custom source code developed for the Client will be transferred to the Client's GitHub repository. SoWeBuild retains rights to its pre-existing reusable libraries, templates, and general know-how.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>7. Post-Launch Bug-Fix Support</span>
+            <span class="tc-clause-num">CLAUSE 07</span>
+          </div>
+          <div class="tc-clause-body">SoWeBuild provides <strong>30 days</strong> of complimentary bug-fix support after production deployment for issues directly related to the delivered code. Ongoing maintenance, server monitoring, or new feature development requires a separate agreement.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>8. Portfolio &amp; Showcase Rights</span>
+            <span class="tc-clause-num">CLAUSE 08</span>
+          </div>
+          <div class="tc-clause-body">SoWeBuild may display the Client's name, logo, and a non-confidential summary or visuals of the delivered project on SoWeBuild's website and marketing channels (e.g., under "Our Work" or "Clients We Work With").</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>9. Third-Party Liability &amp; Backups</span>
+            <span class="tc-clause-num">CLAUSE 09</span>
+          </div>
+          <div class="tc-clause-body">SoWeBuild is not liable for downtime, pricing changes, or policy actions by third-party providers (Hostinger, Supabase, Apple, Google, Zoom, Razorpay, Gemini). Following handover, the Client is responsible for credential rotation and backups.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>10. Termination &amp; Governing Law</span>
+            <span class="tc-clause-num">CLAUSE 10</span>
+          </div>
+          <div class="tc-clause-body">Either party may terminate this agreement with <strong>14 days'</strong> written notice, with payment due for all work completed to date. This agreement is governed by the laws of India, with exclusive jurisdiction in <strong>Mumbai, Maharashtra</strong>.</div>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Premium Digital Agency &amp; Technology Studio</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 05 / 06</div>
+      </footer>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       PAGE 6: MUTUAL NDA & DUAL AUTHORIZATION
+       ========================================================================= -->
+  <section class="page" id="page-6">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 40 60" width="22" height="32" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="url(#swbSlash6)" />
+              <defs>
+                <linearGradient id="swbSlash6" x1="2" y1="2" x2="38" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#9333EA" />
+                  <stop offset="50%" stop-color="#7C3AED" />
+                  <stop offset="100%" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">CONFIDENTIALITY</span>
+          <span class="meta-pill active">MUTUAL NDA &amp; SIGN-OFF</span>
+        </div>
+      </header>
+
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Mutual Non-Disclosure Agreement (NDA)
+        </div>
+        <div class="two-line-headline">
+          <span class="line-1">Mutual Confidentiality &amp; Acceptance.</span>
+          <span class="line-2">Protecting code, credentials &amp; business IP.</span>
+        </div>
+        <p class="section-summary">
+          This Mutual Non-Disclosure Agreement ("NDA") is entered into between <strong>SoWeBuild</strong> ("Service Provider") and <strong>[Client Company / Name]</strong> ("Client") to protect confidential information exchanged during this engagement.
+        </p>
+      </div>
+
+      <div class="tc-grid-2col">
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>1. Confidential Information</span>
+            <span class="tc-clause-num">NDA 01</span>
+          </div>
+          <div class="tc-clause-body">Includes all business plans, source code, UI/UX designs, user data, API keys, server credentials, commercial pricing, and proprietary workflows disclosed by either party in written, electronic, or verbal form.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>2. Mutual Obligations</span>
+            <span class="tc-clause-num">NDA 02</span>
+          </div>
+          <div class="tc-clause-body">Both parties agree to hold all Confidential Information in strict confidence, use it solely to execute this project, and protect credentials, source code, and user data with reasonable security measures.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>3. Exclusions</span>
+            <span class="tc-clause-num">NDA 03</span>
+          </div>
+          <div class="tc-clause-body">Obligations do not apply to information that becomes publicly available through no fault of the receiving party, was lawfully known prior to disclosure, or is required to be disclosed by law or court order.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>4. Return &amp; Destruction</span>
+            <span class="tc-clause-num">NDA 04</span>
+          </div>
+          <div class="tc-clause-body">Upon project completion or written request, each party shall return or securely delete any temporary copies of the other party's confidential credentials or proprietary files not required for ongoing operations.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>5. Duration &amp; Survival</span>
+            <span class="tc-clause-num">NDA 05</span>
+          </div>
+          <div class="tc-clause-body">The confidentiality obligations under this NDA shall remain in effect for <strong>2 years</strong> from the date of signing, surviving completion or early termination of the project.</div>
+        </div>
+
+        <div class="tc-clause-card">
+          <div class="tc-clause-title">
+            <span>6. No Implied License</span>
+            <span class="tc-clause-num">NDA 06</span>
+          </div>
+          <div class="tc-clause-body">Disclosure of Confidential Information grants no license or ownership rights except as expressly stated under the Intellectual Property clause (Page 05, Clause 06) of this agreement.</div>
+        </div>
+      </div>
+
+      <!-- DUAL SIGN-OFF -->
+      <div class="dual-auth-card">
+        <div class="dual-auth-header">
+          <div>
+            <div style="font-size:11.5px; font-weight:700; color:var(--swb-ink);">Mutual Project Authorization &amp; Acceptance</div>
+            <div style="font-size:9.5px; color:var(--swb-charcoal);">Signing below confirms approval of Scope, Timeline, Tech Stack, ₹28,000 Cost, 3rd-Party Billing, Terms &amp; Conditions, and Mutual NDA.</div>
+          </div>
+          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); background:var(--swb-lavender-mist); padding:2px 7px; border-radius:9999px;">VALID FOR 30 DAYS</span>
+        </div>
+        <div class="dual-auth-grid">
+          <div class="auth-entity-box">
+            <span class="auth-entity-title">FOR SOWEBUILD STUDIO:</span>
+            <div class="auth-name">Om Thakur (Lead Software Engineer)</div>
+            <div class="auth-line"></div>
+            <div class="auth-footnote">AUTHORIZED SIGNATURE &amp; DATE</div>
+          </div>
+          <div class="auth-entity-box">
+            <span class="auth-entity-title">FOR CLIENT / COMPANY:</span>
+            <div class="auth-name">[Authorized Representative Name]</div>
+            <div class="auth-line"></div>
+            <div class="auth-footnote">AUTHORIZED SIGNATURE &amp; DATE</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STUDIO CONTACT -->
+      <div class="contact-card" style="padding: 7px 12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; font-size:9.5px;">
+          <div><strong style="color:var(--swb-ink);">Direct Contact:</strong> +91 77568 98550 · +91 75886 66776</div>
+          <div><strong style="color:var(--swb-ink);">Email:</strong> sowebuild.in@gmail.com · <strong style="color:var(--swb-ink);">Web:</strong> sowebuild.in</div>
+          <div style="font-family:var(--font-mono); color:var(--swb-muted); font-size:8.5px;">Mumbai, India</div>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 06 / 06</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

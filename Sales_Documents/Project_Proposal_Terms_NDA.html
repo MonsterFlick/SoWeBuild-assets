@@ -94,11 +94,11 @@
       line-height: 1.32 !important;
     }
 
-    /* 4-Phase Grid */
-    .phase-grid-4col {
+    /* 3-Column Timeline Grid */
+    .phase-grid-3col {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
     }
     .phase-card {
       background: var(--swb-white);
@@ -347,7 +347,7 @@
         </div>
         <div class="meta-box-card">
           <span class="meta-box-label">DEVELOPMENT FEE</span>
-          <span class="meta-box-val" style="color:var(--swb-royal-violet);">₹28,000 (Fixed)</span>
+          <span class="meta-box-val" style="color:var(--swb-royal-violet);">₹28,000</span>
         </div>
         <div class="meta-box-card">
           <span class="meta-box-label">LEAD ARCHITECT</span>
@@ -499,38 +499,33 @@
       <div class="hero-section">
         <div class="eyebrow">
           <span class="eyebrow-dot"></span>
-          Phased Delivery &amp; Schedule
+          Development, Deployment &amp; Store Timeline
         </div>
         <div class="two-line-headline">
-          <span class="line-1">Project Timeline &amp; Milestones.</span>
-          <span class="line-2">Structured sprints from kickoff to store launch.</span>
+          <span class="line-1">Project Timeline &amp; Delivery Schedule.</span>
+          <span class="line-2">Development, Deployment &amp; Store Publishing.</span>
         </div>
         <p class="section-summary">
-          Working days are Monday–Friday (excluding public holidays). The schedule below includes buffer time for thorough QA, client review, and external app store approvals.
+          The schedule below covers end-to-end development, final testing, production deployment, and the external Apple App Store &amp; Google Play Store review timeline.
         </p>
       </div>
 
-      <!-- 4-PHASE VISUAL CARDS -->
-      <div class="phase-grid-4col">
+      <!-- 3-TRACK TIMELINE CARDS -->
+      <div class="phase-grid-3col">
         <div class="phase-card">
-          <div class="phase-step-num">PHASE 01 · DAYS 1–5</div>
-          <div class="phase-title">Setup &amp; Architecture</div>
-          <div class="phase-desc">Repo setup, Supabase schema &amp; auth, Expo &amp; Next.js scaffolding, and third-party API credentials onboarding.</div>
+          <div class="phase-step-num">01 · 26 DAYS</div>
+          <div class="phase-title">Development &amp; Final Testing</div>
+          <div class="phase-desc">Complete build of Mobile App, Next.js site, Supabase backend, Gemini AI, Zoom SDK, Razorpay, Spin feature, Admin + CRM, QA, and 5-day Client Final Testing.</div>
         </div>
         <div class="phase-card">
-          <div class="phase-step-num">PHASE 02 · DAYS 6–21</div>
-          <div class="phase-title">Core Engineering</div>
-          <div class="phase-desc">User Mgmt, Gemini AI, Zoom SDK, Razorpay, Spin module, Admin + CRM, Account Deletion flow &amp; Next.js site.</div>
+          <div class="phase-step-num">02 · 3–4 DAYS</div>
+          <div class="phase-title">Deployment &amp; Store Submission</div>
+          <div class="phase-desc">KVM 2 VPS production deployment, SSL &amp; domain configuration, Next.js live launch, and Apple App Store &amp; Google Play Store build submission.</div>
         </div>
         <div class="phase-card">
-          <div class="phase-step-num">PHASE 03 · DAYS 22–30</div>
-          <div class="phase-title">QA &amp; Final Testing</div>
-          <div class="phase-desc">End-to-end testing, bug resolution, and 5-day Client Final Testing review window prior to payment.</div>
-        </div>
-        <div class="phase-card">
-          <div class="phase-step-num">PHASE 04 · DAYS 31–34</div>
-          <div class="phase-title">Deploy &amp; Store Launch</div>
-          <div class="phase-desc">Production VPS cutover, Next.js live launch, App Store &amp; Play Store submission, followed by store review.</div>
+          <div class="phase-step-num">03 · UP TO 20 DAYS</div>
+          <div class="phase-title">Store Review &amp; Publishing</div>
+          <div class="phase-desc">External Apple App Store &amp; Google Play Store review, compliance verification (Account Deletion &amp; Legal Docs), and public app release.</div>
         </div>
       </div>
 
@@ -539,63 +534,57 @@
         <table class="pricing-table">
           <thead>
             <tr>
-              <th style="width: 26%;">Phase / Stage</th>
-              <th style="width: 52%;">Key Activities &amp; Exit Criteria</th>
-              <th style="width: 22%; text-align: right;">Timeline</th>
+              <th style="width: 26%;">Workstream</th>
+              <th style="width: 48%;">Scope &amp; Key Deliverables</th>
+              <th style="width: 26%; text-align: right;">Estimated Timeline</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><div class="plan-name">Phase 1: Kickoff &amp; Foundation</div></td>
-              <td>Project kickoff, GitHub &amp; Supabase setup, database schema, authentication, and navigation structure.</td>
-              <td class="plan-price" style="text-align: right;">5 working days</td>
+              <td><div class="plan-name">Development &amp; Final Testing</div></td>
+              <td>Full mobile app (React Native / Expo), Next.js website, Supabase auth &amp; DB, Gemini AI, Zoom SDK, Razorpay, Spin, Admin + CRM, internal QA, and <strong>5-day Client Final Testing window</strong>. <em>(₹28,000 payment trigger)</em></td>
+              <td class="plan-price" style="text-align: right; white-space: nowrap;">26 Days</td>
             </tr>
             <tr>
-              <td><div class="plan-name">Phase 2: Feature &amp; API Build</div></td>
-              <td>Development of User Management, AI Content (Gemini), Zoom Video SDK, Razorpay, Spin feature, Admin + CRM, and Next.js site.</td>
-              <td class="plan-price" style="text-align: right;">16 working days</td>
+              <td><div class="plan-name">Production Deployment &amp; Store Prep</div></td>
+              <td>KVM 2 VPS production deployment, SSL/domain setup, live website cutover, and App Store / Play Store submission preparation.</td>
+              <td class="plan-price" style="text-align: right; white-space: nowrap;">3–4 Days</td>
             </tr>
             <tr>
-              <td><div class="plan-name">Phase 3: QA &amp; Final Testing</div></td>
-              <td>Internal QA, staging stabilization, and <strong>5-working-day Client Final Testing window</strong>. <em>(₹28,000 payment trigger)</em></td>
-              <td class="plan-price" style="text-align: right;">9 working days</td>
-            </tr>
-            <tr>
-              <td><div class="plan-name">Phase 4: Production &amp; Store Prep</div></td>
-              <td>KVM 2 VPS production deployment, SSL/domain setup, and App Store / Play Store build preparation &amp; submission.</td>
-              <td class="plan-price" style="text-align: right;">2–4 working days</td>
-            </tr>
-            <tr>
-              <td><div class="plan-name">Phase 5: Store Review Buffer</div></td>
-              <td>External review and approval by Apple App Store &amp; Google Play Store teams.</td>
-              <td class="plan-price" style="text-align: right;">7–10 calendar days</td>
+              <td><div class="plan-name">App Store &amp; Play Store Publishing</div></td>
+              <td>External review, compliance verification, and live publishing on Apple App Store &amp; Google Play Store.</td>
+              <td class="plan-price" style="text-align: right; white-space: nowrap;">Up to 20 Days</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <!-- FINAL TIMELINE CALLOUT -->
-      <div class="total-invest-card">
-        <div>
-          <div class="total-invest-label">Final Estimated Delivery Timeline:</div>
-          <div style="font-size:9.5px; color:var(--swb-charcoal); margin-top:2px;">From kickoff to production deployment &amp; store submission (+ 7–10 calendar days for external Apple/Google review).</div>
+      <!-- FINAL TIMELINE CALLOUT (TWO SEPARATE CARDS) -->
+      <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; align-items: center;">
+        <div class="total-invest-card" style="flex-direction: column; align-items: flex-start; gap: 3px;">
+          <div class="total-invest-label" style="font-size: 10.5px;">SoWeBuild Delivery (26d Dev + 3–4d Deploy)</div>
+          <div class="total-invest-val" style="font-size: 14.5px;">29–30 Days</div>
         </div>
-        <div class="total-invest-val">30–34 Working Days</div>
+        <div style="font-family: var(--font-mono); font-size: 20px; font-weight: 700; color: var(--swb-royal-violet);">+</div>
+        <div class="total-invest-card" style="flex-direction: column; align-items: flex-start; gap: 3px;">
+          <div class="total-invest-label" style="font-size: 10.5px;">App Store &amp; Play Store Publishing</div>
+          <div class="total-invest-val" style="font-size: 14.5px;">Up to 20 Days</div>
+        </div>
       </div>
 
       <!-- CLIENT ONBOARDING PREREQUISITES -->
       <div class="tech-arch-card">
         <div class="tech-arch-col">
-          <span class="tech-arch-label">DAY 1 ASSETS NEEDED</span>
-          <span class="tech-arch-val">Brand logo, color preferences, app name, and domain/VPS access so Phase 1 starts without delay.</span>
+          <span class="tech-arch-label">TIMELINE START CONDITION</span>
+          <span class="tech-arch-val">The 29–30 day clock starts only after all required project details, brand assets &amp; credentials are provided.</span>
         </div>
         <div class="tech-arch-col">
           <span class="tech-arch-label">3RD-PARTY ACCOUNTS</span>
           <span class="tech-arch-val">Client accounts for Razorpay, Zoom, Gemini API, Apple Developer &amp; Google Play (we assist with setup).</span>
         </div>
         <div class="tech-arch-col">
-          <span class="tech-arch-label">TIMELY FEEDBACK</span>
-          <span class="tech-arch-val">Prompt staging reviews ensure the 30–34 working-day launch schedule remains on track.</span>
+          <span class="tech-arch-label">CLIENT DELAYS</span>
+          <span class="tech-arch-val">Any delay in client feedback, approvals, or missing details shifts the final delivery date day-for-day.</span>
         </div>
       </div>
 
@@ -975,10 +964,10 @@
 
         <div class="tc-clause-card">
           <div class="tc-clause-title">
-            <span>2. Client Responsibilities &amp; Delays</span>
+            <span>2. Client Responsibilities, Start &amp; Delays</span>
             <span class="tc-clause-num">CLAUSE 02</span>
           </div>
-          <div class="tc-clause-body">Working days are Monday–Friday (excluding public holidays). The Client agrees to provide timely feedback, content/assets, and third-party account access. Delays in client approvals or external verifications will shift delivery dates accordingly.</div>
+          <div class="tc-clause-body"><strong>All delivery timelines start only once all required project details, assets, and third-party account access are provided by the Client.</strong> Any delay in client inputs, approvals, or external verifications shifts delivery dates day-for-day.</div>
         </div>
 
         <div class="tc-clause-card">
@@ -986,7 +975,7 @@
             <span>3. Final Testing Sign-Off</span>
             <span class="tc-clause-num">CLAUSE 03</span>
           </div>
-          <div class="tc-clause-body">Upon delivery of the final test build, the Client has <strong>5 working days</strong> to test and report any scope-related bugs. Once Final Testing is completed—or after the 5-day review window with no unresolved scope bugs—the build is deemed accepted.</div>
+          <div class="tc-clause-body">Upon delivery of the final test build, the Client has <strong>5 days</strong> to test and report any scope-related bugs. Once Final Testing is completed—or after the 5-day review window with no unresolved scope bugs—the build is deemed accepted.</div>
         </div>
 
         <div class="tc-clause-card">
@@ -1165,7 +1154,6 @@
             <div style="font-size:11.5px; font-weight:700; color:var(--swb-ink);">Mutual Project Authorization &amp; Acceptance</div>
             <div style="font-size:9.5px; color:var(--swb-charcoal);">Signing below confirms approval of Scope, Timeline, Tech Stack, ₹28,000 Cost, 3rd-Party Billing, Terms &amp; Conditions, and Mutual NDA.</div>
           </div>
-          <span style="font-family:var(--font-mono); font-size:7.5px; font-weight:700; color:var(--swb-royal-violet); background:var(--swb-lavender-mist); padding:2px 7px; border-radius:9999px;">VALID FOR 30 DAYS</span>
         </div>
         <div class="dual-auth-grid">
           <div class="auth-entity-box">

@@ -20,10 +20,11 @@
 | **Total Development Cost** | | **₹28,000** |
 
 ### Final Estimated Timeline
-- **Development, Integration & Final Testing:** **28–30 working days**
-- **Production Deployment & Store Submission Prep:** **2–4 working days**
-- **Final Working-Day Timeline (Dev to Store Submission):** **30–34 working days**
-- **App Store & Play Store Review Buffer:** **7–10 calendar days** *(subject to Apple/Google review timelines)*
+- **Timeline Commencement:** All delivery timelines begin **only after** the Client provides all required project details, brand assets, and third-party account access/credentials.
+- **Development & Final Testing:** **26 days** (includes architecture, all modules & integrations, Admin + CRM, Next.js site, QA, and 5-day Client Final Testing window)
+- **Production Deployment & Store Submission:** **3–4 days** (KVM 2 VPS deployment, SSL/domain setup, and store build submission)
+- **Total SoWeBuild Delivery (Dev + Deployment):** **29–30 days**
+- **App Store & Play Store Review & Publishing:** **Up to 20 days** *(external Apple App Store & Google Play Store review and publishing)*
 
 > **Note:** Account deletion and user/data management will be handled under the **Admin Panel + CRM**.
 
@@ -96,8 +97,8 @@ The following third-party services are required to run the application.
 ## 6. Terms and Conditions
 
 1. **Scope of Work & Change Requests:** SoWeBuild will deliver the modules explicitly listed in Section 1. Any new features, design overhauls, or additional integrations outside the agreed scope will be treated as a Change Request and billed separately with an updated timeline.
-2. **Client Responsibilities & Timelines:** Estimated timelines are in working days (Monday–Friday, excluding public holidays). The Client agrees to provide timely feedback, required content/assets, and access to third-party accounts (Apple, Google, Razorpay, Zoom, Hostinger, etc.) so timelines are not delayed.
-3. **Final Testing Sign-Off & Payment:** Upon delivery of the final test build, the Client has **5 working days** to test and report any scope-related bugs. Once Final Testing is completed (or after the 5-day review window with no unresolved scope issues), the full development fee of **₹28,000** is payable prior to production deployment and store submission.
+2. **Client Responsibilities, Start Date & Delays:** All delivery timelines **commence only once the Client has provided all required project details, brand assets, and third-party account access/credentials** (Apple, Google, Razorpay, Zoom, Hostinger, etc.). Any delay in client inputs, feedback, approvals, or account verification shifts the delivery schedule day-for-day.
+3. **Final Testing Sign-Off & Payment:** Upon delivery of the final test build, the Client has **5 days** to test and report any scope-related bugs. Once Final Testing is completed (or after the 5-day review window with no unresolved scope issues), the full development fee of **₹28,000** is payable prior to production deployment and store submission.
 4. **Late Payment & Suspension:** If payment is delayed beyond 7 days after Final Testing completion, SoWeBuild reserves the right to pause production deployment, store submission, and handover until the balance is settled.
 5. **App Store & Play Store Approval:** SoWeBuild will prepare and submit the apps according to Apple App Store and Google Play Store guidelines. However, final approval rests solely with Apple and Google; review delays or policy decisions by the stores are not grounds for withholding payment.
 6. **Intellectual Property (IP):** Upon receipt of full payment (₹28,000), 100% of the custom source code developed specifically for the Client under this agreement will be transferred to the Client's GitHub repository. SoWeBuild retains rights to its pre-existing reusable libraries, frameworks, and general know-how.

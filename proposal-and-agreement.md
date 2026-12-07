@@ -1,6 +1,6 @@
 # Project Proposal, Cost Breakdown, Terms & Conditions, and NDA
 
-**Prepared by:** SoWeBuild (Om Thakur — Lead Software Engineer)  
+**Prepared by:** SoWeBuild.in (Om Thakur — Lead Software Engineer)  
 **Prepared for:** `[Client Name / Company Name]`  
 **Project:** Mobile Application (iOS & Android), Web Application, & Website  
 
@@ -23,7 +23,7 @@
 - **Timeline Commencement:** All delivery timelines begin **only after** the Client provides all required project details, brand assets, and third-party account access/credentials.
 - **Development & Final Testing:** **26 days** (includes architecture, all modules & integrations, Admin + CRM, Next.js site, QA, and 5-day Client Final Testing window)
 - **Production Deployment & Store Submission:** **3–4 days** (KVM 2 VPS deployment, SSL/domain setup, and store build submission)
-- **Total SoWeBuild Delivery (Dev + Deployment):** **29–30 days**
+- **Total SoWeBuild.in Delivery (Dev + Deployment):** **29–30 days**
 - **App Store & Play Store Review & Publishing:** **Up to 20 days** *(external Apple App Store & Google Play Store review and publishing)*
 
 > **Note:** Account deletion and user/data management will be handled under the **Admin Panel + CRM**.
@@ -54,7 +54,7 @@
 
 ## 3. Complimentary Services (Included at No Extra Cost)
 
-As part of this engagement, SoWeBuild will provide the following **free of charge**:
+As part of this engagement, SoWeBuild.in will provide the following **free of charge**:
 1. **CRM System:** Built-in CRM & Admin panel for managing users, account deletion requests, and operations.
 2. **App Legal Documentation & Store Compliance:** Standard legal pages for the app (Terms & Conditions, Privacy Policy, etc.) plus the **Account Deletion system** (in-app & web deletion flow) required for **Google Play Store & Apple App Store** compliance.
 3. **Store Account Setup Assistance:** Hands-on guidance and assistance with creating your Apple Developer and Google Play Console accounts and submitting the apps to the App Store and Google Play Store.
@@ -89,29 +89,29 @@ The following third-party services are required to run the application.
 
 > [!IMPORTANT]
 > **Third-Party Billing & Additional Services:**
-> - All third-party services listed above are **paid directly by the Client** to the respective service providers. SoWeBuild does not mark up or resell these services.
+> - All third-party services listed above are **paid directly by the Client** to the respective service providers. SoWeBuild.in does not mark up or resell these services.
 > - Any **other third-party services, APIs, or custom integrations not listed** in this document will be **charged separately** based on mutual agreement.
 
 ---
 
 ## 6. Terms and Conditions
 
-1. **Scope of Work & Change Requests:** SoWeBuild will deliver the modules explicitly listed in Section 1. Any new features, design overhauls, or additional integrations outside the agreed scope will be treated as a Change Request and billed separately with an updated timeline.
+1. **Scope of Work & Change Requests:** SoWeBuild.in will deliver the modules explicitly listed in Section 1. Any new features, design overhauls, or additional integrations outside the agreed scope will be treated as a Change Request and billed separately with an updated timeline.
 2. **Client Responsibilities, Start Date & Delays:** All delivery timelines **commence only once the Client has provided all required project details, brand assets, and third-party account access/credentials** (Apple, Google, Razorpay, Zoom, Hostinger, etc.). Any delay in client inputs, feedback, approvals, or account verification shifts the delivery schedule day-for-day.
 3. **Final Testing Sign-Off & Payment:** Upon delivery of the final test build, the Client has **5 days** to test and report any scope-related bugs. Once Final Testing is completed (or after the 5-day review window with no unresolved scope issues), the full development fee of **₹28,000** is payable prior to production deployment and store submission.
-4. **Late Payment & Suspension:** If payment is delayed beyond 7 days after Final Testing completion, SoWeBuild reserves the right to pause production deployment, store submission, and handover until the balance is settled.
-5. **App Store & Play Store Approval:** SoWeBuild will prepare and submit the apps according to Apple App Store and Google Play Store guidelines. However, final approval rests solely with Apple and Google; review delays or policy decisions by the stores are not grounds for withholding payment.
-6. **Intellectual Property (IP):** Upon receipt of full payment (₹28,000), 100% of the custom source code developed specifically for the Client under this agreement will be transferred to the Client's GitHub repository. SoWeBuild retains rights to its pre-existing reusable libraries, frameworks, and general know-how.
-7. **Post-Launch Support & Bug Fixes:** SoWeBuild provides **30 days** of complimentary bug-fix support after production deployment for issues directly related to the delivered code. Ongoing maintenance, server monitoring, or new feature development requires a separate agreement.
-8. **Portfolio & Showcase Rights:** SoWeBuild may display the Client's name, logo, and a non-confidential summary or visuals of the delivered project on SoWeBuild's website and marketing channels (e.g., under "Our Work" or "Clients We Work With").
-9. **Third-Party Liability & Credentials:** SoWeBuild is not liable for downtime, pricing changes, or service interruptions caused by third-party providers (e.g., Hostinger, Supabase, Apple, Google, Zoom, Razorpay, Gemini). Following final handover, the Client is responsible for rotating/securing credentials and maintaining backups.
+4. **Late Payment & Suspension:** If payment is delayed beyond 7 days after Final Testing completion, SoWeBuild.in reserves the right to pause production deployment, store submission, and handover until the balance is settled.
+5. **App Store & Play Store Approval:** SoWeBuild.in will prepare and submit the apps according to Apple App Store and Google Play Store guidelines. However, final approval rests solely with Apple and Google; review delays or policy decisions by the stores are not grounds for withholding payment.
+6. **Intellectual Property (IP):** Upon receipt of full payment (₹28,000), 100% of the custom source code developed specifically for the Client under this agreement will be transferred to the Client's GitHub repository. SoWeBuild.in retains rights to its pre-existing reusable libraries, frameworks, and general know-how.
+7. **Post-Launch Support & Bug Fixes:** SoWeBuild.in provides **30 days** of complimentary bug-fix support after production deployment for issues directly related to the delivered code. Ongoing maintenance, server monitoring, or new feature development requires a separate agreement.
+8. **Portfolio & Showcase Rights:** SoWeBuild.in may display the Client's name, logo, and a non-confidential summary or visuals of the delivered project on SoWeBuild.in's website and marketing channels (e.g., under "Our Work" or "Clients We Work With").
+9. **Third-Party Liability & Credentials:** SoWeBuild.in is not liable for downtime, pricing changes, or service interruptions caused by third-party providers (e.g., Hostinger, Supabase, Apple, Google, Zoom, Razorpay, Gemini). Following final handover, the Client is responsible for rotating/securing credentials and maintaining backups.
 10. **Termination & Governing Law:** Either party may terminate this agreement with **14 days'** written notice, with payment due for all work completed up to the termination date. This agreement is governed by the laws of India, with exclusive jurisdiction in the courts of **Mumbai, Maharashtra**.
 
 ---
 
 ## 7. Non-Disclosure Agreement (NDA)
 
-This Non-Disclosure Agreement ("NDA") is entered into between **SoWeBuild** ("Service Provider") and **`[Client Name / Company Name]`** ("Client") to protect confidential information shared during this engagement.
+This Non-Disclosure Agreement ("NDA") is entered into between **SoWeBuild.in** ("Service Provider") and **`[Client Name / Company Name]`** ("Client") to protect confidential information shared during this engagement.
 
 1. **Confidential Information:** Includes all business plans, source code, designs, user data, API keys, credentials, financial terms, and proprietary processes disclosed by either party, whether in written, electronic, or verbal form.
 2. **Obligations:** Both parties agree to:
@@ -130,7 +130,7 @@ This Non-Disclosure Agreement ("NDA") is entered into between **SoWeBuild** ("Se
 
 By signing below, both parties agree to the Scope of Work, Cost, Terms & Conditions, and NDA outlined in this document.
 
-| For **SoWeBuild** | For **`[Client Name / Company Name]`** |
+| For **SoWeBuild.in** | For **`[Client Name / Company Name]`** |
 |---|---|
 | **Name:** Om Thakur | **Name:** `[Client Representative Name]` |
 | **Title:** Lead Software Engineer | **Title:** `[Client Title]` |

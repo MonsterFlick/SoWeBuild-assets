@@ -1,0 +1,77 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"hookLine1","type":"string","label":"Hook Line 1","default":"Need a website"},
+    {"id":"hookLine2","type":"string","label":"Hook Line 2","default":"for your business?"},
+    {"id":"ctaText","type":"string","label":"CTA Button","default":"DM \"WEBSITE\""},
+    {"id":"brandUrl","type":"string","label":"Brand URL","default":"sowebuild.in"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #FAF8F5;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="20"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <div
+        id="act1"
+        class="clip"
+        data-composition-id="act1"
+        data-composition-src="compositions/act1.html"
+        data-start="0"
+        data-duration="10.2"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="act2"
+        class="clip"
+        data-composition-id="act2"
+        data-composition-src="compositions/act2.html"
+        data-start="10.2"
+        data-duration="9.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

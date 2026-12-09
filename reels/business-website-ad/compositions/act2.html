@@ -1,0 +1,230 @@
+<template>
+  <style>
+    @font-face {
+      font-family: 'PlusJakartaDisplay';
+      src: url('assets/fonts/PlusJakartaSans-ExtraBold.ttf') format('truetype');
+      font-weight: 800;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'InstrumentSerifAccent';
+      src: url('assets/fonts/InstrumentSerif-Italic.ttf') format('truetype');
+      font-weight: 400;
+      font-style: italic;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .flood-bg {
+      position: absolute;
+      inset: 0;
+      background: #FAF8F5;
+    }
+    .dark-flood {
+      position: absolute;
+      inset: 0;
+      background: #140E24;
+    }
+    .dark-aura {
+      position: absolute;
+      top: 160px;
+      left: 50%;
+      width: 760px;
+      height: 760px;
+      margin-left: -380px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.28) 0%, transparent 68%);
+    }
+
+    /* Reels Safe Stage: x: 120..888, y: 288..1248 */
+    .stage {
+      position: absolute;
+      left: 128px;
+      top: 304px;
+      width: 744px;
+      height: 920px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* Payoff Layer: WhatsApp Lead Ping + Inquiries Counter */
+    .payoff-layer {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 32px;
+    }
+    .payoff-head {
+      font-family: 'PlusJakartaDisplay', 'Inter', sans-serif;
+      font-size: 72px;
+      font-weight: 800;
+      line-height: 1.03;
+      letter-spacing: -0.04em;
+      color: #140E24;
+    }
+    .payoff-head span {
+      display: block;
+      font-family: 'InstrumentSerifAccent', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 84px;
+      color: #059669;
+      margin-top: 4px;
+    }
+    .wa-card {
+      background: #FFFFFF;
+      border: 2px solid #86EFAC;
+      border-radius: 28px;
+      padding: 32px 34px;
+      box-shadow: 0 24px 54px -12px rgba(16, 185, 129, 0.22);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .wa-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #059669;
+    }
+    .wa-body {
+      font-family: 'Inter', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: #140E24;
+      line-height: 1.32;
+    }
+    .stat-pill {
+      align-self: flex-start;
+      padding: 14px 28px;
+      border-radius: 9999px;
+      background: #F3EEFF;
+      border: 1.5px solid #E6DDF5;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #6D28D9;
+    }
+
+    /* End Card Layer (On #140E24 Deep Aubergine) */
+    .end-layer {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 30px;
+    }
+    .end-logo {
+      width: 400px;
+      height: auto;
+      display: block;
+    }
+    .end-head {
+      font-family: 'PlusJakartaDisplay', 'Inter', sans-serif;
+      font-size: 72px;
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+      color: #FAF8F5;
+    }
+    .end-head span {
+      display: block;
+      font-family: 'InstrumentSerifAccent', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 82px;
+      color: #A78BFA;
+      margin-top: 6px;
+    }
+    .end-cta {
+      padding: 22px 46px;
+      border-radius: 9999px;
+      background: #7C3AED;
+      color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      box-shadow: 0 18px 42px -8px rgba(124, 58, 237, 0.5);
+    }
+    .end-url {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #CEB5FD;
+      letter-spacing: 0.08em;
+    }
+  </style>
+
+  <div id="root" data-composition-id="act2" data-width="1080" data-height="1920" data-motion-blur="on">
+    <div class="flood-bg" data-layout-ignore></div>
+    <div id="dark-flood" class="dark-flood" data-layout-ignore>
+      <div class="dark-aura" data-layout-ignore></div>
+    </div>
+
+    <div id="act2-clip" class="clip" data-start="0" data-duration="9.8" data-track-index="1">
+      <div class="stage">
+        <!-- Payoff Beats (0 - 5.2s) -->
+        <div id="payoff-layer" class="payoff-layer">
+          <div id="payoff-head" class="payoff-head">
+            More inquiries.
+            <span>Zero guesswork.</span>
+          </div>
+          <div id="wa-card" class="wa-card">
+            <div class="wa-top">
+              <span>WHATSAPP LEAD</span>
+              <span>JUST NOW</span>
+            </div>
+            <div class="wa-body">"Hi, saw your website. Can we book an appointment?"</div>
+          </div>
+          <div id="stat-pill" class="stat-pill">100% YOURS · BUILT FOR MOBILE</div>
+          <div id="stat-pill-2" class="stat-pill" style="background:#ECFDF5;border-color:#86EFAC;color:#059669;">DIRECT LEADS · ZERO COMMISSION</div>
+        </div>
+
+        <!-- End Card Beats (5.2 - 9.8s) -->
+        <div id="end-layer" class="end-layer">
+          <img id="end-logo" class="end-logo" src="assets/logos/sowebuild-logo-dark.svg" alt="SoWeBuild." />
+          <div id="end-head" class="end-head">
+            Get your business
+            <span>online properly.</span>
+          </div>
+          <div id="end-cta" class="end-cta" data-var-text="ctaText">DM "WEBSITE"</div>
+          <div id="end-url" class="end-url" data-var-text="brandUrl">sowebuild.in</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    gsap.set(['#dark-flood', '#end-layer'], { autoAlpha: 0 });
+    const tl = gsap.timeline({ paused: true });
+
+    // 0.0 - 5.0s: Payoff (arrives slightly scaled from Act 1 click zoom-through)
+    tl.fromTo('#payoff-layer', { scale: 0.94 }, { scale: 1, duration: 0.45, ease: 'expo.out' }, 0)
+      .fromTo('#wa-card', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: 'back.out(1.4)' }, 0.35)
+      .fromTo('#stat-pill', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: 'expo.out' }, 1.15)
+      .fromTo('#stat-pill-2', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: 'expo.out' }, 2.75);
+
+    // 5.0 - 9.8s: Colour flood into Deep Aubergine #140E24 + SoWeBuild End Card
+    tl.to('#payoff-layer', { autoAlpha: 0, scale: 0.95, duration: 0.32, ease: 'power3.in' }, 4.85)
+      .to('#dark-flood', { autoAlpha: 1, duration: 0.45, ease: 'power2.inOut' }, 5.05)
+      .to('#end-layer', { autoAlpha: 1, duration: 0.2 }, 5.25)
+      .fromTo('#end-logo', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: 'expo.out' }, 5.25)
+      .fromTo('#end-head', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: 'expo.out' }, 5.45)
+      .fromTo('#end-cta', { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: 'back.out(1.6)' }, 5.75)
+      .fromTo('#end-url', { opacity: 0 }, { opacity: 1, duration: 0.4 }, 6.0);
+
+    window.__timelines['act2'] = tl;
+  </script>
+</template>

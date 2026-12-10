@@ -1,0 +1,45 @@
+{
+  "slug": "up-pharmacy-ad",
+  "title": "Need a website for your UP medical store?",
+  "type": "static-pack",
+  "format": "meta-ad-pack",
+  "framework": "Direct Offer",
+  "platforms": ["instagram", "facebook"],
+  "scheduledDate": "2026-12-28",
+  "scheduledDay": "Monday",
+  "scheduledTime24h": "19:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "variants": [
+    {
+      "name": "square",
+      "template": "up-pharmacy-square.html",
+      "width": 1080,
+      "height": 1080,
+      "output": "up-pharmacy-1080x1080.png"
+    },
+    {
+      "name": "vertical",
+      "template": "up-pharmacy-story.html",
+      "width": 1080,
+      "height": 1920,
+      "output": "up-pharmacy-1080x1920.png"
+    },
+    {
+      "name": "horizontal",
+      "template": "up-pharmacy-horizontal.html",
+      "width": 1200,
+      "height": 628,
+      "output": "up-pharmacy-1200x628.png"
+    },
+    {
+      "name": "portrait",
+      "template": "up-pharmacy-portrait.html",
+      "width": 1080,
+      "height": 1350,
+      "output": "up-pharmacy-1080x1350.png"
+    }
+  ]
+}

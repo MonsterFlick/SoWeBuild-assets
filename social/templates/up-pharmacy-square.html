@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>SoWeBuild — UP Medical Store Website Ad (1080x1080 Square)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../tokens/brand.tokens.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+    body {
+      width: 1080px; height: 1080px;
+      background: #FAF8F5; color: #140E24;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      overflow: hidden; position: relative;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .grid-bg {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(109, 40, 217, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(109, 40, 217, 0.04) 1px, transparent 1px);
+      background-size: 64px 64px; pointer-events: none;
+    }
+    .aura-tr {
+      position: absolute; top: -140px; right: -120px;
+      width: 680px; height: 680px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.13) 0%, rgba(147, 51, 234, 0.04) 48%, transparent 72%);
+      pointer-events: none;
+    }
+    .frame {
+      position: relative; z-index: 5;
+      width: 992px; height: 992px;
+      border: 1.5px solid #E6DDF5; border-radius: 30px;
+      padding: 50px 54px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      background: rgba(250, 248, 245, 0.72);
+    }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 10px 18px; border-radius: 9999px;
+      background: #F3EEFF; border: 1px solid #E4D7FE;
+      font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 700;
+      letter-spacing: 0.06em; color: #6D28D9; text-transform: uppercase;
+    }
+    .eyebrow-dot { width: 9px; height: 9px; border-radius: 50%; background: #7C3AED; }
+    .tag-right {
+      font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 700;
+      color: #059669; background: #ECFDF5; border: 1px solid #A7F3D0;
+      padding: 8px 16px; border-radius: 9999px;
+    }
+    h1 {
+      margin-top: 24px; font-size: 74px; font-weight: 800;
+      line-height: 1.03; letter-spacing: -0.035em; color: #140E24;
+    }
+    .serif-accent {
+      display: block; font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic; font-weight: 400; font-size: 90px; line-height: 1.03; color: #7C3AED;
+    }
+    .subcopy {
+      margin-top: 16px; font-family: 'Inter', sans-serif;
+      font-size: 23px; line-height: 1.44; color: #554B66; max-width: 820px;
+    }
+    .site-card {
+      margin-top: 24px; background: #FFFFFF;
+      border: 1.5px solid #E4D7FE; border-radius: 24px;
+      box-shadow: 0 28px 60px -20px rgba(20, 14, 36, 0.14);
+      overflow: hidden;
+    }
+    .site-nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 26px; background: #FAF8F5; border-bottom: 1px solid #F0EAF9;
+    }
+    .domain { font-family: 'JetBrains Mono', monospace; font-size: 18px; font-weight: 700; color: #140E24; }
+    .status-open {
+      font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 700;
+      color: #059669; background: #ECFDF5; border: 1px solid #A7F3D0;
+      padding: 5px 14px; border-radius: 9999px;
+    }
+    .site-body { padding: 24px 26px; display: flex; flex-direction: column; gap: 14px; }
+    .rows-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .row-item {
+      display: flex; align-items: center; justify-content: space-between;
+      background: #FAF8F5; border: 1px solid #E6DDF5; border-radius: 14px;
+      padding: 15px 18px; font-family: 'Inter', sans-serif; font-size: 18px; font-weight: 700; color: #140E24;
+    }
+    .row-tag { font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #059669; }
+    .offer-line {
+      background: #F3EEFF; border: 1px solid #E4D7FE; border-radius: 14px;
+      padding: 14px 18px; font-family: 'Inter', sans-serif; font-size: 19px; font-weight: 700; color: #4C1D95;
+      text-align: center;
+    }
+    .footer-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 22px; border-top: 1.5px solid #E6DDF5;
+    }
+    .logo-img { height: 34px; width: auto; display: block; }
+    .contact-info {
+      display: flex; align-items: center; gap: 22px;
+      font-family: 'JetBrains Mono', monospace; font-size: 17px; font-weight: 700; color: #140E24;
+    }
+    .contact-item { display: inline-flex; align-items: center; gap: 9px; }
+    .contact-label { color: #6D28D9; text-transform: uppercase; font-size: 14px; letter-spacing: 0.05em; }
+    .contact-sep { width: 1.5px; height: 18px; background: #E6DDF5; }
+    .cta-dot { width: 9px; height: 9px; border-radius: 50%; background: #10B981; }
+  </style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="aura-tr"></div>
+  <div class="frame">
+    <div>
+      <div class="top-bar">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span>FOR UP MEDICAL STORES &amp; PHARMACIES</span></div>
+        <span class="tag-right">UP FSDA READY</span>
+      </div>
+      <h1>Need a website for<span class="serif-accent">your medical store?</span></h1>
+      <p class="subcopy">Under the new UP FSDA rule, retail medical stores and hospital pharmacies need a public website. We build it for you fast.</p>
+      <div class="site-card">
+        <div class="site-nav">
+          <span class="domain">yourmedicalstore.in</span>
+          <span class="status-open">LIVE WEBSITE</span>
+        </div>
+        <div class="site-body">
+          <div class="rows-grid">
+            <div class="row-item"><span>Drug License Details</span><span class="row-tag">ADDED</span></div>
+            <div class="row-item"><span>Pharmacist Details</span><span class="row-tag">ADDED</span></div>
+            <div class="row-item"><span>Medicine Stock Info</span><span class="row-tag">EASY UPDATE</span></div>
+            <div class="row-item"><span>Store Map &amp; Timings</span><span class="row-tag">GOOGLE READY</span></div>
+          </div>
+          <div class="offer-line">We build and launch your complete medical store website for you.</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-row">
+      <img class="logo-img" src="../../logos/sowebuild-logo-light.svg" alt="SoWeBuild." />
+      <div class="contact-info">
+        <span class="contact-item"><span class="contact-label">WEB</span> sowebuild.in</span>
+        <span class="contact-sep"></span>
+        <span class="contact-item"><span class="cta-dot"></span> +91 75886 66776</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

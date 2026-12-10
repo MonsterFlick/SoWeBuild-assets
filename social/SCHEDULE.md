@@ -17,6 +17,7 @@
 | 2026-12-21 | Monday | `19:00` | instagram, linkedin | carousel-4x5 | `social/posts/5-booking-leaks/` | Hack List | **scheduled** | 6 file(s) |
 | 2026-12-23 | Wednesday | `12:00` | instagram, linkedin | carousel-4x5 | `social/posts/stop-paying-agencies/` | Rant Callout | **scheduled** | 5 file(s) |
 | 2026-12-24 | Thursday | `09:00` | instagram, linkedin | carousel-4x5 | `social/posts/whatsapp-automation-leads/` | Problem-Proof | **scheduled** | 5 file(s) |
+| 2026-12-28 | Monday | `19:00` | instagram, facebook | meta-ad-pack | `social/posts/up-pharmacy-ad/` | Direct Offer | **scheduled** | 4 file(s) |
 
 ## Quick Commands
 

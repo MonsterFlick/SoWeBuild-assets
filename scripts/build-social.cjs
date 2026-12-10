@@ -56,27 +56,6 @@ const TARGETS = [
     height: 1080,
     name: 'Frame Template Square (1:1) [1080x1080]',
   },
-  {
-    html: path.resolve(__dirname, '../social/ads/business-website-ad-landscape.html'),
-    png: path.resolve(__dirname, '../social/ads/sowebuild-business-website-ad-1200x627.png'),
-    width: 1200,
-    height: 627,
-    name: 'Business Website Ad Landscape (LinkedIn/Reddit/X) [1200x627]',
-  },
-  {
-    html: path.resolve(__dirname, '../social/ads/business-website-ad-square.html'),
-    png: path.resolve(__dirname, '../social/ads/sowebuild-business-website-ad-1080x1080.png'),
-    width: 1080,
-    height: 1080,
-    name: 'Business Website Ad Square (Reddit/LinkedIn/Feed) [1080x1080]',
-  },
-  {
-    html: path.resolve(__dirname, '../social/ads/business-website-ad-portrait.html'),
-    png: path.resolve(__dirname, '../social/ads/sowebuild-business-website-ad-1080x1350.png'),
-    width: 1080,
-    height: 1350,
-    name: 'Business Website Ad Portrait (LinkedIn/Instagram 4:5) [1080x1350]',
-  },
 ];
 
 async function main() {

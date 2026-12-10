@@ -1,0 +1,38 @@
+{
+  "slug": "business-website-ad",
+  "title": "Need a website for your business?",
+  "type": "static-pack",
+  "format": "static-ad-pack",
+  "framework": "Direct Offer",
+  "platforms": ["linkedin", "reddit", "x", "instagram"],
+  "scheduledDate": "2026-12-17",
+  "scheduledDay": "Thursday",
+  "scheduledTime24h": "09:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "variants": [
+    {
+      "name": "landscape",
+      "template": "ad-landscape.html",
+      "width": 1200,
+      "height": 627,
+      "output": "ad-1200x627.png"
+    },
+    {
+      "name": "square",
+      "template": "ad-square.html",
+      "width": 1080,
+      "height": 1080,
+      "output": "ad-1080x1080.png"
+    },
+    {
+      "name": "portrait",
+      "template": "ad-portrait.html",
+      "width": 1080,
+      "height": 1350,
+      "output": "ad-1080x1350.png"
+    }
+  ]
+}

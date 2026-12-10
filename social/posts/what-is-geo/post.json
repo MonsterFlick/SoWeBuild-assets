@@ -1,0 +1,79 @@
+{
+  "slug": "what-is-geo",
+  "title": "What is GEO? (The new era of search.)",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Problem-Proof",
+  "platforms": ["instagram", "linkedin"],
+  "scheduledDate": "2026-12-16",
+  "scheduledDay": "Wednesday",
+  "scheduledTime24h": "12:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "FUTURE OF SEARCH",
+      "counter": "01 / 06",
+      "hMain": "What is GEO?",
+      "hAccent": "(The new era of search.)",
+      "body": "How to get recommended inside ChatGPT, Perplexity, and Google AI.",
+      "isSwipe": true,
+      "footerRight": "SWIPE TO LEARN ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\">AI Recommendation Box</span><span class=\"status-pill status-green\">CITED BY AI</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>ChatGPT / Perplexity / Gemini</span><span class=\"row-tag\">RECOMMENDED</span></div><div class=\"row-item\"><span>Your business cited as a trusted source</span><span class=\"row-tag\">GEO READY</span></div></div></div>"
+    },
+    {
+      "eyebrow": "01 · NEW WORD OF MOUTH",
+      "counter": "02 / 06",
+      "hMain": "AI assistants are the",
+      "hAccent": "new word-of-mouth.",
+      "body": "GEO stands for Generative Engine Optimization. Millions of buyers ask AI to compare options and recommend businesses before clicking any website.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><span>Buyer asks AI: \"Compare top providers\"</span><span class=\"row-tag\">STEP 1</span></div><div class=\"row-item\"><span>AI summarizes 2-3 trusted brands</span><span class=\"row-tag\">STEP 2</span></div><div class=\"row-item\"><span>Buyer visits the cited website to book</span><span class=\"row-tag\">STEP 3</span></div></div></div>"
+    },
+    {
+      "eyebrow": "02 · THE REAL PROBLEM",
+      "counter": "03 / 06",
+      "hMain": "Why most businesses",
+      "hAccent": "are invisible to AI.",
+      "body": "If your site has vague buzzwords, hidden pricing, or heavy unindexed code, AI skips your business and cites your competitor.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-bad\"><span class=\"compare-label\">SKIPPED BY AI</span><div class=\"compare-title\">Vague Buzzwords</div><p class=\"compare-desc\">Missing deliverables, slow templates, and unclear facts.</p></div><div class=\"compare-card compare-good\"><span class=\"compare-label\">CITED BY AI</span><div class=\"compare-title\">Clear Facts &amp; Proof</div><p class=\"compare-desc\">Specific services, real reviews, clean structure, and authoritative copy.</p></div></div>"
+    },
+    {
+      "eyebrow": "03 · ALL THREE TOGETHER",
+      "counter": "04 / 06",
+      "hMain": "SEO vs AEO vs GEO",
+      "hAccent": "in one quick view.",
+      "body": "Modern business websites need all three working together so you never miss a buyer on Google, voice search, or AI chat.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><span>SEO · Search Engine</span><span class=\"row-tag\">RANK IN GOOGLE</span></div><div class=\"row-item\"><span>AEO · Answer Engine</span><span class=\"row-tag\">WIN DIRECT ANSWERS</span></div><div class=\"row-item\"><span>GEO · Generative Engine</span><span class=\"row-tag\">GET CITED BY AI</span></div></div></div>"
+    },
+    {
+      "eyebrow": "04 · WHAT AI CHECKS",
+      "counter": "05 / 06",
+      "hMain": "What AI models look",
+      "hAccent": "for on your website.",
+      "body": "Clear service descriptions, real client outcomes, fast semantic pages, and consistent brand details across the web.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"wa-ping\"><div><span class=\"wa-ping-label\">AI-DRIVEN INQUIRY</span><span class=\"wa-ping-msg\">\"Asked ChatGPT for a reliable web studio and your website came up.\"</span></div><span class=\"wa-ping-time\">HIGH TRUST</span></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "GEO-READY WEBSITES",
+      "counter": "06 / 06",
+      "hMain": "Sites built for AI",
+      "hAccent": "search & discovery.",
+      "body": "Websites, custom software, and AI systems engineered to rank on Google and get recommended by AI assistants.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">SEO OPTIMIZED</span><span class=\"cta-badge\">AEO READY</span><span class=\"cta-badge\">GEO READY</span><span class=\"cta-badge\">MOBILE FIRST</span></div><div class=\"cta-action-title\">Get a website for your business now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

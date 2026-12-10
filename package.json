@@ -9,6 +9,11 @@
     "build:book": "node scripts/build-book.cjs",
     "build:social": "node scripts/build-social.cjs",
     "build:catalogue": "node scripts/build-catalogue-images.cjs",
+    "social:status": "node scripts/social-manager.cjs status",
+    "social:render": "node scripts/social-manager.cjs render",
+    "social:schedule": "node scripts/social-manager.cjs schedule",
+    "social:mark-posted": "node scripts/social-manager.cjs mark-posted",
+    "social:cleanup": "node scripts/social-manager.cjs cleanup",
     "build:all": "npm run build:brand && npm run build:pdfs && npm run build:book && npm run build:social && npm run build:catalogue"
   },
   "dependencies": {

@@ -1,0 +1,79 @@
+{
+  "slug": "what-is-aeo",
+  "title": "What is AEO? (And why it matters now.)",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Problem-Proof",
+  "platforms": ["instagram", "linkedin"],
+  "scheduledDate": "2026-12-14",
+  "scheduledDay": "Monday",
+  "scheduledTime24h": "19:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "AI & VOICE SEARCH",
+      "counter": "01 / 06",
+      "hMain": "What is AEO?",
+      "hAccent": "(And why it matters now.)",
+      "body": "How your business becomes the direct answer on AI and voice search.",
+      "isSwipe": true,
+      "footerRight": "SWIPE TO LEARN ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\">Answer Engine Result</span><span class=\"status-pill status-violet\">DIRECT ANSWER</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>\"Who builds fast business websites near me?\"</span><span class=\"row-tag\">ASKED</span></div><div class=\"row-item\"><span>Your Business Quoted Directly</span><span class=\"row-tag\">FEATURED #1</span></div></div></div>"
+    },
+    {
+      "eyebrow": "01 · HOW SEARCH CHANGED",
+      "counter": "02 / 06",
+      "hMain": "Buyers now ask",
+      "hAccent": "full questions.",
+      "body": "Instead of typing 2 keywords, customers ask ChatGPT, Siri, and Google AI Overviews full questions and expect one clear recommendation.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-purple\"><span class=\"compare-label\">KEYWORD SEARCH</span><div class=\"compare-title\">\"web agency mumbai\"</div><p class=\"compare-desc\">User clicks 6 blue links and compares tabs manually.</p></div><div class=\"compare-card compare-good\"><span class=\"compare-label\">ANSWER ENGINE</span><div class=\"compare-title\">\"Who is best for...\"</div><p class=\"compare-desc\">AI reads sites and gives one direct recommendation immediately.</p></div></div>"
+    },
+    {
+      "eyebrow": "02 · SEO VS AEO",
+      "counter": "03 / 06",
+      "hMain": "SEO gets you links.",
+      "hAccent": "AEO gets you the answer.",
+      "body": "AEO stands for Answer Engine Optimization. It structures your pages so search engines and voice assistants quote your business directly.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><span>SEO</span><span class=\"row-tag\">RANKS YOUR LINK</span></div><div class=\"row-item\"><span>AEO</span><span class=\"row-tag\">QUOTES YOUR ANSWER</span></div></div></div>"
+    },
+    {
+      "eyebrow": "03 · HOW IT WORKS",
+      "counter": "04 / 06",
+      "hMain": "How to make your site",
+      "hAccent": "AEO-ready today.",
+      "body": "Answer engines pick websites with plain-English FAQs, structured schema data, clear service scope, and fast clean HTML.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><span>Clear Q&amp;A / FAQ Sections</span><span class=\"row-tag\">PLAIN ENGLISH</span></div><div class=\"row-item\"><span>Structured Schema Markup</span><span class=\"row-tag\">AI READABLE</span></div><div class=\"row-item\"><span>Verified Services &amp; Location</span><span class=\"row-tag\">LOCAL PROOF</span></div></div></div>"
+    },
+    {
+      "eyebrow": "04 · FIRST MOVER EDGE",
+      "counter": "05 / 06",
+      "hMain": "One clear answer",
+      "hAccent": "beats 10 vague pages.",
+      "body": "Most local businesses still have messy websites that AI cannot read cleanly. Being AEO-ready puts you ahead before competitors catch up.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"wa-ping\"><div><span class=\"wa-ping-label\">DIRECT ANSWER ADVANTAGE</span><span class=\"wa-ping-msg\">\"Google AI recommended your site when I searched for a trusted studio.\"</span></div><span class=\"wa-ping-time\">TOP POSITION</span></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "AEO-READY WEBSITES",
+      "counter": "06 / 06",
+      "hMain": "Websites built for",
+      "hAccent": "AI & voice answers.",
+      "body": "Custom websites, apps, and automation engineered to show up first when customers ask search or AI for a recommendation.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">SEO OPTIMIZED</span><span class=\"cta-badge\">AEO READY</span><span class=\"cta-badge\">GEO READY</span><span class=\"cta-badge\">MOBILE FIRST</span></div><div class=\"cta-action-title\">Get a website for your business now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

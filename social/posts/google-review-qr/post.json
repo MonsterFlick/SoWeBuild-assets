@@ -1,0 +1,59 @@
+{
+  "slug": "google-review-qr",
+  "title": "Create a Google Review QR for free in 30 seconds",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Demo Walkthrough",
+  "platforms": ["instagram", "linkedin"],
+  "scheduledDate": "2026-12-15",
+  "scheduledDay": "Tuesday",
+  "scheduledTime24h": "19:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "FREE TOOL · SOWEBUILD",
+      "counter": "01 / 04",
+      "hMain": "Create a Google Review QR",
+      "hAccent": "for free in 30 seconds.",
+      "body": "Print-ready cards for your counter, receipts, and packaging.",
+      "isSwipe": true,
+      "footerRight": "SWIPE FOR STEPS ->",
+      "visualHtml": "<div class=\"shot-card\"><img class=\"shot-img-square\" src=\"assets/qr-card.jpg\" alt=\"Google Review QR Card\" /></div>"
+    },
+    {
+      "eyebrow": "STEP 01 · OPEN TOOL",
+      "counter": "02 / 04",
+      "hMain": "Pick Google Review",
+      "hAccent": "in our free QR Maker.",
+      "body": "Runs locally in your browser with instant print-ready export.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"url-pill\">sowebuild.in/tools/qr-maker</div><div class=\"shot-card\"><img class=\"shot-img\" src=\"assets/qr-tool-ui.jpg\" alt=\"SoWeBuild QR Maker UI\" /></div>"
+    },
+    {
+      "eyebrow": "STEP 02 · EXPORT",
+      "counter": "03 / 04",
+      "hMain": "Paste your link",
+      "hAccent": "& download 3x PNG or SVG.",
+      "body": "Three quick steps from link to print-ready counter card:",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><span>1. Paste your Google Review link</span><span class=\"row-tag\">INSTANT QR</span></div><div class=\"row-item\"><span>2. Customize text, icon &amp; colors</span><span class=\"row-tag\">BRAND MATCH</span></div><div class=\"row-item\"><span>3. Download 3x PNG or Vector SVG</span><span class=\"row-tag\">FREE FOREVER</span></div></div></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "TRY IT FREE NOW",
+      "counter": "04 / 04",
+      "hMain": "Create yours free",
+      "hAccent": "in your browser.",
+      "body": "Need a full website optimized for SEO, AEO & GEO? Get a website for your business now.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">100% FREE QR MAKER</span><span class=\"cta-badge\">INSTANT EXPORT</span><span class=\"cta-badge\">3X PNG &amp; SVG</span></div><div class=\"cta-action-title\">Get a website for your business now.</div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">FREE GOOGLE REVIEW QR TOOL</span><span class=\"cta-contact-v\">sowebuild.in/tools/qr-maker</span></div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

@@ -83,3 +83,26 @@ WhatsApp +91 75886 66776 or visit sowebuild.in.
 ## Call to Action Button
 - **Best:** `Send WhatsApp message` (if running Click-to-WhatsApp)
 - **If using Website Leads:** `Contact us` or `Get quote` (better than `I'm interested` for medical store owners)
+
+
+---
+
+## Instagram Organic Feed Post (Scheduled)
+
+- **Image:** `social/posts/up-pharmacy-ad/render/up-pharmacy-1080x1350.png` (`4:5` Portrait)
+- **Scheduled Slot:** `2026-12-17` (`Thursday`) · `09:00` IST
+- **Tip:** Attach subtle trending audio on upload and **Pin** to profile while the UP Meta Ad campaign is active.
+
+```text
+Running a retail medical store or hospital pharmacy in Uttar Pradesh?
+
+Under the UP FSDA directive (implementation starting November 1, 2026), medical stores in UP must maintain a public website showing licensing, pharmacist, and stock details.
+
+We build and launch your complete pharmacy website fast so you stay compliant and let nearby patients reach you on Google and WhatsApp.
+
+Send this to a medical store owner in UP.
+
+Get a website for your medical store at sowebuild.in or WhatsApp +91 75886 66776.
+
+#UPPharmacy #MedicalStoreIndia #UPFSDA #PharmacyWebsite #SoWeBuild
+```

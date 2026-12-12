@@ -1,7 +1,15 @@
 # SoWeBuild — Posting Times, Distribution & Storage Lifecycle
 
 > **Writing & Creating Posts:** Always use the installed marketing skills in `.agents/skills/` (`social`, `copywriting`, `copy-editing`, `ad-creative`, `product-marketing`) together with `BRAND-GUIDELINES.md` (colors, fonts, logos).  
-> This file only holds **when to post**, **distribution habits**, and **10-day render cleanup**.
+> This file holds **visual asset rules for upcoming posts**, **when to post**, and **10-day render cleanup**.
+
+---
+
+## 0. Visuals, Icons & Assets (For Upcoming Posts)
+- **Zero Emojis:** Never use Unicode emojis anywhere in slides, templates, or captions.
+- **Vector Icons:** Use crisp Lucide-style SVG icons inside `<span class="icon-well"><span data-icon="zap"></span></span>` (`zap`, `shield-check`, `smartphone`, `trending-up`, `search`, `message-circle`, `clock`, `check-circle`, `alert-triangle`, `code`, `sparkles`, `globe`, `qr-code`, `layers`).
+- **Real Images & Screenshots:** Use `.shot-card` with `assets/<filename>` whenever showing real UI, speed tests, or client work.
+- **Ask When Missing:** If an upcoming post needs a screenshot, photo, or logo that is not present in `assets/`, **ask the user for it before rendering**. `npm run social:render` automatically blocks rendering and lists any missing `assets/` files.
 
 ---
 

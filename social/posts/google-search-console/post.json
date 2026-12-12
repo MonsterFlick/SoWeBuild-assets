@@ -1,0 +1,79 @@
+{
+  "slug": "google-search-console",
+  "title": "5 Google Search Console checks every website needs",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Value-Stack",
+  "platforms": ["instagram", "linkedin"],
+  "scheduledDate": "2026-12-12",
+  "scheduledDay": "Saturday",
+  "scheduledTime24h": "21:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "FREE GOOGLE TOOL · SOWEBUILD.IN",
+      "counter": "01 / 06",
+      "hMain": "5 Search Console checks",
+      "hAccent": "every site needs.",
+      "body": "Free data from Google showing why buyers find your business or skip it.",
+      "isSwipe": true,
+      "footerRight": "SWIPE FOR CHECKLIST ->",
+      "visualHtml": "<div class=\"shot-card\" style=\"padding: 20px;\"><img class=\"shot-img\" src=\"assets/gsc-performance.png\" alt=\"Google Search Console performance chart\" /></div>"
+    },
+    {
+      "eyebrow": "CHECKS 01 & 02 · INDEXING",
+      "counter": "02 / 06",
+      "hMain": "Pages indexed &",
+      "hAccent": "sitemap submitted.",
+      "body": "If Google has not indexed your service pages, customers searching your city will never see you.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well green\"><span data-icon=\"search\"></span></span><span>1. Check Pages Indexing Report</span></div><span class=\"row-tag\">FIX ERRORS</span></div><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well\"><span data-icon=\"check-circle\"></span></span><span>2. Submit Clean XML Sitemap</span></div><span class=\"row-tag\">AUTO CRAWL</span></div></div></div>"
+    },
+    {
+      "eyebrow": "CHECK 03 · QUICK WINS",
+      "counter": "03 / 06",
+      "hMain": "Keywords stuck at",
+      "hAccent": "position 8 to 15.",
+      "body": "Queries sitting right outside page 1 are your fastest wins. Sharper page titles lift clicks without new ads.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well\"><span data-icon=\"trending-up\"></span></span><span>3. Find Position 8-15 Queries</span></div><span class=\"row-tag\">QUICK WIN</span></div><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well green\"><span data-icon=\"sparkles\"></span></span><span>Rewrite Titles to Boost CTR</span></div><span class=\"row-tag\">MORE CLICKS</span></div></div></div>"
+    },
+    {
+      "eyebrow": "CHECK 04 · MOBILE EXPERIENCE",
+      "counter": "04 / 06",
+      "hMain": "Core Web Vitals",
+      "hAccent": "on mobile screens.",
+      "body": "Google flags slow pages and jumping layouts right inside Search Console before rankings drop.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well\"><span data-icon=\"smartphone\"></span></span><span>4. Keep Mobile Load Under 1.5s</span></div><span class=\"row-tag\">GOOD URLS</span></div><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well green\"><span data-icon=\"zap\"></span></span><span>Zero Screen Jumping on Scroll</span></div><span class=\"row-tag\">100 SPEED</span></div></div></div>"
+    },
+    {
+      "eyebrow": "CHECK 05 · SITE HEALTH",
+      "counter": "05 / 06",
+      "hMain": "Fix 404 links &",
+      "hAccent": "security warnings.",
+      "body": "Dead links waste Google crawl budget and send ready buyers to empty error pages.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well red\"><span data-icon=\"alert-triangle\"></span></span><span>5. Redirect Broken 404 URLs</span></div><span class=\"row-tag\">CLEAN PATHS</span></div><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well green\"><span data-icon=\"shield-check\"></span></span><span>Verify HTTPS &amp; Security Tab</span></div><span class=\"row-tag\">TRUSTED</span></div></div></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "SEARCH-READY BUILDS",
+      "counter": "06 / 06",
+      "hMain": "Sites engineered to",
+      "hAccent": "rank on Google.",
+      "body": "We build Search Console verified websites, custom apps, and AI search systems for growing businesses.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">SEARCH CONSOLE READY</span><span class=\"cta-badge\">100/100 SPEED</span><span class=\"cta-badge\">SEO + AEO + GEO</span></div><div class=\"cta-action-title\">Get a website for your business now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

@@ -9,6 +9,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-09 | Wednesday | `18:00` | instagram, linkedin | carousel-4x5 | `social/posts/why-website/` | Problem-Proof | **scheduled** | 6 file(s) |
 | 2026-12-10 | Thursday | `09:00` | instagram, linkedin | carousel-4x5 | `social/posts/what-is-seo/` | Problem-Proof | **scheduled** | 6 file(s) |
+| 2026-12-12 | Saturday | `21:00` | instagram, linkedin | carousel-4x5 | `social/posts/google-search-console/` | Value-Stack | **scheduled** | 6 file(s) |
 | 2026-12-13 | Sunday | `21:00` | instagram, linkedin | carousel-4x5 | `social/posts/pagespeed-100/` | Problem-Proof | **scheduled** | 6 file(s) |
 | 2026-12-14 | Monday | `19:00` | instagram, linkedin | carousel-4x5 | `social/posts/what-is-aeo/` | Problem-Proof | **scheduled** | 6 file(s) |
 | 2026-12-15 | Tuesday | `19:00` | instagram, linkedin | carousel-4x5 | `social/posts/google-review-qr/` | Demo Walkthrough | **scheduled** | 4 file(s) |

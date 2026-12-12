@@ -420,6 +420,44 @@
       white-space: nowrap;
     }
 
+    /* Vector Icon Wells (Zero Emojis) */
+    .icon-well {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: #F3EEFF;
+      border: 1px solid #E4D7FE;
+      color: #6D28D9;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .icon-well.green { background: #ECFDF5; border-color: #A7F3D0; color: #059669; }
+    .icon-well.red   { background: #FEF2F2; border-color: #FECACA; color: #DC2626; }
+    body.theme-dark .icon-well {
+      background: rgba(167, 139, 250, 0.14);
+      border-color: rgba(167, 139, 250, 0.35);
+      color: #CEB5FD;
+    }
+    .row-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .svg-icon {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    .eyebrow .svg-icon { width: 17px; height: 17px; }
+
     /* Footer */
     .footer-row {
       display: flex;
@@ -481,6 +519,33 @@
   </div>
 
   <script>
+    window.__ICONS = {
+      'zap': '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>',
+      'shield-check': '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path><path d="m9 12 2 2 4-4"></path>',
+      'smartphone': '<rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path>',
+      'trending-up': '<polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline>',
+      'search': '<circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path>',
+      'message-circle': '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>',
+      'clock': '<circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline>',
+      'check-circle': '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline>',
+      'alert-triangle': '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path>',
+      'code': '<polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline>',
+      'sparkles': '<path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>',
+      'globe': '<circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path>',
+      'qr-code': '<rect width="5" height="5" x="3" y="3" rx="1"></rect><rect width="5" height="5" x="16" y="3" rx="1"></rect><rect width="5" height="5" x="3" y="16" rx="1"></rect><path d="M21 16h-3a2 2 0 0 0-2 2v3"></path><path d="M21 21v.01"></path><path d="M12 7v3a2 2 0 0 1-2 2H7"></path><path d="M3 12h.01"></path><path d="M12 3h.01"></path><path d="M12 16v.01"></path><path d="M16 12h1"></path><path d="M21 12v.01"></path><path d="M12 21v-1"></path>',
+      'layers': '<polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline>'
+    };
+
+    function hydrateIcons(rootEl) {
+      const nodes = rootEl.querySelectorAll('[data-icon]');
+      for (const el of nodes) {
+        const name = el.getAttribute('data-icon');
+        const paths = window.__ICONS[name];
+        if (!paths) continue;
+        el.innerHTML = '<svg class="svg-icon" viewBox="0 0 24 24">' + paths + '</svg>';
+      }
+    }
+
     window.__renderSlide = function(data) {
       const body = document.getElementById('slide-body');
       body.className = '';
@@ -497,7 +562,9 @@
       if (data.assetBase) {
         visualHtml = visualHtml.replace(/src="assets\//g, 'src="' + data.assetBase + '/');
       }
-      document.getElementById('visual-box').innerHTML = visualHtml;
+      const visualBox = document.getElementById('visual-box');
+      visualBox.innerHTML = visualHtml;
+      hydrateIcons(visualBox);
 
       const logoImg = document.getElementById('logo-img');
       logoImg.src = data.theme === 'dark'

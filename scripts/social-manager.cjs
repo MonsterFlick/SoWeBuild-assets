@@ -112,6 +112,23 @@ async function renderPosts(targetSlug) {
     fs.mkdirSync(p.renderDir, { recursive: true });
 
     if (p.data.type === 'carousel') {
+      // Validate referenced assets exist before rendering
+      const missingAssets = [];
+      for (const slide of p.data.slides) {
+        const html = slide.visualHtml || '';
+        const matches = html.matchAll(/src="assets\/([^"]+)"/g);
+        for (const m of matches) {
+          const assetFile = path.join(p.dir, 'assets', m[1]);
+          if (!fs.existsSync(assetFile)) {
+            missingAssets.push(`social/posts/${p.slug}/assets/${m[1]}`);
+          }
+        }
+      }
+      if (missingAssets.length > 0) {
+        console.error(`[MISSING ASSET] ${p.slug}: Please provide missing asset(s) before rendering:\n  - ${missingAssets.join('\n  - ')}`);
+        process.exit(1);
+      }
+
       const page = await browser.newPage();
       await page.setViewport({ width: 1080, height: 1350, deviceScaleFactor: 2 });
       const tplUrl = 'file:///' + path.join(TEMPLATES_DIR, 'carousel.html').replace(/\\/g, '/');

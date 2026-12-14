@@ -1,0 +1,69 @@
+{
+  "slug": "website-25k-whatsapp-ad",
+  "title": "Get a website for your business — ₹25,000 Complete Package (WhatsApp Ad)",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Value-Stack",
+  "platforms": ["instagram", "facebook", "whatsapp"],
+  "scheduledDate": "2026-12-19",
+  "scheduledDay": "Saturday",
+  "scheduledTime24h": "20:30",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "COMPLETE BUSINESS WEBSITE · ₹25,000",
+      "counter": "01 / 05",
+      "hMain": "Get a website for",
+      "hAccent": "your business.",
+      "body": "Custom fast website, Google & AI search setup, 1-year .in domain*, and 1-year hosting all included for ₹25,000.",
+      "isSwipe": true,
+      "footerRight": "SWIPE TO SEE WHAT IS INCLUDED ->",
+      "visualHtml": "<div class=\"bento-showcase\"><div class=\"bento-hero\"><img src=\"assets/site-nonudes.jpg\" alt=\"NoNudes Website\" /></div><div class=\"bento-row\"><div class=\"bento-sub\"><img src=\"assets/site-alphatech.jpg\" alt=\"Alpha Tech Nutrition Website\" /></div><div class=\"bento-sub\"><img src=\"assets/site-fertisure.jpg\" alt=\"FertiSure IVF Website\" /></div></div></div>"
+    },
+    {
+      "eyebrow": "WHAT YOU GET FOR ₹25,000",
+      "counter": "02 / 05",
+      "hMain": "Everything needed",
+      "hAccent": "to go live fast.",
+      "body": "Built for clinics, stores, studios, and service businesses ready to bring real customer inquiries.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well\"><span data-icon=\"smartphone\"></span></span><span>Custom Mobile-First Business Website</span></div><span class=\"row-tag\">CUSTOM BUILD</span></div><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well green\"><span data-icon=\"globe\"></span></span><span>.in Domain (1 Year)* + Hosting (1 Year)</span></div><span class=\"row-tag\">INCLUDED</span></div><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well\"><span data-icon=\"search\"></span></span><span>Google Search Indexing &amp; Speed Setup</span></div><span class=\"row-tag\">SEARCH READY</span></div><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well green\"><span data-icon=\"message-circle\"></span></span><span>Direct WhatsApp Inquiry Button</span></div><span class=\"row-tag\">DIRECT LEADS</span></div></div></div>"
+    },
+    {
+      "eyebrow": "FOUND ON GOOGLE & AI",
+      "counter": "03 / 05",
+      "hMain": "Built for speed,",
+      "hAccent": "Google & AI search.",
+      "body": "Your website is tuned for fast opening on phones, Google Search (SEO), voice answers (AEO), and ChatGPT (GEO).",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"shot-card\" style=\"padding: 24px 20px;\"><img class=\"shot-img\" style=\"max-height: 220px;\" src=\"assets/ps-strip.png\" alt=\"100 Performance, Accessibility, Best Practices, SEO\" /></div><div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><div class=\"row-left\"><span class=\"icon-well green\"><span data-icon=\"trending-up\"></span></span><span>Google Indexing + SEO, AEO &amp; GEO Setup</span></div><span class=\"row-tag\">MORE BUYERS</span></div></div></div>"
+    },
+    {
+      "eyebrow": "CLEAR ALL-IN PRICING",
+      "counter": "04 / 05",
+      "hMain": "One ₹25,000 price.",
+      "hAccent": "Zero surprise bills.",
+      "body": "Most agencies charge extra for speed fixes, Google setup, domain, and hosting. Everything is bundled here.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-bad\"><span class=\"compare-label\">TYPICAL AGENCY</span><div class=\"compare-title\">Hidden Add-Ons</div><p class=\"compare-desc\">Extra fees for speed, SEO setup, hosting, and mobile fixes.</p></div><div class=\"compare-card compare-good\"><span class=\"compare-label\">SOWEBUILD · ₹25,000</span><div class=\"compare-title\">All Included</div><p class=\"compare-desc\">Website + Speed + SEO/AEO/GEO + Indexing + 1-Yr .in Domain* &amp; Hosting.</p></div></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "START ON WHATSAPP · *DOMAIN SUBJECT TO AVAILABILITY",
+      "counter": "05 / 05",
+      "hMain": "Message us now",
+      "hAccent": "on WhatsApp.",
+      "body": "Tap Send WhatsApp Message below the ad or reach us directly to get your ₹25,000 business website started.",
+      "isSwipe": false,
+      "footerRight": "sowebuild.in · * .in domain subject to availability",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">₹25,000 COMPLETE</span><span class=\"cta-badge\">1-YR DOMAIN &amp; HOSTING</span><span class=\"cta-badge\">SEO + AEO + GEO</span></div><div class=\"cta-action-title\">Get a website for your business now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP NOW</span><span class=\"cta-contact-v\">+91 75886 66776</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div></div></div>"
+    }
+  ]
+}

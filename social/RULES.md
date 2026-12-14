@@ -1,11 +1,17 @@
-# SoWeBuild — Posting Times, Distribution & Storage Lifecycle
+# SoWeBuild — India + Global Posting Schedule, Format Map & Storage Lifecycle
 
 > **Writing & Creating Posts:** Always use the installed marketing skills in `.agents/skills/` (`social`, `copywriting`, `copy-editing`, `ad-creative`, `product-marketing`) together with `BRAND-GUIDELINES.md` (colors, fonts, logos).  
-> This file holds **visual asset rules for upcoming posts**, **when to post**, and **10-day render cleanup**.
+> This file holds **visual asset rules**, **24h IST India + Global posting times**, **what content type goes when**, and **10-day render cleanup**.
 
 ---
 
-## 0. Visuals, Icons & Assets (For Upcoming Posts)
+## 0. Client Focus, Tone, Theme & Slide Rules (For All New Posts)
+- **Primary Goal (Get Clients, Never Random Posts):** Every post must solve a real business-owner problem or show real proof that naturally leads to hiring SoWeBuild (**websites, custom software, mobile apps, AI & WhatsApp automation, SEO/AEO/GEO**).
+- **Plain-English Clarity (Non-Tech Audience):** Write for clinic, store, and service business owners, not developers. Always use complete, clear sentences (`"4 seconds to load"` -> `"Your website takes 4 seconds to open"`), and replace tech terms (`XML sitemap`, `404`, `CTR`, `Schema`, `Core Web Vitals`) with plain words.
+- **Slide 1 (Earn the Swipe):** Open with a concrete business pain, loss, or real screenshot receipt; keep `sowebuild.in` visible as a clean brand anchor.
+- **Final Slide (Mandatory CTA):** Always end on a Deep Aubergine (`#140E24`) CTA slide tailored to the post topic (do not repeat the exact same boilerplate line every time) with flat, non-clickable contact info (**`sowebuild.in`** and **`+91 75886 66776`**).
+- **Consistent Brand Theme:** Always use `social/templates/carousel.html` (`#FAF8F5` Warm Alabaster, `#140E24` Deep Aubergine Ink, `#7C3AED` Royal Violet, `Plus Jakarta Sans` + `Instrument Serif Italic` + `JetBrains Mono` — defined in `BRAND-GUIDELINES.md`).
+- **Headline Line-Length:** Keep `hMain` (`<= 22` chars) and `hAccent` on 1 clean line each (zero orphan words).
 - **Zero Emojis:** Never use Unicode emojis anywhere in slides, templates, or captions.
 - **Vector Icons:** Use crisp Lucide-style SVG icons inside `<span class="icon-well"><span data-icon="zap"></span></span>` (`zap`, `shield-check`, `smartphone`, `trending-up`, `search`, `message-circle`, `clock`, `check-circle`, `alert-triangle`, `code`, `sparkles`, `globe`, `qr-code`, `layers`).
 - **Real Images & Screenshots:** Use `.shot-card` with `assets/<filename>` whenever showing real UI, speed tests, or client work.
@@ -13,42 +19,64 @@
 
 ---
 
-## 1. 24-Hour Posting Schedule (IST)
+## 0.5 Viral Hooks, Retention & Meta Tags
 
-| Day | Best Slots (24h IST) | Priority Tier |
-| :--- | :--- | :--- |
-| **Thursday** | **09:00**, `08:00`, `07:00` | Highest (`09:00` is #1 slot of the week) |
-| **Wednesday** | **12:00**, **18:00**, `08:00` | Highest |
-| **Tuesday** | **19:00**, `15:00`, `17:00` | High |
-| **Monday** | **19:00**, `18:00`, `20:00` | Moderate |
-| **Sunday** | **21:00**, `22:00`, `20:00` | Moderate |
-| **Friday / Saturday** | Avoid main feed drops | Low (use Stories only) |
+### Scroll-Stopping Hook Formulas (Slide 1)
+Every Slide 1 must use a complete, plain-English sentence that hits a real business-owner problem or proof:
+- **Pain + Loss:** `"Your website takes 4 seconds to open. Half your buyers leave."`
+- **Real Receipt:** `"We tested our website on 4G mobile. Here is the 100/100 score."`
+- **Manual-Work Fix:** `"Still sending PDF menus on WhatsApp? Here is the 30-second fix."`
+- **Contrarian Truth:** `"Unpopular opinion: cheap templates cost you."`
+- **Buyer POV:** `"Open your own website on 4G mobile. Watch what happens."`
 
-### Distribution Habits
-- **Blackout window:** Avoid publishing between `01:00` and `05:00` IST on any day.
-- **Carousels + Audio:** Attach subtle trending audio on Instagram upload so carousels also distribute in the Reels feed.
-- **Hashtag cap:** Maximum `5` targeted topic tags on Instagram.
-- **First-hour replies:** Reply to comments within `30` to `60` minutes of posting.
+### Hold the Reader (Slide 2 to Final Slide)
+- **Slide 2 Backup Hook:** Instagram re-serves unswiped carousels starting on Slide 2, so Slide 2 must hook on its own with the real cost or proof.
+- **One Idea Per Slide:** Never cram 2 paragraphs onto one slide; pair short copy with a visual comparison card, real screenshot, or SVG icon well so readers swipe all the way to the CTA.
+- **DM Share Trigger:** Close captions with a specific share prompt (`"Send this to a clinic, store, or studio owner..."`) to drive **Sends per Reach** (the #1 non-follower discovery signal).
+
+### Meta Keywords & Hashtags (Instagram + Facebook)
+- **Keywords in First 2 Lines:** Put exact buyer search terms in the opening lines (`business website`, `Google ranking`, `WhatsApp leads`).
+- **When Cross-Posting IG + FB Together in Meta Business Suite:** Use **5 targeted topic + location tags** (Instagram's 2026 cap is `5` tags; never use generic tags like `#viral` or `#explore`).
+- **Facebook-Only Posts (More Tags Allowed):** You can expand to **8–10 niche + location tags** on Facebook-only posts (e.g., `#BusinessWebsite #WebDesignIndia #SmallBusinessIndia #LocalSEO #MumbaiBusiness #UttarPradeshBusiness #WhatsAppMarketing #LeadGeneration #CustomSoftware #SoWeBuild`).
 
 ---
 
-## 2. Storage & 10-Day Auto-Cleanup
+## 1. India + Global Master Schedule (24-Hour IST) & What Goes When
 
+Synthesized for an India-based account (`~60%` India / `~40%` UAE, UK, EU, US, SG).  
+**Golden Overlap Window:** `19:00 – 20:30` IST (peaking `19:30 – 20:00` IST).  
+**Blackout Window:** Never publish between `01:00` and `05:00` IST.
+
+| Day | Priority Tier | Primary Slot (24h IST) | Backup / Test Slot | Best Content Format | What to Upload (Angle & Goal) | Stories Layer (24h IST) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Monday** | **High** | **`19:00`** | `18:00` | **Educational / Narrative Carousel** (`4:5`, `8–10` slides + audio) | Actionable framework, checklist, or week-ahead breakdown built for **saves** & re-serves | `3–5` frames at `12:00 – 14:00` (poll + tease evening Carousel) |
+| **Tuesday** | **Highest** | **`19:30`** | `10:45` or `15:30` | **Flagship Discovery Reel** (`30–60s` or `90–120s`, AI translation on) | High-retention how-to, myth-buster, or opinion piece for **3s hold & DM sends** | `4–5` frames (`10:30` tea-break poll + evening Reel share + Q&A) |
+| **Wednesday** | **Highest** | **`12:30`** *(India+APAC/EU)* or **`19:30`** *(India+US/UK)* | — | **Shareable Reel** OR **Co-Authored Collab Carousel** | Midweek high-stakes insight, data breakdown, or Collab post to reach new graphs | `4–6` frames (`12:30` lunch check-in + Broadcast Channel drop) |
+| **Thursday** | **Highest** | **`20:00`** | `08:30 – 09:00` *(India/APAC test)* | **High-Retention Reel** (`30–60s` demo or case study) | Fast product demo, case study, or transformation; **strongest cross-market overlap** | `3–5` frames at `16:00 – 18:00` (BTS + poll) + `1` Trial Reel |
+| **Friday** | **Low–Moderate** | **`18:30`** | `21:00` *(US-E morning)* | **Static Promo / Direct Offer** OR Light Reel (or skip) | Product showcase, founder POV, client win, or **direct offer** (converts well on Fri in India) | `2–4` frames at `11:00 – 14:00` + direct link sticker |
+| **Saturday** | **Lowest** | **`20:30 – 21:00`** *(Optional)* | — | **Entertainment / Meme Reel** or Static (best **batch/film day**) | Low-stakes cultural commentary, BTS, or Trial Reel; **B2B/SaaS can skip Sat feed** | `2–3` casual frames (`11:00` + evening sticker) |
+| **Sunday** | **Moderate–High** | **`20:30 – 21:00`** | `19:30` | **Deep-Value Carousel** (`8–12` slides) OR Thought-Leadership Reel | Reflective breakdown, founder story, or "save for Monday" playbook | `3–5` frames at `18:00 – 20:00` (AMA / Q&A sticker) |
+
+### Cadence & B2B / Tech Adjustments
+- **Recommended Cadence (`5` posts/week):** Mon (`19:00` Carousel), Tue (`19:30` Reel), Wed (`12:30` or `19:30` Reel/Collab), Thu (`20:00` Reel), Sun (`20:30` Deep Carousel) + `2–5` daily Stories.
+- **B2B / SaaS / Tech Tilt (SoWeBuild):** Emphasize **Tue–Thu** (`12:00 – 14:30` for India lunch + EU workday, and `20:00 – 21:30` for US East morning); use **Friday (`18:30`)** for direct offers (`up-pharmacy-ad`, `business-website-ad`), and skip Saturday feed drops (Stories only).
+- **Trial Reels (`2–3`/week):** Schedule at **`21:30` IST** (US East midday) or **`12:30` IST** (APAC/UK) to test hooks safely on non-followers.
+- **Carousels + Audio:** Attach subtle trending audio on Instagram upload so carousels also enter the Reels tab; make **Slide 2** a backup hook (Instagram re-serves unswiped carousels starting on Slide 2).
+- **Hashtag Cap & Replies:** Max `5` targeted topic tags. Reply to comments within `30 – 60` minutes after posting (`+21%` engagement).
+- **DST Shifts:** In March (Western DST start), US/UK land 1h later automatically; in November (DST end), nudge US-targeted slots `30 min` later (`19:30 -> 20:00` IST).
+
+---
+
+## 2. SQLite Tracker (`social/social.db`) & 10-Day Auto-Cleanup
+
+All post schedules, publish timestamps, metrics, and 10-day render cleanups are stored in **`social/social.db`** (SQLite via Node's built-in `node:sqlite`):
 - **Source of truth:** `social/posts/<slug>/post.json` and `caption.md` stay committed in Git.
 - **Ignored renders:** `social/posts/<slug>/render/*.png` is gitignored to keep the repo lightweight.
-- **Render PNGs:**
-  ```bash
-  npm run social:render <slug>
-  ```
-- **Check queue & update `social/SCHEDULE.md`:**
-  ```bash
-  npm run social:status
-  ```
-- **Mark as published:**
-  ```bash
-  npm run social:mark-posted <slug> [url]
-  ```
-- **Auto-cleanup (`>= 10` days after `postedAt`):**
-  ```bash
-  npm run social:cleanup
-  ```
+- **Check full queue:** `npm run social:status`
+- **Check due / overdue today:** `npm run social:due`
+- **Find next open India+Global slot:** `npm run social:next-slot` (or pass `carousel`, `reel`, `offer`)
+- **Render PNGs:** `npm run social:render <slug>`
+- **Mark as published:** `npm run social:mark-posted <slug> [url]`
+- **Log performance metrics:** `npm run social:log-metrics <slug> reach=1200 sends=18 saves=24 likes=60`
+- **View top posts by Sends/Saves:** `npm run social:top`
+- **Auto-cleanup (`>= 10` days after `postedAt`):** `npm run social:cleanup`

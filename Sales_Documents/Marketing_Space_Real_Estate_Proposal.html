@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Technical &amp; Commercial Proposal | Marketing Space Private Limited</title>
+  <link rel="stylesheet" href="../pdf-templates/styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 11mm 14mm 9mm 14mm !important;
+    }
+    .page-content-wrapper {
+      gap: 10px;
+    }
+    .header-bar {
+      padding-bottom: 3.5mm !important;
+      margin-bottom: 2px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 3.5mm !important;
+    }
+
+    /* Metadata Bar */
+    .meta-box-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+    .two-line-headline .line-1 {
+      letter-spacing: -0.01em !important;
+      word-spacing: 0.03em;
+      margin-bottom: 2px;
+    }
+    .two-line-headline .line-2 {
+      letter-spacing: 0 !important;
+      word-spacing: 0.03em;
+    }
+    .meta-box-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 9px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+    }
+    .meta-box-label {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      font-weight: 700;
+      color: var(--swb-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 3px;
+    }
+    .meta-box-val {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      line-height: 1.32;
+    }
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    /* Section Header */
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--swb-hairline);
+      padding-bottom: 4px;
+      margin-top: 2px;
+    }
+    .sec-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--swb-ink);
+      letter-spacing: -0.015em;
+    }
+    .sec-title .num {
+      font-family: var(--font-mono);
+      color: var(--swb-royal-violet);
+      margin-right: 5px;
+    }
+    .sec-tag {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--swb-muted);
+    }
+
+    /* Standard Readable Typography */
+    .body-copy {
+      font-size: 11px;
+      color: var(--swb-charcoal);
+      line-height: 1.5;
+    }
+    .body-copy strong {
+      color: var(--swb-ink);
+    }
+
+    .card-white {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 11px;
+      padding: 11px 14px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .card-tint {
+      background: var(--swb-lavender-mist);
+      border: 1px solid rgba(124, 58, 237, 0.25);
+      border-radius: 10px;
+      padding: 10px 13px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .item-sub {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 3px;
+    }
+    .item-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--swb-ink);
+      margin-bottom: 4px;
+      line-height: 1.25;
+    }
+    .item-desc {
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.46;
+    }
+
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .clean-list li {
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.45;
+      padding-left: 13px;
+      position: relative;
+    }
+    .clean-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--swb-royal-violet);
+    }
+    .clean-list li strong {
+      color: var(--swb-ink);
+    }
+
+    /* Tables */
+    .prop-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .prop-table th {
+      background: #F4F1EA;
+      color: var(--swb-ink);
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      text-align: left;
+      padding: 7.5px 11px;
+      border-bottom: 1px solid var(--swb-hairline);
+    }
+    .prop-table td {
+      font-size: 10.5px;
+      color: var(--swb-charcoal);
+      padding: 7px 11px;
+      border-bottom: 1px solid #EFECE4;
+      vertical-align: top;
+      line-height: 1.4;
+    }
+    .prop-table tr:last-child td {
+      border-bottom: none;
+    }
+    .prop-table td strong {
+      color: var(--swb-ink);
+    }
+    .prop-table .num-col {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--swb-ink);
+      white-space: nowrap;
+    }
+    .prop-table tr.total-row td {
+      background: var(--swb-lavender-mist);
+      font-weight: 800;
+      color: var(--swb-ink);
+      border-top: 1.5px solid rgba(124, 58, 237, 0.35);
+    }
+    .prop-table tr.total-row td.num-col {
+      color: var(--swb-royal-violet);
+      font-size: 12px;
+    }
+
+    .total-invest-card {
+      background: var(--swb-lavender-mist);
+      border: 1.5px solid rgba(124, 58, 237, 0.35);
+      border-radius: 10px;
+      padding: 9px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .total-invest-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+    .total-invest-val {
+      font-family: var(--font-mono);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+    }
+
+    .note-strip {
+      font-size: 10px;
+      color: var(--swb-charcoal);
+      line-height: 1.42;
+      padding: 7px 11px;
+      background: #F4F1EA;
+      border-radius: 8px;
+      border: 1px solid var(--swb-hairline);
+    }
+    .note-strip strong {
+      color: var(--swb-ink);
+    }
+
+    /* Checklist */
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 10.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.44;
+    }
+    .check-box {
+      width: 15px;
+      height: 15px;
+      border-radius: 4px;
+      background: var(--swb-lavender-mist);
+      border: 1px solid rgba(124, 58, 237, 0.4);
+      color: var(--swb-royal-violet);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Dual Auth Card */
+    .dual-auth-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 11px;
+      padding: 11px 14px;
+    }
+    .dual-auth-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .dual-auth-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .auth-entity-box {
+      display: flex;
+      flex-direction: column;
+    }
+    .auth-entity-title {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 3px;
+    }
+    .auth-name {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--swb-ink);
+    }
+    .auth-role {
+      font-size: 10px;
+      color: var(--swb-muted);
+    }
+    .auth-line {
+      height: 24px;
+      border-bottom: 1px solid var(--swb-hairline);
+      margin-bottom: 4px;
+    }
+    .auth-footnote {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      color: var(--swb-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: PROPOSAL OVERVIEW & EXECUTIVE SUMMARY
+       ========================================================================= -->
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper" style="gap: 7.5px;">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swb1a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient><linearGradient id="swb1b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swb1a)"/><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swb1b)"/></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-MSPL-2026</span>
+          <span class="meta-pill active">OFFICIAL PROPOSAL</span>
+        </div>
+      </header>
+
+      <div class="meta-box-grid">
+        <div class="meta-box-card">
+          <span class="meta-box-label">PREPARED FOR</span>
+          <span class="meta-box-val">Marketing Space Private Limited</span>
+        </div>
+        <div class="meta-box-card">
+          <span class="meta-box-label">PROJECT TITLE</span>
+          <span class="meta-box-val">Real Estate Listing &amp; Property Discovery Portal</span>
+        </div>
+        <div class="meta-box-card">
+          <span class="meta-box-label">DATE OF ISSUE</span>
+          <span class="meta-box-val">15 Dec 2026</span>
+        </div>
+        <div class="meta-box-card">
+          <span class="meta-box-label">LEAD ARCHITECT</span>
+          <span class="meta-box-val">Om Thakur (SoWeBuild)</span>
+        </div>
+      </div>
+
+      <div class="hero-section" style="margin-bottom: 0;">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Technical &amp; Commercial Proposal
+        </div>
+        <div class="two-line-headline" style="margin-bottom: 3px;">
+          <span class="line-1" style="font-size: 20px;">Real Estate Listing &amp; Property Discovery Portal.</span>
+          <span class="line-2" style="font-size: 23px;">Enterprise Marketplace, Lead CRM &amp; Careers ATS.</span>
+        </div>
+        <p class="section-summary" style="margin-bottom: 2px; font-size: 11px;">
+          Markets Covered: Mumbai, Navi Mumbai, Thane, Bangalore, Pune, Ahmedabad &amp; Hyderabad (Scalable Pan-India) — delivered with 100% source code, cloud, and IP ownership.
+        </p>
+      </div>
+
+      <div class="sec-head">
+        <div class="sec-title"><span class="num">01</span> Executive Summary &amp; Understanding of Requirements</div>
+        <span class="sec-tag">500 – 5,000+ Projects · API-First</span>
+      </div>
+
+      <div class="card-white" style="padding: 8.5px 12px;">
+        <p class="body-copy" style="font-size: 10.4px; line-height: 1.44;">
+          Marketing Space Private Limited requires more than a standard corporate website — you are building a high-converting, enterprise-grade <strong>Real Estate Marketplace, Property Discovery Engine, and Internal Lead CRM</strong> modeled after industry leaders such as Homebazaar, Homesfy, and PropTiger. Engineered from Day 1 to support <strong>500 to 5,000+ residential and commercial projects</strong>, handle thousands of concurrent daily visitors, capture and route high-intent buyer enquiries, streamline HR recruitment, and provide a clean API-first foundation for future Android and iOS apps.
+        </p>
+      </div>
+
+      <div class="grid-2" style="gap: 8px;">
+        <div class="card-tint" style="padding: 8px 11px;">
+          <div class="item-sub">Pillar 01</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">High-Conversion Buyer Journey</div>
+          <div class="item-desc" style="font-size: 10.2px; line-height: 1.38;">Mobile-first UI/UX with instant multi-parameter search, side-by-side property comparison, rich project landing pages, sticky WhatsApp/Callback/Site-Visit triggers, and downloadable brochures.</div>
+        </div>
+        <div class="card-tint" style="padding: 8px 11px;">
+          <div class="item-sub">Pillar 02</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">Zero-Dependency Operations</div>
+          <div class="item-desc" style="font-size: 10.2px; line-height: 1.38;">Custom Role-Based CMS &amp; Mini-CRM allowing your internal team to bulk-upload projects via Excel/CSV, assign leads across Super Admin/Admin/Manager hierarchies, track UTMs, and manage job applications without developer intervention.</div>
+        </div>
+        <div class="card-tint" style="padding: 8px 11px;">
+          <div class="item-sub">Pillar 03</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">Search Dominance (SEO + AEO + GEO)</div>
+          <div class="item-desc" style="font-size: 10.2px; line-height: 1.38;">Built-in technical SEO, programmatic city/locality/developer pages, and structured schema designed for Google Search, Answer Engines (AEO), and Generative AI Search (GEO).</div>
+        </div>
+        <div class="card-tint" style="padding: 8px 11px;">
+          <div class="item-sub">Pillar 04</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">100% Ownership &amp; IP Transfer</div>
+          <div class="item-desc" style="font-size: 10.2px; line-height: 1.38;">Complete source code, database, cloud infrastructure, and domain ownership transferred directly to Marketing Space Private Limited upon project completion.</div>
+        </div>
+      </div>
+
+      <div class="sec-head" style="margin-top: 2px;">
+        <div class="sec-title"><span class="num">02</span> Agency Profile &amp; Project Governance</div>
+        <span class="sec-tag">SoWeBuild · Mumbai, India</span>
+      </div>
+
+      <div class="card-white" style="padding: 8.5px 12px;">
+        <div class="item-sub">About SoWeBuild</div>
+        <p class="body-copy" style="font-size: 10.4px; line-height: 1.44; margin-bottom: 6px;">
+          Founded by Software Engineer <strong>Om Thakur</strong>, <strong>SoWeBuild</strong> is a digital product, custom software, and growth engineering studio based in Mumbai, India. We build scalable web portals, high-conversion Next.js marketplaces, role-based internal CRMs, and automated WhatsApp/AI lead workflows — giving businesses direct access to production-grade engineering without agency layers.
+        </p>
+        <div class="grid-2" style="gap: 8px;">
+          <div class="note-strip" style="padding: 6px 9px; font-size: 9.8px;">
+            <strong>Lead Solutions Architect:</strong> Om Thakur (SoWeBuild) — Single point of contact for weekly sprint demos, UI/UX sign-offs, and technical architecture.
+          </div>
+          <div class="note-strip" style="padding: 6px 9px; font-size: 9.8px;">
+            <strong>Development &amp; QA Workflow:</strong> Weekly staging server updates, milestone approvals, and pre-launch testing across desktop, Android, and iOS.
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 01 / 07</div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 2: SELECTED LIVE PORTFOLIO & TECHNOLOGY STACK
+       ========================================================================= -->
+  <section class="page" id="page-2">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper" style="gap: 8px;">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swb2a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient><linearGradient id="swb2b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swb2a)"/><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swb2b)"/></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Live Portfolio &amp; Enterprise Stack</div>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-MSPL-2026</span>
+          <span class="meta-pill active">PORTFOLIO &amp; STACK</span>
+        </div>
+      </header>
+
+      <div class="sec-head">
+        <div class="sec-title"><span class="num">02</span> Selected Live Portfolio</div>
+        <span class="sec-tag">Production Client Platforms</span>
+      </div>
+
+      <div class="grid-2" style="gap: 9px;">
+        <div class="card-white" style="padding: 9px 12px;">
+          <div class="item-sub">Live Project 01</div>
+          <div class="item-title" style="margin-bottom: 1px;">FertiSure IVF Systems</div>
+          <div class="item-sub" style="font-size: 8px; margin-bottom: 4px;">https://fertisure.in</div>
+          <p class="item-desc" style="font-size: 10.2px; line-height: 1.4;">
+            <strong>Scope:</strong> Clinical digital flagship showcasing 100+ IVF systems and surgical instruments across 30+ countries, featuring a structured multi-category catalog, fast discovery filtering, and direct quote capture pipelines.
+          </p>
+        </div>
+        <div class="card-white" style="padding: 9px 12px;">
+          <div class="item-sub">Live Project 02</div>
+          <div class="item-title" style="margin-bottom: 1px;">Alpha Tech Nutrition</div>
+          <div class="item-sub" style="font-size: 8px; margin-bottom: 4px;">https://alphatech-nutrition.in</div>
+          <p class="item-desc" style="font-size: 10.2px; line-height: 1.4;">
+            <strong>Scope:</strong> High-contrast D2C &amp; distributor product discovery platform engineered to load under 1 second on mobile, paired with structured product pages and direct WhatsApp ordering &amp; lead routing.
+          </p>
+        </div>
+      </div>
+
+      <div class="sec-head" style="margin-top: 2px;">
+        <div class="sec-title"><span class="num">03</span> Recommended Technology Stack &amp; Architecture</div>
+        <span class="sec-tag">Zero Vendor Lock-In · Mobile Ready</span>
+      </div>
+
+      <p class="body-copy" style="font-size: 10.4px; line-height: 1.42;">
+        We deploy a modern, battle-tested, enterprise stack designed for maximum speed, security, and future mobile app readiness — without locking you into proprietary website builders.
+      </p>
+
+      <div class="grid-2" style="gap: 8px;">
+        <div class="card-white" style="padding: 8.5px 11px;">
+          <div class="item-sub">Website Frontend</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">Next.js (React + TypeScript) &amp; Tailwind CSS</div>
+          <div class="item-desc" style="font-size: 10px; line-height: 1.38;">Delivers ultra-fast page loads, mobile-first responsiveness, and server-side rendering so every property, locality, and builder page ranks cleanly on search engines.</div>
+        </div>
+        <div class="card-white" style="padding: 8.5px 11px;">
+          <div class="item-sub">Backend &amp; Business Logic</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">Node.js (TypeScript) &amp; Redis</div>
+          <div class="item-desc" style="font-size: 10px; line-height: 1.38;">Powers high-speed search filtering, automated lead routing, duplicate lead detection, and background Excel/CSV bulk project imports.</div>
+        </div>
+        <div class="card-white" style="padding: 8.5px 11px;">
+          <div class="item-sub">Database</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">PostgreSQL (Dedicated Managed Database)</div>
+          <div class="item-desc" style="font-size: 10px; line-height: 1.38;">Relational, high-reliability database storing all projects, RERA records, configurations, developer profiles, and deduplicated CRM leads.</div>
+        </div>
+        <div class="card-white" style="padding: 8.5px 11px;">
+          <div class="item-sub">Media, Gallery &amp; Brochure Vault</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">Cloudflare R2 Object Storage</div>
+          <div class="item-desc" style="font-size: 10px; line-height: 1.38;">Stores thousands of high-resolution project images, floor plans, master plans, and PDF brochures with zero egress/bandwidth fees.</div>
+        </div>
+        <div class="card-white" style="padding: 8.5px 11px;">
+          <div class="item-sub">Hosting, CDN &amp; Firewall</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">AWS Lightsail (Mumbai ap-south-1) + Cloudflare CDN</div>
+          <div class="item-desc" style="font-size: 10px; line-height: 1.38;">Low-latency Indian cloud servers backed by global edge caching, SSL encryption, and enterprise DDoS/bot protection.</div>
+        </div>
+        <div class="card-white" style="padding: 8.5px 11px;">
+          <div class="item-sub">Custom CMS &amp; Lead CRM</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">Native RBAC Admin + Careers ATS</div>
+          <div class="item-desc" style="font-size: 10px; line-height: 1.38;">Built natively into the backend with granular permissions for Super Admin, Admin, and Manager roles, plus an integrated Careers Applicant Tracking System (ATS).</div>
+        </div>
+        <div class="card-white" style="padding: 8.5px 11px;">
+          <div class="item-sub">API Architecture (Mobile App Ready)</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">RESTful APIs (/api/v1/) + OpenAPI/Swagger</div>
+          <div class="item-desc" style="font-size: 10px; line-height: 1.38;">Clean, documented RESTful APIs allowing future Android and iOS apps to connect directly to the exact same backend without rebuilding core logic.</div>
+        </div>
+        <div class="card-white" style="padding: 8.5px 11px;">
+          <div class="item-sub">Security Framework</div>
+          <div class="item-title" style="font-size: 11.2px; margin-bottom: 2px;">Zero-Trust Protection &amp; Daily Backups</div>
+          <div class="item-desc" style="font-size: 10px; line-height: 1.38;">HTTPS/TLS 1.3 everywhere, Cloudflare WAF &amp; anti-spam form protection (Turnstile/reCAPTCHA), encrypted password hashing, RBAC, SQLi/XSS protection, audit logs, and automated daily snapshots.</div>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 02 / 07</div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 4: SEO, AEO & GEO + MODULES 1 & 2
+       ========================================================================= -->
+  <section class="page" id="page-4">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper" style="gap: 7px;">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swb4a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient><linearGradient id="swb4b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swb4a)"/><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swb4b)"/></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Organic Growth &amp; Portal Scope</div>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-MSPL-2026</span>
+          <span class="meta-pill active">SEO / AEO / GEO &amp; MODULES 1–2</span>
+        </div>
+      </header>
+
+      <div class="sec-head">
+        <div class="sec-title"><span class="num">04</span> SEO, AEO &amp; GEO Growth Architecture</div>
+        <span class="sec-tag">Google · Featured Snippets · AI Search</span>
+      </div>
+
+      <div class="card-white" style="padding: 8.5px 12px;">
+        <div class="item-sub">Technical &amp; Programmatic SEO</div>
+        <ul class="clean-list" style="gap: 3.5px;">
+          <li><strong>Clean, Human-Readable URLs:</strong> SEO-friendly URLs for every city, locality, developer, service, and project (e.g., <code>/properties-in-mumbai/thane/project-name</code>).</li>
+          <li><strong>Dynamic Sitemaps &amp; Indexing:</strong> Dynamic XML Sitemap auto-generation, <code>robots.txt</code> management, plus Google Search Console &amp; Google Tag Manager (GTM) integration.</li>
+          <li><strong>Full CMS SEO Controls:</strong> Editable Meta Titles, Meta Descriptions, Custom H1/H2 tags, Canonical URLs, Image Alt tags, Breadcrumb navigation, and a 301 Redirect Manager.</li>
+          <li><strong>Zero Duplicate-Content Architecture:</strong> Clean canonicalization across multi-parameter filtered search pages.</li>
+        </ul>
+      </div>
+
+      <div class="grid-2" style="gap: 8px;">
+        <div class="card-tint" style="padding: 8px 11px;">
+          <div class="item-sub">AEO (Answer Engine Optimization)</div>
+          <ul class="clean-list" style="gap: 3.5px;">
+            <li>Structured FAQ modules on city, locality, and project pages designed to win Google Featured Snippets and "People Also Ask" results.</li>
+            <li>Clear, structured property data tables (RERA ID, carpet area, possession date, starting price, configuration) formatted for instant answer extraction.</li>
+          </ul>
+        </div>
+        <div class="card-tint" style="padding: 8px 11px;">
+          <div class="item-sub">GEO (Generative Engine Optimization)</div>
+          <ul class="clean-list" style="gap: 3.5px;">
+            <li>Comprehensive JSON-LD Schema Markup (<code>RealEstateListing</code>, <code>Residence</code>, <code>Organization</code>, <code>BreadcrumbList</code>, <code>FAQPage</code>).</li>
+            <li>Structured so AI search engines (ChatGPT Search, Google AI Overviews, Perplexity) accurately cite Marketing Space Private Limited's listings, developer partnerships, and market insights.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sec-head" style="margin-top: 2px;">
+        <div class="sec-title"><span class="num">05</span> Complete Module-Wise Development Scope (Modules 1 &amp; 2)</div>
+        <span class="sec-tag">UI/UX · Public Portal</span>
+      </div>
+
+      <div class="card-white" style="padding: 8.5px 12px;">
+        <div class="item-sub">Module 1</div>
+        <div class="item-title" style="margin-bottom: 2px;">UI/UX Design &amp; Interactive Prototyping</div>
+        <ul class="clean-list" style="gap: 3px;">
+          <li>Complete mobile-first and desktop <strong>interactive UI/UX designs</strong> covering Homepage, Search/Listing view (Grid &amp; List), Property Comparison, Individual Project Landing Pages, Developer Pages, City/Locality Pages, About Us, Services, Careers, Contact Us, and Admin/CRM dashboards.</li>
+          <li>Formal client review and design approval sign-off prior to development.</li>
+        </ul>
+      </div>
+
+      <div class="card-white" style="padding: 8.5px 12px;">
+        <div class="item-sub">Module 2</div>
+        <div class="item-title" style="margin-bottom: 2px;">Public Discovery Portal &amp; Advanced Search Engine</div>
+        <ul class="clean-list" style="gap: 3px;">
+          <li><strong>Homepage:</strong> Hero promotional banner, advanced multi-filter search bar, city-wise discovery (7 launch cities + scalable expansion), featured projects, new launches, luxury/commercial highlights, top developers, micro-markets, company overview, services, blogs, and WhatsApp integration.</li>
+          <li><strong>Search &amp; Filtering:</strong> Filter by City, Locality, Project Name, Developer, Residential/Commercial category, BHK configuration (1, 2, 3, 4+ BHK), Min/Max Budget, Carpet Area, Possession Timeline, Status (Ready-to-Move, Under-Construction, New Launch), Amenities, and RERA details.</li>
+          <li><strong>Listing Features:</strong> Sort by price/popularity/latest, Grid &amp; List views, side-by-side Property Comparison, promoted listings, fast pagination/load-more, and SEO-friendly URLs.</li>
+          <li><strong>Dedicated Landing Pages:</strong> Individual Project pages (gallery, floor/master plans, virtual tour embeds, RERA info, connectivity, brochure download, sticky mobile enquiry/callback/site-visit CTAs), Developer pages, City &amp; Locality pages, Services pages, About Us, Blogs, and Contact Us.</li>
+        </ul>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 03 / 07</div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 5: MODULE-WISE SCOPE — MODULES 3, 4 & 5
+       ========================================================================= -->
+  <section class="page" id="page-5">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper" style="gap: 7px;">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swb5a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient><linearGradient id="swb5b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swb5a)"/><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swb5b)"/></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">CMS, Lead CRM, ATS &amp; Delivery Timeline</div>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-MSPL-2026</span>
+          <span class="meta-pill active">MODULES 3–5 &amp; TIMELINE</span>
+        </div>
+      </header>
+
+      <div class="sec-head">
+        <div class="sec-title"><span class="num">05</span> Development Scope — Modules 3, 4 &amp; 5</div>
+        <span class="sec-tag">CMS · Lead CRM · ATS · QA</span>
+      </div>
+
+      <div class="card-white" style="padding: 8px 12px;">
+        <div class="item-sub">Module 3</div>
+        <div class="item-title" style="margin-bottom: 2px;">Custom CMS &amp; Bulk Excel/CSV Uploader</div>
+        <ul class="clean-list" style="gap: 3px;">
+          <li>Non-technical admin controls to add, edit, publish, and unpublish Projects, Developers, Cities/Localities, Homepage Banners, Blogs, FAQs, Services, About Us, and Contact details.</li>
+          <li><strong>Bulk Project Uploader:</strong> Upload and update multiple projects at once via structured Excel/CSV templates with automated error validation.</li>
+        </ul>
+      </div>
+
+      <div class="card-white" style="padding: 8px 12px;">
+        <div class="item-sub">Module 4</div>
+        <div class="item-title" style="margin-bottom: 2px;">Internal Lead CRM &amp; Careers ATS</div>
+        <ul class="clean-list" style="gap: 3px;">
+          <li><strong>Lead Management System:</strong> Automatic capture from all project, brochure, callback, site-visit, and contact forms with UTM/campaign source tracking and duplicate lead detection.</li>
+          <li><strong>Role-Based Access Control (RBAC):</strong> Separate dashboards and permissions for Super Admin, Admin, and Manager.</li>
+          <li><strong>Lead Pipeline &amp; Workflow:</strong> Manual and auto lead assignment, follow-up reminders, remarks, site-visit scheduling, activity logs, Excel/CSV export, and 10-stage status pipeline (<em>New, Contacted, Interested, Follow-up, Site Visit Scheduled, Site Visit Completed, Negotiation, Booked, Lost, Not Reachable</em>).</li>
+          <li><strong>Careers &amp; ATS Module:</strong> Publish/unpublish job openings by department/location; capture applications with CV/resume uploads; filter candidates, update hiring statuses (<em>New Application &rarr; Selected/Rejected</em>), receive email alerts, and export applicant data to Excel.</li>
+        </ul>
+      </div>
+
+      <div class="card-white" style="padding: 8px 12px;">
+        <div class="item-sub">Module 5</div>
+        <div class="item-title" style="margin-bottom: 2px;">Third-Party Integrations, Testing &amp; Handover</div>
+        <ul class="clean-list" style="gap: 3px;">
+          <li><strong>Integrations:</strong> WhatsApp Business API, Click-to-Call, GA4, Google Tag Manager, Google Search Console, Meta Pixel + Meta Conversions API (CAPI), Google Ads Conversion Tracking, Google Maps, Transactional/Marketing Email, DLT SMS Gateway, and outbound CRM webhooks.</li>
+          <li><strong>Comprehensive QA &amp; Handover:</strong> Functional, responsive, cross-browser, search/filter, security, performance, SEO, and backup recovery testing, admin training, and complete IP handover.</li>
+        </ul>
+      </div>
+
+      <div class="sec-head" style="margin-top: 2px;">
+        <div class="sec-title"><span class="num">06</span> Project Timeline &amp; Delivery Milestones (16 Weeks / 4 Months)</div>
+        <span class="sec-tag">Weekly Sprint Demos</span>
+      </div>
+
+      <table class="prop-table">
+        <thead>
+          <tr>
+            <th style="width: 25%; padding: 6px 10px;">Phase</th>
+            <th style="width: 15%; padding: 6px 10px;">Timeline</th>
+            <th style="padding: 6px 10px;">Key Deliverables &amp; Milestones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Phase 1: UI/UX Design</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Weeks 1 – 3</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;">Wireframes, complete interactive UI/UX design system (Mobile + Desktop), interactive prototype &amp; Client Design Sign-Off.</td>
+          </tr>
+          <tr>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Phase 2: Public Portal &amp; Search</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Weeks 4 – 8</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;">Homepage, multi-filter search engine, property comparison, dynamic City/Developer/Project pages &amp; corporate sections.</td>
+          </tr>
+          <tr>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Phase 3: Custom CMS &amp; Bulk Upload</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Weeks 9 – 11</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;">Full content management panel, SEO/AEO/GEO schema controls, media uploader &amp; Excel/CSV bulk project import tool.</td>
+          </tr>
+          <tr>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Phase 4: Lead CRM &amp; Careers ATS</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Weeks 12 – 14</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;">Super Admin/Admin/Manager panels, UTM lead tracking, deduplication, lead assignment pipeline &amp; Careers ATS.</td>
+          </tr>
+          <tr>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Phase 5: Integrations, QA &amp; Launch</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;"><strong>Weeks 15 – 16</strong></td>
+            <td style="padding: 5.5px 10px; font-size: 9.8px;">WhatsApp/SMS/Email/Analytics integrations, security &amp; load testing, UAT sign-off, live AWS deployment &amp; handover.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 04 / 07</div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 5: COMMERCIAL QUOTATION & PAYMENT SCHEDULE
+       ========================================================================= -->
+  <section class="page" id="page-7">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swb7a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient><linearGradient id="swb7b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swb7a)"/><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swb7b)"/></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Commercials &amp; Payment Milestones</div>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-MSPL-2026</span>
+          <span class="meta-pill active">COMMERCIAL QUOTATION</span>
+        </div>
+      </header>
+
+      <div class="sec-head" style="margin-top: 2px;">
+        <div class="sec-title"><span class="num">07</span> Commercial Quotation &amp; Payment Schedule</div>
+        <span class="sec-tag">INR · 6 Months Support Included</span>
+      </div>
+
+      <div class="item-sub" style="margin-bottom: -4px;">A. Module-Wise Development Costing</div>
+      <table class="prop-table">
+        <thead>
+          <tr>
+            <th>Module / Deliverable</th>
+            <th style="width: 22%; text-align: right;">Cost (INR)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. UI/UX Design &amp; Interactive Prototyping</strong></td>
+            <td class="num-col">&#8377;75,000</td>
+          </tr>
+          <tr>
+            <td><strong>2. Public Real Estate Portal, Search Engine &amp; Dynamic Pages</strong></td>
+            <td class="num-col">&#8377;1,95,000</td>
+          </tr>
+          <tr>
+            <td><strong>3. Custom Headless CMS, SEO/AEO/GEO Engine &amp; Bulk Excel Uploader</strong></td>
+            <td class="num-col">&#8377;1,15,000</td>
+          </tr>
+          <tr>
+            <td><strong>4. Internal Lead Management CRM (RBAC) &amp; Careers ATS</strong></td>
+            <td class="num-col">&#8377;1,15,000</td>
+          </tr>
+          <tr>
+            <td><strong>5. APIs (Mobile-Ready), Third-Party Integrations, QA &amp; Handover</strong></td>
+            <td class="num-col">&#8377;80,000</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="total-invest-card">
+        <div>
+          <div class="total-invest-label">Total Website Development Cost</div>
+          <div style="font-size: 9.5px; color: var(--swb-charcoal);">Fixed turnkey commercial scope · Includes 6 months post-launch technical support &amp; bug-fix coverage</div>
+        </div>
+        <div class="total-invest-val">&#8377;5,80,000</div>
+      </div>
+
+      <div class="item-sub" style="margin-bottom: -4px;">B. Proposed Payment Milestones</div>
+      <div class="grid-4">
+        <div class="card-tint" style="padding: 9px 10px;">
+          <div class="item-sub">Milestone 1 · 30%</div>
+          <div class="item-title" style="font-family: var(--font-mono); color: var(--swb-royal-violet);">&#8377;1,74,000</div>
+          <div class="item-desc" style="font-size: 9.8px;">Advance upon project kickoff and work order confirmation.</div>
+        </div>
+        <div class="card-tint" style="padding: 9px 10px;">
+          <div class="item-sub">Milestone 2 · 25%</div>
+          <div class="item-title" style="font-family: var(--font-mono); color: var(--swb-royal-violet);">&#8377;1,45,000</div>
+          <div class="item-desc" style="font-size: 9.8px;">Upon final UI/UX design sign-off (End of Week 3).</div>
+        </div>
+        <div class="card-tint" style="padding: 9px 10px;">
+          <div class="item-sub">Milestone 3 · 30%</div>
+          <div class="item-title" style="font-family: var(--font-mono); color: var(--swb-royal-violet);">&#8377;1,74,000</div>
+          <div class="item-desc" style="font-size: 9.8px;">Upon staging delivery of Portal, CMS, Lead CRM &amp; ATS (End of Week 14).</div>
+        </div>
+        <div class="card-tint" style="padding: 9px 10px;">
+          <div class="item-sub">Milestone 4 · 15%</div>
+          <div class="item-title" style="font-family: var(--font-mono); color: var(--swb-royal-violet);">&#8377;87,000</div>
+          <div class="item-desc" style="font-size: 9.8px;">Upon final QA/UAT sign-off, live launch &amp; source code handover (Week 16).</div>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 05 / 07</div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 8: DISCLOSED INFRASTRUCTURE & THIRD-PARTY COSTS
+       ========================================================================= -->
+  <section class="page" id="page-8">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swb8a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient><linearGradient id="swb8b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swb8a)"/><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swb8b)"/></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Transparent Cloud &amp; Third-Party Disclosure</div>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-MSPL-2026</span>
+          <span class="meta-pill active">INFRASTRUCTURE &amp; APIS</span>
+        </div>
+      </header>
+
+      <div class="sec-head">
+        <div class="sec-title"><span class="num">08</span> Disclosed Infrastructure, Third-Party &amp; Ongoing Costs</div>
+        <span class="sec-tag">Zero Agency Markup · Direct Billing</span>
+      </div>
+
+      <p class="body-copy">
+        In accordance with Section 24 &amp; Section 27 of your requirements, all cloud infrastructure and third-party service costs are transparently disclosed below. All accounts are registered directly under Marketing Space Private Limited's name and billing credentials so you retain 100% ownership and pay actual usage directly to providers.
+      </p>
+
+      <div class="item-sub" style="margin-bottom: -4px;">A. Production Cloud &amp; Hosting Infrastructure (Full-Scale Day-1 Setup · Third-party price may vary)</div>
+      <table class="prop-table">
+        <thead>
+          <tr>
+            <th style="width: 24%;">Infrastructure Component</th>
+            <th>Full-Scale Specification</th>
+            <th style="width: 25%; text-align: right;">Estimated Max Cost (INR)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Primary Compute Server</strong></td>
+            <td>AWS Lightsail — 8 GB RAM / 2 vCPU / 160 GB NVMe SSD (Mumbai ap-south-1)</td>
+            <td class="num-col">~$44/mo (~&#8377;4,150 + GST)</td>
+          </tr>
+          <tr>
+            <td><strong>Dedicated Database</strong></td>
+            <td>AWS Lightsail Managed PostgreSQL Database (High-availability)</td>
+            <td class="num-col">~$15/mo (~&#8377;1,400 + GST)</td>
+          </tr>
+          <tr>
+            <td><strong>Automated Backups</strong></td>
+            <td>AWS Lightsail Daily Snapshots (Server &amp; DB recovery)</td>
+            <td class="num-col">~$5/mo (~&#8377;470 + GST)</td>
+          </tr>
+          <tr>
+            <td><strong>CDN, SSL &amp; DDoS Firewall</strong></td>
+            <td>Cloudflare CDN &amp; Security (Free Plan; optional Pro at $20/mo)</td>
+            <td class="num-col">&#8377;0 (Free Tier)</td>
+          </tr>
+          <tr>
+            <td><strong>Media &amp; Brochure Storage</strong></td>
+            <td>Cloudflare R2 Storage (10 GB Free; ~&#8377;1.50/GB beyond, &#8377;0 bandwidth)</td>
+            <td class="num-col">~&#8377;50 – &#8377;350 / month</td>
+          </tr>
+          <tr class="total-row">
+            <td>Total Estimated Cloud Hosting</td>
+            <td>Full-Scale Production Capacity from Launch</td>
+            <td class="num-col">~&#8377;6,000 – &#8377;6,500 / mo (+ GST)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="item-sub" style="margin-bottom: -4px;">B. Third-Party APIs, Registrations &amp; Usage-Based Subscriptions (Third-party price may vary)</div>
+      <table class="prop-table">
+        <thead>
+          <tr>
+            <th style="width: 26%;">Service / Tool</th>
+            <th>Purpose</th>
+            <th style="width: 30%; text-align: right;">Estimated Cost (Paid by Client)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>SMS DLT Registration</strong></td>
+            <td>Mandatory Indian telecom registration for OTPs &amp; lead SMS alerts</td>
+            <td class="num-col">&#8377;5,900 (One-time / annual, incl. GST)</td>
+          </tr>
+          <tr>
+            <td><strong>Transactional &amp; Marketing Email</strong></td>
+            <td>Lead alerts, applicant notifications &amp; campaigns (AWS SES / ZeptoMail / Brevo)</td>
+            <td class="num-col">~&#8377;500 – &#8377;2,500 / month</td>
+          </tr>
+          <tr>
+            <td><strong>WhatsApp Business API</strong></td>
+            <td>Automated brochure delivery, site-visit confirmations &amp; chat (Interakt / AiSensy / Gupshup)</td>
+            <td class="num-col">~&#8377;1,000 – &#8377;2,500/mo + Meta fee</td>
+          </tr>
+          <tr>
+            <td><strong>Bulk SMS Credits</strong></td>
+            <td>Customer &amp; sales team SMS notifications</td>
+            <td class="num-col">~&#8377;0.15 – &#8377;0.25 per SMS credit</td>
+          </tr>
+          <tr>
+            <td><strong>Google Maps API</strong></td>
+            <td>Interactive project location maps &amp; locality connectivity</td>
+            <td class="num-col">$200/mo free credit (Usually &#8377;0/mo)</td>
+          </tr>
+          <tr>
+            <td><strong>Analytics &amp; Tracking</strong></td>
+            <td>GA4, Google Tag Manager, Search Console, Meta Pixel &amp; CAPI</td>
+            <td class="num-col">&#8377;0 (Free tools)</td>
+          </tr>
+          <tr>
+            <td><strong>Domain &amp; SSL</strong></td>
+            <td>.com / .in domain renewal + Cloudflare SSL</td>
+            <td class="num-col">~&#8377;1,000 – &#8377;5,500 / yr (SSL Free)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="card-tint">
+        <div class="item-sub">C. Future Mobile Application Development (Optional Phase 2)</div>
+        <div class="item-desc" style="margin-bottom: 5px;">
+          Because the web portal is built on a decoupled REST API architecture, native-grade Android and iOS Mobile Applications (React Native / Flutter) can be developed later without rebuilding the backend:
+        </div>
+        <div class="grid-2">
+          <div class="note-strip" style="background: var(--swb-white);"><strong>Estimated Cost:</strong> &#8377;3,50,000 – &#8377;4,00,000</div>
+          <div class="note-strip" style="background: var(--swb-white);"><strong>Estimated Timeline:</strong> 8 – 10 Weeks</div>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 06 / 07</div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 9: SUPPORT, AMC, OWNERSHIP CHECKLIST & SIGNATORY
+       ========================================================================= -->
+  <section class="page" id="page-9">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swb9a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#5B21B6"/></linearGradient><linearGradient id="swb9b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA"/><stop offset="55%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#4C1D95"/></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swb9a)"/><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swb9b)"/></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Support, Handover &amp; Sign-Off</div>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-MSPL-2026</span>
+          <span class="meta-pill active">WARRANTY &amp; HANDOVER</span>
+        </div>
+      </header>
+
+      <div class="sec-head">
+        <div class="sec-title"><span class="num">09</span> Support, Bug-Fixing Warranty &amp; Annual Maintenance (AMC)</div>
+        <span class="sec-tag">6 Months Free · Max 7-Day SLA</span>
+      </div>
+
+      <div class="card-white">
+        <div class="grid-2" style="margin-bottom: 8px;">
+          <div class="card-tint">
+            <div class="item-sub">Post-Launch Technical Support</div>
+            <div class="item-title">6 Months Complimentary</div>
+            <div class="item-desc">Starts from the date of final project submission/handover.</div>
+          </div>
+          <div class="card-tint">
+            <div class="item-sub">Bug-Fixing Period</div>
+            <div class="item-title">6 Months Free Coverage</div>
+            <div class="item-desc">Free bug-fixing from submission; continues uninterrupted across any opted yearly AMC.</div>
+          </div>
+        </div>
+
+        <ul class="clean-list" style="margin-bottom: 8px;">
+          <li><strong>Support Response &amp; Resolution Timelines:</strong> All reported issues, bugs, or technical support tickets are acknowledged and resolved within a maximum turnaround window of <strong>1 Week (7 working days)</strong> based on severity.</li>
+        </ul>
+
+        <div class="card-tint" style="border: 1.5px solid rgba(124, 58, 237, 0.35);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+            <span class="item-title" style="margin: 0;">Annual Maintenance Contract (AMC — Optional / Post-Warranty)</span>
+            <span style="font-family: var(--font-mono); font-size: 12.5px; font-weight: 800; color: var(--swb-royal-violet);">&#8377;1,00,000 / year</span>
+          </div>
+          <div class="item-desc">
+            <strong>AMC Coverage:</strong> Continuous bug fixing for the full year, proactive server health &amp; uptime monitoring, database &amp; snapshot backup verification, OS/security patches, SSL/CDN upkeep, performance optimization, and minor content/UI tweaks.
+          </div>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <div class="sec-title"><span class="num">10</span> Ownership, Handover &amp; Deliverables Checklist</div>
+        <span class="sec-tag">100% Client IP Ownership</span>
+      </div>
+
+      <div class="card-white">
+        <p class="body-copy" style="margin-bottom: 7px;">
+          Upon final milestone completion, <strong>Marketing Space Private Limited</strong> receives full, unrestricted ownership of all assets:
+        </p>
+        <div class="check-list">
+          <div class="check-item">
+            <span class="check-box"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span><strong>100% Source Code Ownership</strong> transferred via private Git repository (GitHub/GitLab) owned by Marketing Space Private Limited.</span>
+          </div>
+          <div class="check-item">
+            <span class="check-box"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span><strong>Domain, AWS Cloud &amp; Cloudflare Accounts</strong> registered directly in Marketing Space Private Limited's name and email.</span>
+          </div>
+          <div class="check-item">
+            <span class="check-box"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span><strong>Full Super Admin &amp; Database Access</strong> with master credentials.</span>
+          </div>
+          <div class="check-item">
+            <span class="check-box"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span><strong>Complete Technical &amp; API Documentation</strong> (architecture diagrams, database schema, deployment guide, and Swagger API docs for future mobile app teams).</span>
+          </div>
+          <div class="check-item">
+            <span class="check-box"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span><strong>Live Admin &amp; Sales Team Training</strong> (recorded walkthrough sessions for CMS, bulk Excel uploads, Lead CRM, and Careers ATS).</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dual-auth-card">
+        <div class="dual-auth-header">
+          <div>
+            <div style="font-size: 12px; font-weight: 700; color: var(--swb-ink);">Authorized Signatory &amp; Proposal Acceptance</div>
+            <div style="font-size: 9.8px; color: var(--swb-charcoal);">Signing below confirms scope approval, validates the milestone schedule, and authorizes Phase 1 kickoff.</div>
+          </div>
+          <span style="font-family: var(--font-mono); font-size: 8px; font-weight: 700; color: var(--swb-royal-violet); background: var(--swb-lavender-mist); padding: 3px 8px; border-radius: 9999px;">VALID FOR 30 DAYS</span>
+        </div>
+        <div class="dual-auth-grid">
+          <div class="auth-entity-box">
+            <span class="auth-entity-title">FOR SOWEBUILD STUDIO:</span>
+            <div class="auth-name">Om Thakur (Lead Software Engineer)</div>
+            <div class="auth-line"></div>
+            <div class="auth-footnote">AUTHORIZED SIGNATURE &amp; DATE (15/12/2026)</div>
+          </div>
+          <div class="auth-entity-box">
+            <span class="auth-entity-title">FOR MARKETING SPACE PRIVATE LIMITED:</span>
+            <div class="auth-name">Authorized Signatory</div>
+            <div class="auth-role">Name &amp; Designation</div>
+            <div class="auth-line"></div>
+            <div class="auth-footnote">AUTHORIZED SIGNATURE &amp; DATE (DD/MM/YYYY)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card" style="padding: 8px 12px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 9.5px;">
+          <div><strong style="color: var(--swb-ink);">Direct Contact:</strong> <span class="nowrap">+91 77568 98550</span> · <span class="nowrap">+91 75886 66776</span></div>
+          <div><strong style="color: var(--swb-ink);">Email:</strong> sowebuild.in@gmail.com · <strong style="color: var(--swb-ink);">Web:</strong> sowebuild.in</div>
+          <div style="font-family: var(--font-mono); color: var(--swb-muted); font-size: 8.5px;">Mumbai, India</div>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Mumbai, India</span>
+        </div>
+        <div class="footer-page-num">PAGE 07 / 07</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

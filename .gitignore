@@ -1,6 +1,8 @@
 node_modules/
 .hyperframes/
 social/posts/*/render/
+.env
+.env.*
 .DS_Store
 Thumbs.db
 *.tmp

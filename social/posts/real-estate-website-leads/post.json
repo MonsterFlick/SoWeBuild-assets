@@ -1,0 +1,79 @@
+{
+  "slug": "real-estate-website-leads",
+  "title": "Real Estate: Stop selling flats with heavy PDFs on WhatsApp",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Problem-Proof",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-22",
+  "scheduledDay": "Tuesday",
+  "scheduledTime24h": "19:30",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "REAL ESTATE GROWTH · SOWEBUILD.IN",
+      "counter": "01 / 06",
+      "hMain": "Real estate builders:",
+      "hAccent": "Stop losing site visits.",
+      "body": "You pay ₹300+ per property lead on ads, then lose half of them sending slow WhatsApp PDFs and late callbacks.",
+      "isSwipe": true,
+      "footerRight": "SWIPE TO SEE HOW ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"alert-triangle\"></span></span>Property Lead Reality</span><span class=\"status-pill status-red\">AD SPEND WASTED</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>2BHK / 3BHK Ad Click -> Slow PDF</span><span class=\"row-tag\">BUYER GHOSTS YOU</span></div><div class=\"row-item\"><span>Dedicated Project Page + WhatsApp</span><span class=\"row-tag\">SITE VISIT BOOKED</span></div></div></div>"
+    },
+    {
+      "eyebrow": "01 · INSTANT BUYER CLARITY",
+      "counter": "02 / 06",
+      "hMain": "Show price, RERA &",
+      "hAccent": "floor plans in 5 sec.",
+      "body": "Instead of making buyers scroll 30 PDF pages, give every project a fast mobile page with BHK filters, carpet area, and location.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-bad\"><span class=\"compare-label\">OLD WAY</span><div class=\"compare-title\">WhatsApp PDF Only</div><p class=\"compare-desc\">Slow to open, impossible to search on Google, and zero tracking on who viewed it.</p></div><div class=\"compare-card compare-good\"><span class=\"compare-label\">BETTER WAY</span><div class=\"compare-title\">Project Website</div><p class=\"compare-desc\">Loads in 1 second, ranks on Google for your locality, and converts ad clicks directly.</p></div></div>"
+    },
+    {
+      "eyebrow": "02 · CAPTURE SITE VISITS",
+      "counter": "03 / 06",
+      "hMain": "1-tap WhatsApp &",
+      "hAccent": "site-visit booking.",
+      "body": "Put a sticky WhatsApp and callback trigger on every property page so serious buyers book a visit before calling another broker.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"wa-ping\"><div><span class=\"wa-ping-label\">DIRECT BUYER INQUIRY</span><span class=\"wa-ping-msg\">\"Hi! Interested in 3BHK at your Thane project. Share floor plan &amp; Sunday visit slot.\"</span></div><span class=\"wa-ping-time\">HIGH INTENT</span></div>"
+    },
+    {
+      "eyebrow": "03 · ZERO LOST LEADS",
+      "counter": "04 / 06",
+      "hMain": "Track every lead",
+      "hAccent": "from ad to booking.",
+      "body": "Stop losing inquiries in scattered Excel sheets. Route website and Meta ad leads straight into a clean team CRM.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"layers\"></span></span>Built-In Lead Pipeline</span><span class=\"status-pill status-violet\">TEAM CRM</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Auto-Capture Ad &amp; Site Leads</span><span class=\"row-tag\">UTM TAGGED</span></div><div class=\"row-item\"><span>Assign to Sales Managers</span><span class=\"row-tag\">FOLLOW-UP ALERTS</span></div><div class=\"row-item\"><span>Bulk Upload 500+ Projects</span><span class=\"row-tag\">EXCEL / CSV</span></div></div></div>"
+    },
+    {
+      "eyebrow": "04 · GOOGLE & AI SEARCH",
+      "counter": "05 / 06",
+      "hMain": "Rank for every city",
+      "hAccent": "& locality search.",
+      "body": "Dedicated pages for each city, builder, and configuration help your brand show up when buyers search Google or ChatGPT.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"search\"></span></span>Organic Property Discovery</span><span class=\"status-pill status-green\">SEO + AEO + GEO</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>City &amp; Locality Pages</span><span class=\"row-tag\">FREE LEADS</span></div><div class=\"row-item\"><span>RERA &amp; Amenity Comparison</span><span class=\"row-tag\">HIGHER TRUST</span></div></div></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "REAL ESTATE TECH BY SOWEBUILD",
+      "counter": "06 / 06",
+      "hMain": "Build your real estate",
+      "hAccent": "website & CRM.",
+      "body": "We engineer high-converting project websites, property discovery portals, and custom Lead CRMs for developers and channel partners.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">PROPERTY PORTALS</span><span class=\"cta-badge\">CUSTOM CRM</span><span class=\"cta-badge\">WHATSAPP LEADS</span></div><div class=\"cta-action-title\">Get a website or portal for your real estate business now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

@@ -36,8 +36,8 @@ Every Slide 1 must use a complete, plain-English sentence that hits a real busin
 
 ### Meta Keywords & Hashtags (Instagram + Facebook)
 - **Keywords in First 2 Lines:** Put exact buyer search terms in the opening lines (`business website`, `Google ranking`, `WhatsApp leads`).
-- **When Cross-Posting IG + FB Together in Meta Business Suite:** Use **5 targeted topic + location tags** (Instagram's 2026 cap is `5` tags; never use generic tags like `#viral` or `#explore`).
-- **Facebook-Only Posts (More Tags Allowed):** You can expand to **8–10 niche + location tags** on Facebook-only posts (e.g., `#BusinessWebsite #WebDesignIndia #SmallBusinessIndia #LocalSEO #MumbaiBusiness #UttarPradeshBusiness #WhatsAppMarketing #LeadGeneration #CustomSoftware #SoWeBuild`).
+- **Mandatory Website + Discovery Hashtags:** Every post caption must include **website/software-related tags** (`#website`, `#businesswebsite`, `#webdesign`, `#customsoftware`, `#sowebuild`) **plus** relevant niche tags from [`social/HASHTAG-BANK.md`](HASHTAG-BANK.md) and discovery tags (`#smallbusiness`, `#startup`, `#viral`, `#fyp`) to help posts rank and reach new business owners.
+- **Mix Beyond the Bank:** `HASHTAG-BANK.md` is a starting pool — feel free to add city, industry, and high-intent tags (`#smallbusinessindia`, `#realestateindia`, `#salonindia`, `#localbusiness`) tailored to each post.
 
 ---
 
@@ -62,7 +62,7 @@ Synthesized for an India-based account (`~60%` India / `~40%` UAE, UK, EU, US, S
 - **B2B / SaaS / Tech Tilt (SoWeBuild):** Emphasize **Tue–Thu** (`12:00 – 14:30` for India lunch + EU workday, and `20:00 – 21:30` for US East morning); use **Friday (`18:30`)** for direct offers (`up-pharmacy-ad`, `business-website-ad`), and skip Saturday feed drops (Stories only).
 - **Trial Reels (`2–3`/week):** Schedule at **`21:30` IST** (US East midday) or **`12:30` IST** (APAC/UK) to test hooks safely on non-followers.
 - **Carousels + Audio:** Attach subtle trending audio on Instagram upload so carousels also enter the Reels tab; make **Slide 2** a backup hook (Instagram re-serves unswiped carousels starting on Slide 2).
-- **Hashtag Cap & Replies:** Max `5` targeted topic tags. Reply to comments within `30 – 60` minutes after posting (`+21%` engagement).
+- **Hashtags & Replies:** Include website/software + niche + discovery tags (`HASHTAG-BANK.md`). Reply to comments within `30 – 60` minutes after posting (`+21%` engagement).
 - **DST Shifts:** In March (Western DST start), US/UK land 1h later automatically; in November (DST end), nudge US-targeted slots `30 min` later (`19:30 -> 20:00` IST).
 
 ---

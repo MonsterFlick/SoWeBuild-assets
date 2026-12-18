@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoWeBuild.in — PC Builder Wallpaper (Light Editorial)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --alabaster: #FAF8F5;
+      --paper: #F4F1EA;
+      --white: #FFFFFF;
+      --lilac: #F3EEFF;
+      --ink: #140E24;
+      --charcoal: #554B66;
+      --muted: #8A7FA0;
+      --hairline: #E6DDF5;
+      --violet: #7C3AED;
+      --deep-violet: #6D28D9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%;
+      overflow: hidden;
+      background: var(--alabaster);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+
+    .scene {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      padding: 4.5vh 5vw 7vh 5vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--alabaster);
+    }
+
+    /* Subtle tactile editorial grid lines (architecture, not sci-fi) */
+    .arch-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(124, 58, 237, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(124, 58, 237, 0.04) 1px, transparent 1px);
+      background-size: 6vw 6vw;
+      pointer-events: none;
+    }
+
+    /* Very soft natural light wash at top-right */
+    .light-wash {
+      position: absolute;
+      top: -15vh;
+      right: -10vw;
+      width: 55vw;
+      height: 55vw;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.075) 0%, rgba(147, 51, 234, 0.025) 45%, transparent 72%);
+      animation: driftLight 18s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    @keyframes driftLight {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-4vw, 3vh) scale(1.06); }
+    }
+
+    /* Outer precision frame */
+    .frame-box {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      background: var(--white);
+      border: 1px solid var(--hairline);
+      border-radius: 20px;
+      padding: 3.6vh 4.2vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 24px 60px rgba(20, 14, 36, 0.045);
+      transition: transform 0.25s ease-out;
+    }
+
+    /* Corner architectural crosshairs */
+    .cross {
+      position: absolute;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.1vw;
+      color: var(--muted);
+      line-height: 1;
+      opacity: 0.65;
+    }
+    .cross.tl { top: -0.65vw; left: -0.35vw; }
+    .cross.tr { top: -0.65vw; right: -0.35vw; }
+    .cross.bl { bottom: -0.65vw; left: -0.35vw; }
+    .cross.br { bottom: -0.65vw; right: -0.35vw; }
+
+    /* Top Studio Folio Bar */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 2.2vh;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 0.9vw;
+    }
+    .brand-badge {
+      width: 2.4vw;
+      height: 2.4vw;
+      border-radius: 8px;
+      background: var(--lilac);
+      border: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-badge svg {
+      width: 1.1vw;
+      height: 1.55vw;
+    }
+    .brand-name {
+      font-size: 1.25vw;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    .brand-name span { color: var(--violet); }
+
+    .folio-meta {
+      display: flex;
+      align-items: center;
+      gap: 1.8vw;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8vw;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .folio-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45vw;
+      color: var(--deep-violet);
+      background: var(--lilac);
+      padding: 0.35vw 0.85vw;
+      border-radius: 9999px;
+      border: 1px solid var(--hairline);
+    }
+    .live-dot {
+      width: 0.45vw;
+      height: 0.45vw;
+      border-radius: 50%;
+      background: var(--violet);
+      animation: blinkDot 2.2s ease-in-out infinite;
+    }
+    @keyframes blinkDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+
+    /* Main Editorial Centerpiece */
+    .hero-block {
+      display: grid;
+      grid-template-columns: 1.55fr 0.65fr;
+      gap: 4vw;
+      align-items: end;
+      padding: 2vh 0;
+    }
+
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82vw;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--deep-violet);
+      margin-bottom: 1.8vh;
+    }
+
+    .headline {
+      font-size: 4.15vw;
+      font-weight: 800;
+      line-height: 1.07;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+
+    .payoff {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 6.4vw;
+      line-height: 0.98;
+      color: var(--violet);
+      margin-top: 1.2vh;
+      letter-spacing: -0.02em;
+    }
+
+    /* Right Side Studio Card (Day Progress + Giant Emblem Watermark) */
+    .side-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 1.6vh;
+      background: var(--alabaster);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 2.2vh 1.8vw;
+    }
+    .side-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72vw;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .clock-readout {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 2.3vw;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.03em;
+    }
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      background: var(--hairline);
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 68%;
+      background: linear-gradient(90deg, #7C3AED, #9333EA);
+      border-radius: 9999px;
+      transition: width 1s linear;
+    }
+    .side-note {
+      font-size: 0.9vw;
+      color: var(--charcoal);
+      line-height: 1.45;
+    }
+
+    /* Bottom 3-Column Builder Principles */
+    .principles-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.8vw;
+      padding-top: 2.4vh;
+      border-top: 1px solid var(--hairline);
+    }
+    .principle-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75vw;
+      font-weight: 700;
+      color: var(--deep-violet);
+      letter-spacing: 0.1em;
+      margin-bottom: 0.6vh;
+    }
+    .principle-title {
+      font-size: 1.1vw;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.4vh;
+    }
+    .principle-desc {
+      font-size: 0.92vw;
+      color: var(--charcoal);
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="scene">
+    <div class="arch-grid"></div>
+    <div class="light-wash"></div>
+
+    <div class="frame-box" id="frame">
+      <span class="cross tl">+</span>
+      <span class="cross tr">+</span>
+      <span class="cross bl">+</span>
+      <span class="cross br">+</span>
+
+      <header class="top-bar">
+        <div class="brand-lockup">
+          <div class="brand-badge">
+            <svg viewBox="0 0 40 60" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="#7C3AED" />
+            </svg>
+          </div>
+          <div class="brand-name">SoWeBuild<span>.in</span></div>
+        </div>
+
+        <div class="folio-meta">
+          <span>WORKSTATION // BUILD MODE</span>
+          <span class="folio-live"><span class="live-dot"></span><span id="date-str">ZERO TO PRODUCTION</span></span>
+        </div>
+      </header>
+
+      <main class="hero-block">
+        <div>
+          <div class="eyebrow">01 / Founder Operating Rule</div>
+          <h1 class="headline">No one is coming<br/>to build it for you.</h1>
+          <div class="payoff">So We Build.</div>
+        </div>
+
+        <aside class="side-panel">
+          <div class="side-label" id="clock-label">DAILY MANDATE</div>
+          <div class="clock-readout" id="clock-time">SHIP ONE.</div>
+          <div class="progress-track">
+            <div class="progress-fill" id="day-bar" style="width: 100%;"></div>
+          </div>
+          <div class="side-note" id="day-note">
+            Every hour spent shipping compounds. Open the editor, clear one real bottleneck, push to production.
+          </div>
+        </aside>
+      </main>
+
+      <section class="principles-row">
+        <div>
+          <div class="principle-num">01 / EXECUTION</div>
+          <div class="principle-title">Start before you feel ready.</div>
+          <div class="principle-desc">Momentum creates clarity. Write the first line, design the first screen, ship the first commit.</div>
+        </div>
+        <div>
+          <div class="principle-num">02 / CRAFT</div>
+          <div class="principle-title">Respect the details.</div>
+          <div class="principle-desc">Clean typography, reliable code, and zero shortcuts turn ordinary work into reputation.</div>
+        </div>
+        <div>
+          <div class="principle-num">03 / OUTPUT</div>
+          <div class="principle-title">Done beats almost done.</div>
+          <div class="principle-desc">Half-built projects teach nothing. Finish what you started and put it in front of real users.</div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    // Updates live clock & day progress when run as Live Wallpaper (falls back cleanly for static screenshot)
+    function updateLiveReadout() {
+      const now = new Date();
+      const hrs = String(now.getHours()).padStart(2, '0');
+      const mins = String(now.getMinutes()).padStart(2, '0');
+      const pct = Math.min(100, Math.max(5, Math.round(((now.getHours() * 60 + now.getMinutes()) / 1440) * 100)));
+
+      const days = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
+      const months = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+
+      document.getElementById('clock-time').textContent = `${hrs}:${mins}`;
+      document.getElementById('day-bar').style.width = `${pct}%`;
+      document.getElementById('clock-label').textContent = `DAY PROGRESS · ${pct}%`;
+      document.getElementById('date-str').textContent = `${days[now.getDay()]} ${now.getDate()} ${months[now.getMonth()]}`;
+    }
+
+    if (!window.__STATIC_CAPTURE__) {
+      updateLiveReadout();
+      setInterval(updateLiveReadout, 10000);
+
+      // Subtle architectural parallax on mouse move
+      const frame = document.getElementById('frame');
+      window.addEventListener('mousemove', (e) => {
+        const dx = (e.clientX / window.innerWidth - 0.5) * 8;
+        const dy = (e.clientY / window.innerHeight - 0.5) * 6;
+        frame.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
+      });
+    }
+  </script>
+</body>
+</html>

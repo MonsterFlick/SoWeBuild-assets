@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoWeBuild.in — Android Builder Wallpaper (Light Editorial)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --alabaster: #FAF8F5;
+      --white: #FFFFFF;
+      --lilac: #F3EEFF;
+      --ink: #140E24;
+      --charcoal: #554B66;
+      --muted: #8A7FA0;
+      --hairline: #E6DDF5;
+      --violet: #7C3AED;
+      --deep-violet: #6D28D9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%;
+      overflow: hidden;
+      background: var(--alabaster);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+
+    .scene {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      /* Safe area: top 23% clear for Android lockscreen clock, bottom 16% clear for dock/fingerprint */
+      padding: 23vh 7vw 16vh 7vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--alabaster);
+    }
+
+    .arch-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(124, 58, 237, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(124, 58, 237, 0.045) 1px, transparent 1px);
+      background-size: 12vw 12vw;
+      pointer-events: none;
+    }
+
+    .light-wash {
+      position: absolute;
+      top: 8vh;
+      right: -18vw;
+      width: 90vw;
+      height: 90vw;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.08) 0%, rgba(147, 51, 234, 0.025) 48%, transparent 72%);
+      animation: driftPhone 16s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    @keyframes driftPhone {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-8vw, 6vh) scale(1.06); }
+    }
+
+    /* Central White Editorial Sheet */
+    .card {
+      position: relative;
+      z-index: 2;
+      background: var(--white);
+      border: 1px solid var(--hairline);
+      border-radius: 22px;
+      padding: 6.5vw 6.5vw;
+      box-shadow: 0 22px 54px rgba(20, 14, 36, 0.055);
+      display: flex;
+      flex-direction: column;
+      gap: 4.5vw;
+    }
+
+    .cross {
+      position: absolute;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 3.2vw;
+      color: var(--muted);
+      line-height: 1;
+      opacity: 0.6;
+    }
+    .cross.tl { top: -2vw; left: -1vw; }
+    .cross.tr { top: -2vw; right: -1vw; }
+    .cross.bl { bottom: -2vw; left: -1vw; }
+    .cross.br { bottom: -2vw; right: -1vw; }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 3.8vw;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 2.5vw;
+    }
+    .brand-badge {
+      width: 7.5vw;
+      height: 7.5vw;
+      border-radius: 8px;
+      background: var(--lilac);
+      border: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-badge svg { width: 3.4vw; height: 4.8vw; }
+    .brand-name {
+      font-size: 3.8vw;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    .brand-name span { color: var(--violet); }
+
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5vw;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 2.2vw;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--deep-violet);
+      background: var(--lilac);
+      padding: 1.2vw 2.6vw;
+      border-radius: 9999px;
+      border: 1px solid var(--hairline);
+    }
+    .live-dot {
+      width: 1.4vw;
+      height: 1.4vw;
+      border-radius: 50%;
+      background: var(--violet);
+      animation: blinkDot 2.2s ease-in-out infinite;
+    }
+    @keyframes blinkDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 2.3vw;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--deep-violet);
+    }
+
+    .headline {
+      font-size: 8.4vw;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+      margin-top: 1.5vw;
+    }
+
+    .payoff {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 13.8vw;
+      line-height: 0.98;
+      color: var(--violet);
+      margin-top: 2vw;
+      letter-spacing: -0.02em;
+    }
+
+    .rule {
+      width: 100%;
+      height: 1px;
+      background: var(--hairline);
+    }
+
+    .notes {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5vw;
+    }
+    .note-row {
+      display: flex;
+      gap: 3vw;
+      align-items: baseline;
+    }
+    .note-key {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 2.3vw;
+      font-weight: 700;
+      color: var(--deep-violet);
+      min-width: 14vw;
+    }
+    .note-val {
+      font-size: 3.1vw;
+      font-weight: 500;
+      color: var(--charcoal);
+      line-height: 1.38;
+    }
+
+    .bottom-folio {
+      position: absolute;
+      bottom: 4.5vh;
+      left: 0; right: 0;
+      text-align: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 2.2vw;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <div class="scene">
+    <div class="arch-grid"></div>
+    <div class="light-wash"></div>
+
+    <div class="card">
+      <span class="cross tl">+</span>
+      <span class="cross tr">+</span>
+      <span class="cross bl">+</span>
+      <span class="cross br">+</span>
+
+      <div class="card-top">
+        <div class="brand-lockup">
+          <div class="brand-badge">
+            <svg viewBox="0 0 40 60" fill="none">
+              <polygon points="26,2 38,2 14,58 2,58" fill="#7C3AED" />
+            </svg>
+          </div>
+          <div class="brand-name">SoWeBuild<span>.in</span></div>
+        </div>
+        <div class="tag-pill"><span class="live-dot"></span><span id="mob-status">BUILD MODE</span></div>
+      </div>
+
+      <div>
+        <div class="eyebrow">01 / Daily Operating Rule</div>
+        <h1 class="headline">No one is coming<br/>to build it for you.</h1>
+        <div class="payoff">So We Build.</div>
+      </div>
+
+      <div class="rule"></div>
+
+      <div class="notes">
+        <div class="note-row">
+          <span class="note-key">01 FOCUS</span>
+          <span class="note-val">Finish what you opened before starting anything new.</span>
+        </div>
+        <div class="note-row">
+          <span class="note-key">02 CRAFT</span>
+          <span class="note-val">Clean code, sharp UI, zero shortcuts.</span>
+        </div>
+        <div class="note-row">
+          <span class="note-key">03 SHIP</span>
+          <span class="note-val">Done and in production beats perfect in your head.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-folio">Engineered from zero to production</div>
+  </div>
+</body>
+</html>

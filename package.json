@@ -18,6 +18,9 @@
     "social:log-metrics": "node --no-warnings scripts/social-manager.cjs log-metrics",
     "social:top": "node --no-warnings scripts/social-manager.cjs top",
     "social:cleanup": "node --no-warnings scripts/social-manager.cjs cleanup",
+    "video:carousel": "node scripts/render-carousel-videos.cjs",
+    "video:reels": "node scripts/render-showcase-reels.cjs",
+    "video:record-auto": "node scripts/record-auto.cjs",
     "build:all": "npm run build:brand && npm run build:pdfs && npm run build:book && npm run build:social && npm run build:catalogue"
   },
   "dependencies": {

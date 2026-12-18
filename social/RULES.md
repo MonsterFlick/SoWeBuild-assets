@@ -13,7 +13,7 @@
 - **Final Slide (Mandatory CTA):** Always end on a Deep Aubergine (`#140E24`) CTA slide tailored to the post topic (do not repeat the exact same boilerplate line every time) with flat, non-clickable contact info (**`sowebuild.in`** and **`+91 75886 66776`**).
 - **Consistent Brand Theme:** Always use `social/templates/carousel.html` (`#FAF8F5` Warm Alabaster, `#140E24` Deep Aubergine Ink, `#7C3AED` Royal Violet, `Plus Jakarta Sans` + `Instrument Serif Italic` + `JetBrains Mono` — defined in `BRAND-GUIDELINES.md`).
 - **Headline Line-Length:** Keep `hMain` (`<= 22` chars) and `hAccent` on 1 clean line each (zero orphan words).
-- **Zero Emojis:** Never use Unicode emojis anywhere in slides, templates, or captions.
+- **Zero Emojis on Visuals (Captions Use Clean Emojis):** Keep rendered slides, templates, and videos **emoji-free** (use crisp SVG icons on slides). In **`caption.md`**, use purposeful emojis + structured spacing so captions scan fast and never look like a dry wall of text.
 - **Vector Icons:** Use crisp Lucide-style SVG icons inside `<span class="icon-well"><span data-icon="zap"></span></span>` (`zap`, `shield-check`, `smartphone`, `trending-up`, `search`, `message-circle`, `clock`, `check-circle`, `alert-triangle`, `code`, `sparkles`, `globe`, `qr-code`, `layers`).
 - **Real Images & Screenshots:** Use `.shot-card` with `assets/<filename>` whenever showing real UI, speed tests, or client work.
 - **Ask When Missing:** If an upcoming post needs a screenshot, photo, or logo that is not present in `assets/`, **ask the user for it before rendering**. `npm run social:render` automatically blocks rendering and lists any missing `assets/` files.
@@ -35,9 +35,16 @@ Every Slide 1 must use a complete, plain-English sentence that hits a real busin
 - **One Idea Per Slide:** Never cram 2 paragraphs onto one slide; pair short copy with a visual comparison card, real screenshot, or SVG icon well so readers swipe all the way to the CTA.
 - **DM Share Trigger:** Close captions with a specific share prompt (`"Send this to a clinic, store, or studio owner..."`) to drive **Sends per Reach** (the #1 non-follower discovery signal).
 
-### Meta Keywords & Hashtags (Instagram + Facebook)
-- **Keywords in First 2 Lines:** Put exact buyer search terms in the opening lines (`business website`, `Google ranking`, `WhatsApp leads`).
-- **Mandatory Website + Discovery Hashtags:** Every post caption must include **website/software-related tags** (`#website`, `#businesswebsite`, `#webdesign`, `#customsoftware`, `#sowebuild`) **plus** relevant niche tags from [`social/HASHTAG-BANK.md`](HASHTAG-BANK.md) and discovery tags (`#smallbusiness`, `#startup`, `#viral`, `#fyp`) to help posts rank and reach new business owners.
+### Meta Keywords, Caption Format & Hashtags (Instagram + Facebook)
+- **Structured 5-Part Caption Format (Never Empty or Dry):**
+  1. **Hook Line (1 relevant emoji):** Complete plain-English problem/proof + buyer keyword (`business website`, `real estate website`, `D2C store`, `clinic website`).
+  2. **Context (2–3 short lines):** Why it matters for buyers on 4G mobile or desktop.
+  3. **3 Scannable Bullet Highlights (1 emoji each):** Concrete features or outcomes (`⚡`, `📱`, `💬`, `🔍`, `🛒`, `🏥`).
+  4. **Share / Save Trigger:** Specific prompt (`📲 Send this to a...`) to drive **Sends per Reach**.
+  5. **Clean CTA + Hashtags:**
+     - `🌐 Website: sowebuild.in`
+     - `💬 WhatsApp: +91 75886 66776`
+     - Hashtags: **website/software tags** (`#website`, `#businesswebsite`, `#webdesign`, `#customsoftware`, `#sowebuild`) **+** niche tags from [`social/HASHTAG-BANK.md`](HASHTAG-BANK.md) **+** discovery tags (`#smallbusiness`, `#startup`, `#viral`, `#fyp`).
 - **Mix Beyond the Bank:** `HASHTAG-BANK.md` is a starting pool — feel free to add city, industry, and high-intent tags (`#smallbusinessindia`, `#realestateindia`, `#salonindia`, `#localbusiness`) tailored to each post.
 
 ---

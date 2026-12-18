@@ -498,6 +498,106 @@
     }
     .eyebrow .svg-icon { width: 17px; height: 17px; }
 
+    /* 3-Second Billboard Components (Low Text, Instant Recognition) */
+    .billboard-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      align-self: flex-start;
+      padding: 14px 28px;
+      border-radius: 9999px;
+      background: #7C3AED;
+      color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      box-shadow: 0 12px 28px -8px rgba(124, 58, 237, 0.45);
+    }
+    .billboard-stamp .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #34D399;
+    }
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .chip-pill {
+      padding: 16px 24px;
+      border-radius: 16px;
+      background: #FFFFFF;
+      border: 1.5px solid #E6DDF5;
+      font-size: 24px;
+      font-weight: 700;
+      color: #140E24;
+      box-shadow: 0 10px 24px -10px rgba(20, 14, 36, 0.08);
+    }
+    body.theme-dark .chip-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(167, 139, 250, 0.3);
+      color: #FFFFFF;
+    }
+    .dm-cta-bar {
+      margin-top: 8px;
+      padding: 28px 34px;
+      border-radius: 24px;
+      background: #140E24;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 22px 44px -14px rgba(20, 14, 36, 0.32);
+    }
+    body.theme-dark .dm-cta-bar {
+      background: #7C3AED;
+    }
+    .dm-cta-title {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .dm-cta-sub {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 20px;
+      font-weight: 700;
+      color: #A78BFA;
+    }
+    body.theme-dark .dm-cta-sub {
+      color: #FFFFFF;
+    }
+    .stat-trio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .stat-tile {
+      background: #FFFFFF;
+      border: 1.5px solid #E6DDF5;
+      border-radius: 22px;
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 14px 32px -14px rgba(20, 14, 36, 0.1);
+    }
+    .stat-tile-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 40px;
+      font-weight: 800;
+      color: #7C3AED;
+      line-height: 1;
+    }
+    .stat-tile-label {
+      font-size: 22px;
+      font-weight: 700;
+      color: #140E24;
+      line-height: 1.25;
+    }
+
     /* Footer */
     .footer-row {
       display: flex;

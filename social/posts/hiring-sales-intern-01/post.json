@@ -1,0 +1,28 @@
+{
+  "slug": "hiring-sales-intern-01",
+  "title": "Hiring: Sales Intern (Commission-Based) — Billboard 01",
+  "type": "carousel",
+  "format": "post-4x5",
+  "framework": "Hiring-Billboard",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-18",
+  "scheduledDay": "Friday",
+  "scheduledTime24h": "14:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "CAREERS · SOWEBUILD.IN",
+      "counter": "OPEN ROLE",
+      "hMain": "Sales Intern.",
+      "hAccent": "Freshers welcome.",
+      "body": "",
+      "isSwipe": false,
+      "footerRight": "DM US TO APPLY",
+      "visualHtml": "<div class=\"billboard-stamp\"><span class=\"dot\"></span>WE ARE HIRING</div><div class=\"chip-row\"><span class=\"chip-pill\">Leads Provided</span><span class=\"chip-pill\">Web &amp; Software Sales</span><span class=\"chip-pill\">Commission-Based</span></div><div class=\"dm-cta-bar\"><div><div class=\"dm-cta-title\">DM us to apply</div><div class=\"dm-cta-sub\">@sowebuild.in · Zero Experience Needed</div></div><span class=\"icon-well\" style=\"width:56px;height:56px;\"><span data-icon=\"message-circle\"></span></span></div>"
+    }
+  ]
+}

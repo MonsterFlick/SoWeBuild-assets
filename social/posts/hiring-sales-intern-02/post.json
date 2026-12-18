@@ -1,0 +1,28 @@
+{
+  "slug": "hiring-sales-intern-02",
+  "title": "Hiring: Sales Intern — Leads Provided Billboard 02",
+  "type": "carousel",
+  "format": "post-4x5",
+  "framework": "Hiring-Billboard",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-19",
+  "scheduledDay": "Saturday",
+  "scheduledTime24h": "11:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "CAREERS · SOWEBUILD.IN",
+      "counter": "LEADS PROVIDED",
+      "hMain": "We give leads.",
+      "hAccent": "You close deals.",
+      "body": "",
+      "isSwipe": false,
+      "footerRight": "DM US TO APPLY",
+      "visualHtml": "<div class=\"billboard-stamp\"><span class=\"dot\"></span>WE ARE HIRING · SALES INTERN</div><div class=\"chip-row\"><span class=\"chip-pill\">Zero Cold Hunting</span><span class=\"chip-pill\">Pitch Websites &amp; Apps</span><span class=\"chip-pill\">Freshers Welcome</span></div><div class=\"dm-cta-bar\"><div><div class=\"dm-cta-title\">DM us to apply</div><div class=\"dm-cta-sub\">Performance-Based Commission · @sowebuild.in</div></div><span class=\"icon-well\" style=\"width:56px;height:56px;\"><span data-icon=\"message-circle\"></span></span></div>"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "hiring-sales-intern-03",
+  "title": "Hiring: Sales Intern — Confident on Calls Billboard 03",
+  "type": "carousel",
+  "format": "post-4x5",
+  "framework": "Hiring-Billboard",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-21",
+  "scheduledDay": "Monday",
+  "scheduledTime24h": "11:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "CAREERS · SOWEBUILD.IN",
+      "counter": "FRESHERS WELCOME",
+      "hMain": "Good on calls?",
+      "hAccent": "Join our sales team.",
+      "body": "",
+      "isSwipe": false,
+      "footerRight": "DM US TO APPLY",
+      "visualHtml": "<div class=\"billboard-stamp\"><span class=\"dot\"></span>WE ARE HIRING · SALES INTERN</div><div class=\"chip-row\"><span class=\"chip-pill\">Clear Communication</span><span class=\"chip-pill\">Follow-Up &amp; Close</span><span class=\"chip-pill\">Commission-Based</span></div><div class=\"dm-cta-bar\"><div><div class=\"dm-cta-title\">DM us to apply</div><div class=\"dm-cta-sub\">Company-Provided Leads · @sowebuild.in</div></div><span class=\"icon-well\" style=\"width:56px;height:56px;\"><span data-icon=\"message-circle\"></span></span></div>"
+    }
+  ]
+}

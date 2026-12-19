@@ -1,0 +1,59 @@
+{
+  "slug": "dec-31-year-end",
+  "title": "Dec 31 Year-End Post — Leave Slow Websites Behind in 2026",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Year-End-Reset",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-31",
+  "scheduledDay": "Thursday",
+  "scheduledTime24h": "12:30",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "DEC 31 · YEAR-END NOTE",
+      "counter": "01 / 04",
+      "hMain": "Last day of 2026.",
+      "hAccent": "Leave slow behind.",
+      "body": "",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"stat-trio\"><div class=\"stat-box\"><div class=\"stat-v\">4G</div><div class=\"stat-l\">BUYERS BROWSE ON MOBILE</div></div><div class=\"stat-box\"><div class=\"stat-v\">1s</div><div class=\"stat-l\">TARGET LOAD TIME</div></div><div class=\"stat-box\"><div class=\"stat-v\">2027</div><div class=\"stat-l\">YOUR UPGRADE YEAR</div></div></div><div class=\"dm-cta-bar\"><div><div class=\"dm-cta-title\">Do not carry a leaky website into 2027</div><div class=\"dm-cta-sub\">Swipe for the 3 fixes that bring real inquiries</div></div><span class=\"icon-well\" style=\"width:56px;height:56px;\"><span data-icon=\"trending-up\"></span></span></div>"
+    },
+    {
+      "eyebrow": "WHAT WE SAW IN 2026",
+      "counter": "02 / 04",
+      "hMain": "Good businesses",
+      "hAccent": "lost easy buyers.",
+      "body": "",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div style=\"display:flex;flex-direction:column;gap:16px;width:100%;\"><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"clock\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">5-Second Mobile Wait</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Buyers on 4G hit Back before your page even opens.</div></div></div><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"search\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">Invisible on Google &amp; AI</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Competitors showed up first in Google and ChatGPT answers.</div></div></div><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"message-circle\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">Manual DM Chaos</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Warm evening inquiries went cold waiting until morning.</div></div></div></div>"
+    },
+    {
+      "eyebrow": "THE 2027 STANDARD",
+      "counter": "03 / 04",
+      "hMain": "Start tomorrow",
+      "hAccent": "ready to convert.",
+      "body": "",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div style=\"display:flex;flex-direction:column;gap:16px;width:100%;\"><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"zap\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">1-Second Custom Website</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Clean design that loads fast on every phone.</div></div></div><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"trending-up\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">SEO + AEO + GEO Built In</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Ready for Google Search, Maps, and AI assistants.</div></div></div><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"check-circle\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">1-Tap WhatsApp Lead Flow</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Turn ad clicks and profile visits into real bookings.</div></div></div></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "NEW YEAR BUILD",
+      "counter": "04 / 04",
+      "hMain": "Make 2027",
+      "hAccent": "your growth year.",
+      "body": "We build fast websites, custom software, mobile apps, and WhatsApp lead systems.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">WEBSITES</span><span class=\"cta-badge\">CUSTOM SOFTWARE</span><span class=\"cta-badge\">MOBILE APPS</span></div><div class=\"cta-action-title\">Upgrade your business presence for 2027.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

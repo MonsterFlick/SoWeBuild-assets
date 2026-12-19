@@ -1,0 +1,59 @@
+{
+  "slug": "we-are-hiring-sales-intern",
+  "title": "We Are Hiring: Sales Intern (Carousel + Apply Channels)",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Hiring-Carousel",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-20",
+  "scheduledDay": "Sunday",
+  "scheduledTime24h": "12:30",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "CAREERS · SOWEBUILD.IN",
+      "counter": "01 / 04",
+      "hMain": "We Are Hiring.",
+      "hAccent": "Sales Intern.",
+      "body": "",
+      "isSwipe": true,
+      "footerRight": "SWIPE FOR DETAILS ->",
+      "visualHtml": "<div class=\"billboard-stamp\"><span class=\"dot\"></span>WE ARE HIRING</div><div class=\"chip-row\"><span class=\"chip-pill\">Freshers Welcome</span><span class=\"chip-pill\">Leads Provided</span><span class=\"chip-pill\">Commission-Based</span></div><div class=\"dm-cta-bar\"><div><div class=\"dm-cta-title\">Apply via WhatsApp, IG DM, or Email</div><div class=\"dm-cta-sub\">Swipe for role details and contact info</div></div><span class=\"icon-well\" style=\"width:56px;height:56px;\"><span data-icon=\"message-circle\"></span></span></div>"
+    },
+    {
+      "eyebrow": "THE ROLE",
+      "counter": "02 / 04",
+      "hMain": "What you will",
+      "hAccent": "actually do.",
+      "body": "",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div style=\"display:flex;flex-direction:column;gap:16px;width:100%;\"><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"message-circle\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">Call Provided Leads</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Reach out to potential business clients using leads we provide.</div></div></div><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"globe\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">Pitch Websites &amp; Software</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Explain our website, app, and custom software services clearly.</div></div></div><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"trending-up\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">Follow Up &amp; Close</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Coordinate with our engineering team until deal closure.</div></div></div></div>"
+    },
+    {
+      "eyebrow": "WHO SHOULD APPLY",
+      "counter": "03 / 04",
+      "hMain": "Zero experience",
+      "hAccent": "required.",
+      "body": "",
+      "isSwipe": true,
+      "footerRight": "SWIPE TO APPLY ->",
+      "visualHtml": "<div style=\"display:flex;flex-direction:column;gap:16px;width:100%;\"><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"sparkles\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">Strong Communication</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Confidence speaking with business owners on calls.</div></div></div><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"clock\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">Consistent Follow-Up</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Basic sales sense and discipline in following up.</div></div></div><div class=\"ui-card\" style=\"padding:24px 28px;display:flex;align-items:center;gap:20px;\"><span class=\"icon-well\"><span data-icon=\"check-circle\"></span></span><div><div style=\"font-size:24px;font-weight:800;color:#140E24;\">Freshers Welcome</div><div style=\"font-size:19px;color:#554B66;margin-top:4px;\">Performance-based commission role. No fixed salary.</div></div></div></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "APPLY NOW",
+      "counter": "04 / 04",
+      "hMain": "How to apply",
+      "hAccent": "today.",
+      "body": "Send us a quick intro or your resume on any channel below:",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Remote / India",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">SALES INTERN</span><span class=\"cta-badge\">LEADS PROVIDED</span><span class=\"cta-badge\">FRESHERS WELCOME</span></div><div class=\"cta-contact-grid\" style=\"grid-template-columns:1fr;gap:14px;\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP US</span><span class=\"cta-contact-v\">+91 75886 66776</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">DM ON INSTAGRAM</span><span class=\"cta-contact-v\">@sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">EMAIL US</span><span class=\"cta-contact-v\">sowebuild.in@gmail.com</span></div></div></div>"
+    }
+  ]
+}

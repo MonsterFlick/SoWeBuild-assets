@@ -47,3 +47,4 @@ All video recording and template rendering scripts live permanently in `scripts/
   `npm run video:carousel -- "<barLabel>" "<pcHook1>" "<pcHook2>" "<phoneHook1>" "<phoneHook2>" "<pcMp4>" "<phoneMp4>" "<outDir>"`
 - **Render `9:16` Showcase Reels (`*-phone-reel.mp4` + `*-pc-reel.mp4`, 60fps, `CRF 13`, `carousel.html` visual parity):**
   `npm run video:reels -- "<eyebrow>" "<hook1>" "<hook2>" "<barLabel>" "<phoneMp4>" "<pcMp4>" "<outDir>" "<slugPrefix>"`
+- **Reel Music:** Attach **"Luminary" by Joel Sunny** from Instagram/Meta Audio on upload (or pass an `.mp3`/`.wav` to mux if provided locally).

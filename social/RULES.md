@@ -69,7 +69,7 @@ Synthesized for an India-based account (`~60%` India / `~40%` UAE, UK, EU, US, S
 - **Recommended Cadence (`5` posts/week):** Mon (`19:00` Carousel), Tue (`19:30` Reel), Wed (`12:30` or `19:30` Reel/Collab), Thu (`20:00` Reel), Sun (`20:30` Deep Carousel) + `2–5` daily Stories.
 - **B2B / SaaS / Tech Tilt (SoWeBuild):** Emphasize **Tue–Thu** (`12:00 – 14:30` for India lunch + EU workday, and `20:00 – 21:30` for US East morning); use **Friday (`18:30`)** for direct offers (`up-pharmacy-ad`, `business-website-ad`), and skip Saturday feed drops (Stories only).
 - **Trial Reels (`2–3`/week):** Schedule at **`21:30` IST** (US East midday) or **`12:30` IST** (APAC/UK) to test hooks safely on non-followers.
-- **Carousels + Audio:** Attach subtle trending audio on Instagram upload so carousels also enter the Reels tab; make **Slide 2** a backup hook (Instagram re-serves unswiped carousels starting on Slide 2).
+- **Carousels + Audio:** Attach subtle trending audio (default: **"Luminary" by Joel Sunny** for Reels and showcase posts) on Instagram upload so carousels also enter the Reels tab; make **Slide 2** a backup hook (Instagram re-serves unswiped carousels starting on Slide 2).
 - **Hashtags & Replies:** Include website/software + niche + discovery tags (`HASHTAG-BANK.md`). Reply to comments within `30 – 60` minutes after posting (`+21%` engagement).
 - **DST Shifts:** In March (Western DST start), US/UK land 1h later automatically; in November (DST end), nudge US-targeted slots `30 min` later (`19:30 -> 20:00` IST).
 

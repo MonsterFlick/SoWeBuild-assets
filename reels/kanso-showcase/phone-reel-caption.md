@@ -1,5 +1,7 @@
 # Kanso Real Estate — Phone Preview Reel Caption (Jan 04, 19:30 IST)
 
+> **Audio / Music:** "Luminary" (Joel Sunny)
+
 📱 Luxury property buyers browse on 4G from their phones long before they book a site visit.
 
 If your real estate website stutters, hides floor plans, or makes inquiry forms hard to tap with one thumb, serious buyers close the tab in seconds.

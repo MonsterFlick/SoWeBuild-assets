@@ -18,6 +18,22 @@ const TARGETS = [
     scale: 2, // 1440x3200 (QHD+ Android)
     label: 'Android Static QHD+ (1440x3200)',
   },
+  {
+    html: path.resolve(__dirname, '../wallpapers/sowebuild-minimal-pc.html'),
+    png: path.resolve(__dirname, '../wallpapers/sowebuild-minimal-pc-4k.png'),
+    width: 1920,
+    height: 1080,
+    scale: 2, // 3840x2160 (4K UHD)
+    label: 'PC Minimal 4K (3840x2160)',
+  },
+  {
+    html: path.resolve(__dirname, '../wallpapers/sowebuild-minimal-android.html'),
+    png: path.resolve(__dirname, '../wallpapers/sowebuild-minimal-android-1440x3200.png'),
+    width: 720,
+    height: 1600,
+    scale: 2, // 1440x3200 (QHD+ Android)
+    label: 'Android Minimal QHD+ (1440x3200)',
+  },
 ];
 
 async function main() {

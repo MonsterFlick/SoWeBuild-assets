@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Sales Intern / Sales Partner Job Description</title>
+  <link rel="stylesheet" href="../pdf-templates/styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 9mm 13mm 8mm 13mm !important;
+    }
+    .page-content-wrapper {
+      gap: 9px;
+    }
+    .header-bar {
+      padding-bottom: 3mm !important;
+      margin-bottom: 1px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 2.5mm !important;
+    }
+    .hero-section {
+      margin-bottom: 1px !important;
+    }
+    .two-line-headline {
+      margin-bottom: 4px !important;
+    }
+    .two-line-headline .line-1 {
+      font-size: 22px !important;
+    }
+    .two-line-headline .line-2 {
+      font-size: 25px !important;
+    }
+    .section-summary {
+      font-size: 10.8px !important;
+      margin-bottom: 8px !important;
+      line-height: 1.42 !important;
+    }
+    .hero-stats-bar {
+      margin-bottom: 1px !important;
+      gap: 8px !important;
+    }
+    .hero-stat-card {
+      padding: 7px 11px !important;
+    }
+    .hero-stat-card .stat-num {
+      font-size: 13.5px !important;
+    }
+    .hero-stat-card .stat-desc {
+      font-size: 8.6px !important;
+    }
+
+    .card-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+    .card-deliverable {
+      padding: 10px 13px;
+      border-radius: 11px;
+    }
+    .card-title {
+      font-size: 12.2px;
+    }
+    .deliverable-list {
+      gap: 4px;
+      margin-top: 5px;
+    }
+    .deliverable-list li {
+      font-size: 10.1px;
+      line-height: 1.35;
+    }
+
+    /* Commission Callout Banner */
+    .commission-banner {
+      background: #140E24;
+      color: #FAF8F5;
+      border-radius: 11px;
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+    .comm-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #CEB5FD;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+    .comm-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .comm-sub {
+      font-size: 9.6px;
+      color: #E2D9F3;
+      margin-top: 3px;
+      line-height: 1.38;
+    }
+    .comm-pills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    .comm-pill {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      border-radius: 7px;
+      padding: 6px 9px;
+    }
+    .comm-pill-k {
+      font-family: var(--font-mono);
+      font-size: 7.2px;
+      font-weight: 700;
+      color: #A78BFA;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      display: block;
+    }
+    .comm-pill-v {
+      font-size: 10.8px;
+      font-weight: 700;
+      color: #FFFFFF;
+      display: block;
+      margin-top: 1px;
+    }
+
+    /* Apply Card */
+    .apply-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 9px;
+    }
+    .contact-box {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 11px;
+      padding: 10px 13px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .contact-box-title {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 7px;
+    }
+    .apply-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin: 0;
+      padding: 0;
+    }
+    .apply-steps li {
+      font-size: 10.1px;
+      color: var(--swb-charcoal);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.35;
+    }
+    .step-num {
+      width: 17px;
+      height: 17px;
+      border-radius: 5px;
+      background: #F3EEFF;
+      border: 1px solid #E4D7FE;
+      color: #6D28D9;
+      font-family: var(--font-mono);
+      font-size: 8.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .channel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .channel-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 9px;
+      background: #FAF8F5;
+      border: 1px solid var(--swb-hairline);
+      border-radius: 6px;
+      font-size: 10px;
+    }
+    .channel-k {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-muted);
+      letter-spacing: 0.06em;
+    }
+    .channel-v {
+      font-weight: 700;
+      color: var(--swb-ink);
+      font-size: 10.5px;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swbjd1a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA" /><stop offset="52%" stop-color="#7C3AED" /><stop offset="100%" stop-color="#5B21B6" /></linearGradient><linearGradient id="swbjd1b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA" /><stop offset="55%" stop-color="#7C3AED" /><stop offset="100%" stop-color="#4C1D95" /></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swbjd1a)" /><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swbjd1b)" /></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-JD-2026</span>
+          <span class="meta-pill active">WE ARE HIRING</span>
+        </div>
+      </header>
+
+      <!-- HERO INTRO -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Job Description · Remote / Work From Home
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Sales Intern / Sales Partner.</span>
+          <span class="line-2">Earn ₹5,000 Per Converted Lead.</span>
+        </div>
+
+        <p class="section-summary">
+          Join SoWeBuild as a flexible, remote Sales Intern / Partner. Reach out to businesses using leads and CRM access provided by us — or bring your own leads — and earn an uncapped commission on every closed deal. No experience required and no fixed working hours.
+        </p>
+
+        <!-- QUICK HIGHLIGHTS METRIC BAR -->
+        <div class="hero-stats-bar">
+          <div class="hero-stat-card">
+            <span class="stat-num">₹5,000</span>
+            <span class="stat-desc">Per Converted Lead</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">No Limit</span>
+            <span class="stat-desc">Uncapped Earnings</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">WFH</span>
+            <span class="stat-desc">100% Remote / Flexible</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">0 Exp</span>
+            <span class="stat-desc">Freshers Welcome</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMMISSION CALLOUT -->
+      <div class="commission-banner">
+        <div>
+          <div class="comm-eyebrow">COMPENSATION &amp; FREEDOM</div>
+          <div class="comm-title">₹5,000 per converted lead. Zero upper cap.</div>
+          <div class="comm-sub">Purely performance-based (no fixed salary). Work from anywhere, choose your own hours, and scale your income based on the clients you close.</div>
+        </div>
+        <div class="comm-pills">
+          <div class="comm-pill">
+            <span class="comm-pill-k">PAY MODEL</span>
+            <span class="comm-pill-v">Commission Only</span>
+          </div>
+          <div class="comm-pill">
+            <span class="comm-pill-k">SCHEDULE</span>
+            <span class="comm-pill-v">No Fixed Hours</span>
+          </div>
+          <div class="comm-pill">
+            <span class="comm-pill-k">CRM &amp; DATA</span>
+            <span class="comm-pill-v">Provided by Us</span>
+          </div>
+          <div class="comm-pill">
+            <span class="comm-pill-k">OWN LEADS</span>
+            <span class="comm-pill-v">Allowed &amp; Paid</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 CORE CARDS (2x2 GRID) -->
+      <div class="card-grid-2col">
+
+        <!-- Card 1: What We Provide -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <h3 class="card-title">1. What We Provide</h3>
+            </div>
+            <span class="card-badge">Support</span>
+          </div>
+          <ul class="deliverable-list">
+            <li><span>Full <strong>CRM access</strong> to manage, track, and update your leads easily.</span></li>
+            <li><span>Verified <strong>business phone numbers &amp; leads</strong> provided by our team.</span></li>
+            <li><span>Clear service briefs, pricing details, and pitch guidance.</span></li>
+            <li><span>Complete engineering, design, and project delivery handled by SoWeBuild.</span></li>
+            <li><span>Direct support from our team during prospect discussions and closing.</span></li>
+          </ul>
+        </div>
+
+        <!-- Card 2: Your Responsibilities -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <h3 class="card-title">2. What You Will Do</h3>
+            </div>
+            <span class="card-badge">Role</span>
+          </div>
+          <ul class="deliverable-list">
+            <li><span>Call potential business owners using CRM leads provided by us.</span></li>
+            <li><span>You are also welcome to <strong>bring your own leads</strong> from your network.</span></li>
+            <li><span>Explain our website, app, custom software, and automation services.</span></li>
+            <li><span>Follow up consistently with interested prospects on call or WhatsApp.</span></li>
+            <li><span>Coordinate with the SoWeBuild team through deal closure.</span></li>
+          </ul>
+        </div>
+
+        <!-- Card 3: Who Can Apply -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <h3 class="card-title">3. Who Can Apply</h3>
+            </div>
+            <span class="card-badge">Eligibility</span>
+          </div>
+          <ul class="deliverable-list">
+            <li><span><strong>No prior experience required</strong> — freshers and students are welcome.</span></li>
+            <li><span>Good communication skills and confidence speaking with business owners.</span></li>
+            <li><span>Self-motivated and comfortable working independently at your own pace.</span></li>
+            <li><span>Smartphone or laptop with stable internet for calls and CRM updates.</span></li>
+            <li><span>Consistent follow-up mindset and basic negotiation comfort.</span></li>
+          </ul>
+        </div>
+
+        <!-- Card 4: Services You'll Offer -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                  <polyline points="2 17 12 22 22 17"/>
+                  <polyline points="2 12 12 17 22 12"/>
+                </svg>
+              </div>
+              <h3 class="card-title">4. Services You Will Pitch</h3>
+            </div>
+            <span class="card-badge">Portfolio</span>
+          </div>
+          <ul class="deliverable-list">
+            <li>Fast custom business websites (SEO, AEO &amp; GEO ready).</li>
+            <li>Custom web applications, dashboards, and internal CRM portals.</li>
+            <li>Android &amp; iOS mobile applications for growing businesses.</li>
+            <li>WhatsApp lead automation &amp; AI workflow systems.</li>
+            <li>E-commerce stores and industry-specific digital platforms.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- HOW TO APPLY -->
+      <div class="apply-grid">
+        <div class="contact-box">
+          <div class="contact-box-title">How to Apply (Takes 1 Minute)</div>
+          <ul class="apply-steps">
+            <li><span class="step-num">1</span><span>Send your <strong>Full Name &amp; City</strong>.</span></li>
+            <li><span class="step-num">2</span><span>Share your current status (Student / Fresher / Working).</span></li>
+            <li><span class="step-num">3</span><span>Record a quick <strong>30-second voice note</strong> introducing yourself.</span></li>
+          </ul>
+        </div>
+
+        <div class="contact-box">
+          <div class="contact-box-title">Apply Through Any Channel</div>
+          <div class="channel-list">
+            <div class="channel-item">
+              <span class="channel-k">WHATSAPP</span>
+              <span class="channel-v">+91 75886 66776</span>
+            </div>
+            <div class="channel-item">
+              <span class="channel-k">INSTAGRAM DM</span>
+              <span class="channel-v">@sowebuild.in</span>
+            </div>
+            <div class="channel-item">
+              <span class="channel-k">EMAIL</span>
+              <span class="channel-v">sowebuild.in@gmail.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 01 / 01</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

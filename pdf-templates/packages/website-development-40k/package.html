@@ -204,6 +204,123 @@
       font-size: 10px;
       white-space: nowrap;
     }
+
+    /* Page 2 Case Study Cards */
+    #page-2 .page-content-wrapper {
+      gap: 7px;
+    }
+    #page-2 .section-summary {
+      font-size: 10px !important;
+      margin-bottom: 2px !important;
+      line-height: 1.36 !important;
+    }
+    .proof-card {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 11px;
+      padding: 8px 11px;
+      box-shadow: var(--shadow-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .proof-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #F0EAF9;
+      padding-bottom: 4px;
+    }
+    .proof-title {
+      font-size: 12.2px;
+      font-weight: 800;
+      color: var(--swb-ink);
+      letter-spacing: -0.02em;
+    }
+    .proof-sub {
+      font-size: 8.6px;
+      color: var(--swb-muted);
+      margin-top: 1px;
+    }
+    .proof-top-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 9px;
+      align-items: center;
+    }
+    .proof-shot {
+      width: 100%;
+      height: 104px;
+      border-radius: 7px;
+      overflow: hidden;
+      border: 1px solid var(--swb-hairline);
+      background: #140E24;
+    }
+    .proof-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .proof-metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .pm-box {
+      background: #FAF8F5;
+      border: 1px solid var(--swb-hairline);
+      border-radius: 7px;
+      padding: 5px 8px;
+    }
+    .pm-box.highlight {
+      background: #F3EEFF;
+      border-color: #E4D7FE;
+    }
+    .pm-val {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--swb-ink);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    .pm-box.highlight .pm-val {
+      color: #6D28D9;
+    }
+    .pm-lbl {
+      font-family: var(--font-mono);
+      font-size: 7px;
+      font-weight: 700;
+      color: var(--swb-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 1.5px;
+    }
+    .gsc-shot {
+      width: 100%;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--swb-hairline);
+      background: #FFFFFF;
+    }
+    .gsc-shot img {
+      width: 100%;
+      height: auto;
+      max-height: 162px;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+    .proof-note {
+      font-size: 8.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.34;
+      background: #FAF8F5;
+      border-left: 3px solid #7C3AED;
+      padding: 5px 8px;
+      border-radius: 0 5px 5px 0;
+    }
   </style>
 </head>
 <body>
@@ -431,7 +548,142 @@
           <span class="footer-divider">|</span>
           <span class="footer-tagline">sowebuild.in</span>
         </div>
-        <div class="footer-page-num">PAGE 01 / 01</div>
+        <div class="footer-page-num">PAGE 01 / 02</div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 2: OUR WORK & GOOGLE SEARCH CONSOLE PROOF
+       ========================================================================= -->
+  <section class="page" id="page-2">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swbweb40p2a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA" /><stop offset="52%" stop-color="#7C3AED" /><stop offset="100%" stop-color="#5B21B6" /></linearGradient><linearGradient id="swbweb40p2b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA" /><stop offset="55%" stop-color="#7C3AED" /><stop offset="100%" stop-color="#4C1D95" /></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swbweb40p2a)" /><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swbweb40p2b)" /></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-WEB40-2026</span>
+          <span class="meta-pill active">CLIENT PROOF</span>
+        </div>
+      </header>
+
+      <!-- HERO INTRO PAGE 2 -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Our Work · Google Search Console Proof (28 Days)
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Real Client Websites.</span>
+          <span class="line-2">Page-1 Google Visibility in Niche Markets.</span>
+        </div>
+
+        <p class="section-summary">
+          Both projects operate in specialized, lower-search-volume industries — yet still earn real organic clicks and Page-1 average positions on Google Search. Data below is directly from Google Search Console (25 Nov – 22 Dec 2026, 28 days).
+        </p>
+      </div>
+
+      <!-- CASE STUDY 1: FERTISURE -->
+      <div class="proof-card">
+        <div class="proof-header">
+          <div>
+            <div class="proof-title">1. FertiSure (fertisure.in)</div>
+            <div class="proof-sub">Specialized B2B IVF Machines &amp; Fertility Lab Equipment</div>
+          </div>
+          <span class="card-badge">NICHE B2B</span>
+        </div>
+        <div class="proof-top-grid">
+          <div class="proof-shot">
+            <img src="assets/site-fertisure.jpg" alt="FertiSure Website Preview">
+          </div>
+          <div class="proof-metrics">
+            <div class="pm-box highlight">
+              <div class="pm-val">20</div>
+              <div class="pm-lbl">Total Clicks (28d)</div>
+            </div>
+            <div class="pm-box highlight">
+              <div class="pm-val">1.44K</div>
+              <div class="pm-lbl">Total Impressions</div>
+            </div>
+            <div class="pm-box">
+              <div class="pm-val">1.4%</div>
+              <div class="pm-lbl">Average CTR</div>
+            </div>
+            <div class="pm-box">
+              <div class="pm-val">Pos. 7</div>
+              <div class="pm-lbl">Avg Google Position</div>
+            </div>
+          </div>
+        </div>
+        <div class="gsc-shot">
+          <img src="assets/gsc-fertisure.jpg" alt="FertiSure Google Search Console 28-day Report">
+        </div>
+        <div class="proof-note">
+          <strong>Why this matters:</strong> FertiSure sells high-ticket IVF machines — a very niche market with low daily search volume. Even with fewer people searching, clean technical SEO + structured schema kept it at <strong>Page 1 (Avg Position 7)</strong> with <strong>1.44K impressions</strong> and <strong>20 direct clicks</strong> in 28 days.
+        </div>
+      </div>
+
+      <!-- CASE STUDY 2: ALPHA TECH NUTRITION -->
+      <div class="proof-card">
+        <div class="proof-header">
+          <div>
+            <div class="proof-title">2. Alpha Tech Nutrition</div>
+            <div class="proof-sub">Niche Sports Nutrition &amp; Supplement Product Catalog</div>
+          </div>
+          <span class="card-badge">NICHE D2C</span>
+        </div>
+        <div class="proof-top-grid">
+          <div class="proof-shot">
+            <img src="assets/site-alphatech.jpg" alt="Alpha Tech Nutrition Website Preview">
+          </div>
+          <div class="proof-metrics">
+            <div class="pm-box highlight">
+              <div class="pm-val">57</div>
+              <div class="pm-lbl">Total Clicks (28d)</div>
+            </div>
+            <div class="pm-box highlight">
+              <div class="pm-val">434</div>
+              <div class="pm-lbl">Total Impressions</div>
+            </div>
+            <div class="pm-box">
+              <div class="pm-val">13.1%</div>
+              <div class="pm-lbl">Average CTR</div>
+            </div>
+            <div class="pm-box">
+              <div class="pm-val">Pos. 8</div>
+              <div class="pm-lbl">Avg Google Position</div>
+            </div>
+          </div>
+        </div>
+        <div class="gsc-shot">
+          <img src="assets/gsc-alpha.jpg" alt="Alpha Tech Nutrition Google Search Console 28-day Report">
+        </div>
+        <div class="proof-note">
+          <strong>Why this matters:</strong> In a focused product niche, <strong>13.1% average CTR</strong> means a high share of people who saw the site on Google clicked straight in — earning <strong>57 organic clicks</strong> from <strong>434 impressions</strong> at <strong>Avg Position 8</strong> in 28 days.
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER PAGE 2 -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in · WhatsApp: +91 75886 66776 · sowebuild.in@gmail.com</span>
+        </div>
+        <div class="footer-page-num">PAGE 02 / 02</div>
       </footer>
     </div>
   </section>

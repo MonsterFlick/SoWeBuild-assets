@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoWeBuild - Social Media &amp; Local Growth Package (₹30,000/Month)</title>
+  <link rel="stylesheet" href="../../styles/proposal-base.css">
+  <style>
+    .page {
+      padding: 10mm 14mm 8.5mm 14mm !important;
+    }
+    .page-content-wrapper {
+      gap: 10px;
+    }
+    .header-bar {
+      padding-bottom: 3mm !important;
+      margin-bottom: 1px !important;
+    }
+    .footer-bar {
+      margin-top: auto !important;
+      padding-top: 2.5mm !important;
+    }
+    .hero-section {
+      margin-bottom: 1px !important;
+    }
+    .two-line-headline {
+      margin-bottom: 4px !important;
+    }
+    .two-line-headline .line-1 {
+      font-size: 22.5px !important;
+    }
+    .two-line-headline .line-2 {
+      font-size: 25.5px !important;
+    }
+    .section-summary {
+      font-size: 11px !important;
+      margin-bottom: 9px !important;
+      line-height: 1.44 !important;
+    }
+    .hero-stats-bar {
+      margin-bottom: 0 !important;
+      gap: 9px !important;
+    }
+    .hero-stat-card {
+      padding: 8px 11px !important;
+    }
+    .hero-stat-card .stat-num {
+      font-size: 13.8px !important;
+    }
+    .hero-stat-card .stat-desc {
+      font-size: 8.6px !important;
+    }
+
+    .price-banner {
+      background: #140E24;
+      color: #FAF8F5;
+      border-radius: 12px;
+      padding: 11px 16px;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+    .pb-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 7.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #CEB5FD;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+    .pb-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .pb-sub {
+      font-size: 9.8px;
+      color: #E2D9F3;
+      margin-top: 3px;
+      line-height: 1.38;
+    }
+    .pb-pills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    .pb-pill {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      border-radius: 7px;
+      padding: 6px 9px;
+    }
+    .pb-pill-k {
+      font-family: var(--font-mono);
+      font-size: 7.2px;
+      font-weight: 700;
+      color: #A78BFA;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      display: block;
+    }
+    .pb-pill-v {
+      font-size: 10.6px;
+      font-weight: 700;
+      color: #FFFFFF;
+      display: block;
+      margin-top: 1px;
+    }
+
+    .card-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .card-deliverable {
+      padding: 11px 14px;
+      border-radius: 11px;
+    }
+    .card-title {
+      font-size: 12.2px;
+    }
+    .deliverable-list {
+      gap: 5px;
+      margin-top: 6px;
+    }
+    .deliverable-list li {
+      font-size: 10.1px;
+      line-height: 1.38;
+    }
+
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 10px;
+    }
+    .info-box {
+      background: var(--swb-white);
+      border: 1px solid var(--swb-hairline);
+      border-radius: 11px;
+      padding: 10px 13px;
+      box-shadow: var(--shadow-subtle);
+    }
+    .info-box-title {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--swb-royal-violet);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+    .boundary-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+    }
+    .boundary-list li {
+      font-size: 9.8px;
+      color: var(--swb-charcoal);
+      line-height: 1.36;
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+    }
+    .b-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #7C3AED;
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+    .channel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .channel-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4.5px 8px;
+      background: #FAF8F5;
+      border: 1px solid var(--swb-hairline);
+      border-radius: 6px;
+    }
+    .channel-k {
+      font-family: var(--font-mono);
+      font-size: 7.6px;
+      font-weight: 700;
+      color: var(--swb-muted);
+      letter-spacing: 0.06em;
+    }
+    .channel-v {
+      font-weight: 700;
+      color: var(--swb-ink);
+      font-size: 10px;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="page" id="page-1">
+    <div class="bg-ambient-glow"></div>
+    <div class="bg-ambient-glow-bottom"></div>
+
+    <div class="page-content-wrapper">
+      <!-- HEADER BAR -->
+      <header class="header-bar">
+        <div class="brand-lockup">
+          <div class="brand-symbol-box">
+            <svg viewBox="0 0 64 64" width="24" height="24" fill="none"><defs><linearGradient id="swbsmg30a" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9333EA" /><stop offset="52%" stop-color="#7C3AED" /><stop offset="100%" stop-color="#5B21B6" /></linearGradient><linearGradient id="swbsmg30b" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA" /><stop offset="55%" stop-color="#7C3AED" /><stop offset="100%" stop-color="#4C1D95" /></linearGradient></defs><path d="M 32.46 8.01 L 11.24 55.99 Q 10.35 58.00 12.55 58.00 L 21.15 58.00 Q 23.35 58.00 24.24 55.99 L 45.46 8.01 Q 46.35 6.00 44.15 6.00 L 35.55 6.00 Q 33.35 6.00 32.46 8.01 Z" fill="url(#swbsmg30a)" /><path d="M 39.73 30.01 L 28.24 55.99 Q 27.35 58.00 29.55 58.00 L 38.15 58.00 Q 40.35 58.00 41.24 55.99 L 52.73 30.01 Q 53.62 28.00 51.42 28.00 L 42.82 28.00 Q 40.62 28.00 39.73 30.01 Z" fill="url(#swbsmg30b)" /></svg>
+          </div>
+          <div class="brand-text-block">
+            <div class="brand-name">SoWeBuild<span class="dot">.</span></div>
+            <div class="brand-tagline">Engineered from zero to production</div>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <span class="meta-pill">DOC-SWB-SMG30-2026</span>
+          <span class="meta-pill active">MONTHLY RETAINER</span>
+        </div>
+      </header>
+
+      <!-- HERO INTRO -->
+      <div class="hero-section">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Monthly Retainer · Content, GMB &amp; Meta Ads
+        </div>
+
+        <div class="two-line-headline">
+          <span class="line-1">Social Media &amp; Local Growth.</span>
+          <span class="line-2">Consistent Content, Reach &amp; Leads.</span>
+        </div>
+
+        <p class="section-summary">
+          A complete monthly retainer covering content planning, 1-day shoot, editing, posting, festival posts, Google Business Profile (GMB) upkeep, and Meta Ads management — built for local and growing businesses.
+        </p>
+
+        <div class="hero-stats-bar">
+          <div class="hero-stat-card">
+            <span class="stat-num">₹30,000</span>
+            <span class="stat-desc">Per Month Retainer</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">4 Reels</span>
+            <span class="stat-desc">Edited Every Month</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">6 Posts</span>
+            <span class="stat-desc">Static / Carousel</span>
+          </div>
+          <div class="hero-stat-card">
+            <span class="stat-num">10 Stories</span>
+            <span class="stat-desc">Reposts, Polls &amp; BTS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUMMARY CALLOUT -->
+      <div class="price-banner">
+        <div>
+          <div class="pb-eyebrow">MONTHLY RETAINER SCOPE</div>
+          <div class="pb-title">₹30,000 / Month · End-to-End Local Growth</div>
+          <div class="pb-sub">Covers shoot, editing, scheduling, Instagram + Facebook replies, Google Business Profile, Meta Ads management, and a 1-page monthly report.</div>
+        </div>
+        <div class="pb-pills">
+          <div class="pb-pill">
+            <span class="pb-pill-k">SHOOT DAY</span>
+            <span class="pb-pill-v">1 Day · 4–6 Hours</span>
+          </div>
+          <div class="pb-pill">
+            <span class="pb-pill-k">PAYMENT TERMS</span>
+            <span class="pb-pill-v">50% Setup / 50% End</span>
+          </div>
+          <div class="pb-pill">
+            <span class="pb-pill-k">AD FEE COVERS</span>
+            <span class="pb-pill-v">Up to ₹25k–₹30k/mo</span>
+          </div>
+          <div class="pb-pill">
+            <span class="pb-pill-k">REVISIONS</span>
+            <span class="pb-pill-v">Max 2 Per Reel / Post</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 INCLUDED MODULES (2x2 GRID) -->
+      <div class="card-grid-2col">
+
+        <!-- Card 1 -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/>
+                  <line x1="7" y1="2" x2="7" y2="22"/>
+                  <line x1="17" y1="2" x2="17" y2="22"/>
+                  <line x1="2" y1="12" x2="22" y2="12"/>
+                </svg>
+              </div>
+              <h3 class="card-title">1. Monthly Content Output</h3>
+            </div>
+            <span class="card-badge">Content</span>
+          </div>
+          <ul class="deliverable-list">
+            <li><span><strong>4 edited Reels</strong> designed for reach and engagement.</span></li>
+            <li><span><strong>6 static / carousel posts</strong> matching your brand identity.</span></li>
+            <li><span><strong>10 stories</strong> covering reposts, polls, and behind-the-scenes.</span></li>
+            <li><span><strong>Festival Calendar posts:</strong> 1 post per festival (offer-based or wishing) during the active service period.</span></li>
+          </ul>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                  <circle cx="12" cy="13" r="4"/>
+                </svg>
+              </div>
+              <h3 class="card-title">2. Shoot &amp; Pre-Production</h3>
+            </div>
+            <span class="card-badge">Shoot</span>
+          </div>
+          <ul class="deliverable-list">
+            <li><span><strong>1-day shoot</strong> included (up to <strong>4–6 hours</strong>, <strong>1 location</strong>).</span></li>
+            <li><span>Travel, models, and props are billed separately if required.</span></li>
+            <li><span>Monthly <strong>content calendar, hooks, and scripts</strong> planned in advance.</span></li>
+            <li><span>Full approval taken from your team before shoot day.</span></li>
+          </ul>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <h3 class="card-title">3. Social &amp; GMB Management</h3>
+            </div>
+            <span class="card-badge">Local</span>
+          </div>
+          <ul class="deliverable-list">
+            <li><span>Profile optimization &amp; <strong>Meta scheduling</strong> (Instagram + Facebook).</span></li>
+            <li><span>Basic <strong>comment &amp; DM replies</strong> (standard inquiries like price / location).</span></li>
+            <li><span><strong>Google Business Profile (GMB):</strong> Month-1 setup and optimization.</span></li>
+            <li><span>Repurposed monthly GMB posts &amp; basic weekly review replies.</span></li>
+          </ul>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card-deliverable">
+          <div class="card-header-row">
+            <div class="card-title-group">
+              <div class="card-icon-box">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"/>
+                  <line x1="12" y1="20" x2="12" y2="4"/>
+                  <line x1="6" y1="20" x2="6" y2="14"/>
+                </svg>
+              </div>
+              <h3 class="card-title">4. Meta Ads &amp; Reporting</h3>
+            </div>
+            <span class="card-badge">Ads</span>
+          </div>
+          <ul class="deliverable-list">
+            <li><span><strong>Meta Pixel setup</strong> (Month 1) + ongoing Meta Ads management.</span></li>
+            <li><span>Ad spend is paid separately (minimum <strong>₹200/day</strong>).</span></li>
+            <li><span>Flat retainer fee covers spend up to <strong>₹25,000–₹30,000/month</strong>.</span></li>
+            <li><span>Clear <strong>1-page monthly performance report</strong> shared every month.</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- TERMS & CONTACT -->
+      <div class="bottom-grid">
+        <div class="info-box">
+          <div class="info-box-title">Terms &amp; Scope Boundaries</div>
+          <ul class="boundary-list">
+            <li><span class="b-dot"></span><span><strong>Payment:</strong> 50% advance after account setup, remaining 50% at the end of the month.</span></li>
+            <li><span class="b-dot"></span><span>Includes up to <strong>2 rounds of revisions</strong> per reel / post.</span></li>
+            <li><span class="b-dot"></span><span>GMB verification or suspension troubleshooting is <strong>best-effort</strong> (Google-controlled).</span></li>
+            <li><span class="b-dot"></span><span><strong>Large ad budgets</strong> above ₹30,000/month: <em>Custom quote required.</em></span></li>
+          </ul>
+        </div>
+
+        <div class="info-box">
+          <div class="info-box-title">Get Started With SoWeBuild</div>
+          <div class="channel-list">
+            <div class="channel-item">
+              <span class="channel-k">WHATSAPP</span>
+              <span class="channel-v">+91 75886 66776</span>
+            </div>
+            <div class="channel-item">
+              <span class="channel-k">CALL</span>
+              <span class="channel-v">+91 77568 98550</span>
+            </div>
+            <div class="channel-item">
+              <span class="channel-k">EMAIL</span>
+              <span class="channel-v">sowebuild.in@gmail.com</span>
+            </div>
+            <div class="channel-item">
+              <span class="channel-k">WEBSITE</span>
+              <span class="channel-v">sowebuild.in</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RUNNING FOOTER -->
+      <footer class="footer-bar">
+        <div class="footer-left">
+          <span class="footer-brand">SoWeBuild<span class="dot">.</span></span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">Engineered from zero to production. So We Build.</span>
+          <span class="footer-divider">|</span>
+          <span class="footer-tagline">sowebuild.in</span>
+        </div>
+        <div class="footer-page-num">PAGE 01 / 01</div>
+      </footer>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -5,7 +5,7 @@ This folder (`PDFs/`) is the **single master index** for all agency PDFs without
 ## 1. Service Packages
 | Document | PDF | HTML Source |
 | :--- | :--- | :--- |
-| Website Development Package (₹40,000 One-Time) | [Website_Development_Package_40k.pdf](../pdf-templates/packages/website-development-40k/Website_Development_Package_40k.pdf) | [package.html](../pdf-templates/packages/website-development-40k/package.html) |
+| Website Development Package (₹40,000 for 3 Years) | [Website_Development_Package_40k.pdf](../pdf-templates/packages/website-development-40k/Website_Development_Package_40k.pdf) | [package.html](../pdf-templates/packages/website-development-40k/package.html) |
 | Social Media & Local Growth Package (₹30,000/Month) | [Social_Media_Local_Growth_Package_30k.pdf](../pdf-templates/packages/social-media-local-growth/Social_Media_Local_Growth_Package_30k.pdf) | [package.html](../pdf-templates/packages/social-media-local-growth/package.html) |
 | Website Design & Development | [website-design-development-package.pdf](../pdf-templates/packages/website-design-development/website-design-development-package.pdf) | [package.html](../pdf-templates/packages/website-design-development/package.html) |
 | Software Development | [Software_Development.pdf](../pdf-templates/packages/software-development/Software_Development.pdf) | [package.html](../pdf-templates/packages/software-development/package.html) |

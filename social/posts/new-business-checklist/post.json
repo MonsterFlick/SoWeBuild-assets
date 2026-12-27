@@ -1,0 +1,79 @@
+{
+  "slug": "new-business-checklist",
+  "title": "Starting a new business? Make sure you have these 4 things",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Value-Stack",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-30",
+  "scheduledDay": "Wednesday",
+  "scheduledTime24h": "12:30",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "NEW BUSINESS CHECKLIST · SOWEBUILD.IN",
+      "counter": "01 / 06",
+      "hMain": "Starting a business?",
+      "hAccent": "Don't skip these 4.",
+      "body": "Most new businesses waste months on ads before fixing the 4 basics that actually bring daily buyers.",
+      "isSwipe": true,
+      "footerRight": "SWIPE THE CHECKLIST ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"layers\"></span></span>Day-One Launch Checklist</span><span class=\"status-pill status-violet\">4 ESSENTIALS</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>1. Your Own Fast Website</span><span class=\"row-tag\">TRUST + GOOGLE</span></div><div class=\"row-item\"><span>2. Google Maps &amp; Reviews</span><span class=\"row-tag\">LOCAL BUYERS</span></div><div class=\"row-item\"><span>3. 1-Tap WhatsApp Lead Flow</span><span class=\"row-tag\">FAST REPLIES</span></div><div class=\"row-item\"><span>4. Analytics &amp; Print QRs</span><span class=\"row-tag\">ZERO GUESSING</span></div></div></div>"
+    },
+    {
+      "eyebrow": "01 · OWN YOUR HOME",
+      "counter": "02 / 06",
+      "hMain": "A real website,",
+      "hAccent": "not just Instagram.",
+      "body": "Social algorithms change overnight. When buyers search your business name on Google, your own website builds instant trust.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-bad\"><span class=\"compare-label\">RISKY</span><div class=\"compare-title\">Social Page Only</div><p class=\"compare-desc\">Renting attention on one app. Buyers cannot find your full services or pricing on Google.</p></div><div class=\"compare-card compare-good\"><span class=\"compare-label\">OWNED ASSET</span><div class=\"compare-title\">Your Own Website</div><p class=\"compare-desc\">Shows up on Google and AI search, explains your offer clearly, and turns visitors into calls.</p></div></div>"
+    },
+    {
+      "eyebrow": "02 · LOCAL DISCOVERY",
+      "counter": "03 / 06",
+      "hMain": "Google Maps &",
+      "hAccent": "5-star reviews.",
+      "body": "Local buyers search \"near me\" before they ever call. Verify your Google Business Profile and collect reviews from your first customer.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"search\"></span></span>Local Search Setup</span><span class=\"status-pill status-green\">FREE TRAFFIC</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Verify Google Business Profile</span><span class=\"row-tag\">MAPS PIN</span></div><div class=\"row-item\"><span>Print a Google Review QR Card</span><span class=\"row-tag\">5-STAR PROOF</span></div><div class=\"row-item\"><span>Add Photos, Hours &amp; Phone</span><span class=\"row-tag\">1-TAP CALL</span></div></div></div>"
+    },
+    {
+      "eyebrow": "03 · INSTANT CONVERSION",
+      "counter": "04 / 06",
+      "hMain": "A 3-second",
+      "hAccent": "WhatsApp reply.",
+      "body": "Warm inquiries go cold in 10 minutes. Connect your website and bio to a pre-filled WhatsApp message so buyers reach you in one tap.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"wa-ping\"><div><span class=\"wa-ping-label\">PRE-FILLED WHATSAPP INQUIRY</span><span class=\"wa-ping-msg\">\"Hi! I want to inquire about your services and pricing.\"</span></div><span class=\"wa-ping-time\">1-TAP CHAT</span></div>"
+    },
+    {
+      "eyebrow": "04 · TRACK & GROW",
+      "counter": "05 / 06",
+      "hMain": "Track every click",
+      "hAccent": "before running ads.",
+      "body": "Never boost posts blindly. Set up basic visitor tracking and QR codes for your packaging, counter, and visiting cards first.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"trending-up\"></span></span>Smart Launch Tools</span><span class=\"status-pill status-violet\">READY TO SCALE</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Google Search &amp; Visitor Tracking</span><span class=\"row-tag\">REAL DATA</span></div><div class=\"row-item\"><span>Free QR &amp; WhatsApp Link Tools</span><span class=\"row-tag\">SOWEBUILD.IN/TOOLS</span></div></div></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "LAUNCH WITH SOWEBUILD",
+      "counter": "06 / 06",
+      "hMain": "Launch your business",
+      "hAccent": "the right way.",
+      "body": "We build fast business websites, custom software, and WhatsApp lead systems so you get real customers from week one.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">BUSINESS WEBSITES</span><span class=\"cta-badge\">CUSTOM SOFTWARE</span><span class=\"cta-badge\">WHATSAPP LEADS</span></div><div class=\"cta-action-title\">Get a website or custom software for your business now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

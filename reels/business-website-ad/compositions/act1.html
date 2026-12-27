@@ -1,0 +1,385 @@
+<template>
+  <style>
+    @font-face {
+      font-family: 'PlusJakartaDisplay';
+      src: url('assets/fonts/PlusJakartaSans-ExtraBold.ttf') format('truetype');
+      font-weight: 800;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'InstrumentSerifAccent';
+      src: url('assets/fonts/InstrumentSerif-Italic.ttf') format('truetype');
+      font-weight: 400;
+      font-style: italic;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #FAF8F5;
+      overflow: hidden;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(124, 58, 237, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(124, 58, 237, 0.045) 1px, transparent 1px);
+      background-size: 72px 72px;
+    }
+    .aura-bg {
+      position: absolute;
+      top: 80px;
+      right: -180px;
+      width: 720px;
+      height: 720px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.12) 0%, transparent 70%);
+    }
+
+    /* Reels Safe Stage: x: 120..888, y: 288..1248 */
+    .stage {
+      position: absolute;
+      left: 128px;
+      top: 304px;
+      width: 744px;
+      height: 920px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* Kinetic Title Banner at Top of Safe Stage */
+    .title-area {
+      margin-bottom: 30px;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 22px;
+      border-radius: 9999px;
+      background: #F3EEFF;
+      border: 1.5px solid #E6DDF5;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #6D28D9;
+      margin-bottom: 20px;
+    }
+    .kicker-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #7C3AED;
+    }
+    .headline {
+      font-family: 'PlusJakartaDisplay', 'Inter', sans-serif;
+      font-size: 76px;
+      font-weight: 800;
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      color: #140E24;
+    }
+    .headline-serif {
+      display: block;
+      font-family: 'InstrumentSerifAccent', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 88px;
+      color: #7C3AED;
+      margin-top: 4px;
+    }
+
+    /* Morphing Interactive Container (Search -> Miss -> Live Website) */
+    .morph-box {
+      position: relative;
+      width: 744px;
+      height: 490px;
+      background: #FFFFFF;
+      border: 2px solid #E6DDF5;
+      border-radius: 30px;
+      box-shadow: 0 28px 64px -16px rgba(109, 40, 217, 0.18);
+      overflow: hidden;
+    }
+
+    /* Layer 1: Google Search State */
+    .search-layer {
+      position: absolute;
+      inset: 0;
+      padding: 40px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 24px;
+      background: #FFFFFF;
+    }
+    .search-input {
+      border: 2px solid #E6DDF5;
+      border-radius: 22px;
+      padding: 24px 26px;
+      background: #FAF8F5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .typed-wrap {
+      display: flex;
+      align-items: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: #140E24;
+    }
+    .caret {
+      width: 3px;
+      height: 34px;
+      background: #7C3AED;
+      margin-left: 4px;
+    }
+    .search-go {
+      padding: 14px 28px;
+      border-radius: 9999px;
+      background: #140E24;
+      color: #FAF8F5;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    /* Layer 2: Empty / Lost Customer State */
+    .miss-layer {
+      position: absolute;
+      inset: 0;
+      padding: 42px 38px;
+      background: #FEF2F2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
+    }
+    .miss-pill {
+      align-self: flex-start;
+      padding: 10px 22px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      border: 2px solid #FECACA;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #DC2626;
+    }
+    .miss-title {
+      font-family: 'PlusJakartaDisplay', 'Inter', sans-serif;
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: #140E24;
+    }
+    .miss-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 32px;
+      color: #554B66;
+      line-height: 1.35;
+    }
+
+    /* Layer 3: Real Scrolling Business Website UI */
+    .site-layer {
+      position: absolute;
+      inset: 0;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+    }
+    .site-nav {
+      padding: 20px 30px;
+      border-bottom: 1.5px solid #F0EAF9;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #FAF8F5;
+      z-index: 2;
+    }
+    .site-domain {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #140E24;
+    }
+    .site-live {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #059669;
+    }
+    .site-scroll-track {
+      padding: 16px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .site-hero-h {
+      font-family: 'PlusJakartaDisplay', 'Inter', sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #140E24;
+    }
+    .site-hero-h span {
+      font-family: 'InstrumentSerifAccent', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 54px;
+      color: #7C3AED;
+    }
+    .site-service-row {
+      background: #FAF8F5;
+      border: 1.5px solid #E6DDF5;
+      border-radius: 18px;
+      padding: 15px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      color: #140E24;
+    }
+    .site-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #6D28D9;
+    }
+    .wa-btn {
+      align-self: flex-start;
+      padding: 18px 34px;
+      border-radius: 9999px;
+      background: #059669;
+      color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      box-shadow: 0 14px 30px -8px rgba(5, 150, 105, 0.45);
+    }
+
+    /* Big Tactile Cursor (5% of frame) */
+    .cursor-wrap {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 58px;
+      height: 58px;
+      z-index: 30;
+      pointer-events: none;
+    }
+  </style>
+
+  <div id="root" data-composition-id="act1" data-width="1080" data-height="1920" data-motion-blur="on">
+    <div class="grid-bg" data-layout-ignore></div>
+    <div class="aura-bg" data-layout-ignore></div>
+
+    <div id="act1-clip" class="clip" data-start="0" data-duration="10.2" data-track-index="1">
+      <div class="stage">
+        <div class="title-area">
+          <div class="kicker">
+            <span class="kicker-dot"></span>
+            <span id="act1-kicker-text">YOUR BUSINESS ONLINE</span>
+          </div>
+          <h1 id="act1-h1" class="headline">
+            <span data-var-text="hookLine1">Need a website</span>
+            <span class="headline-serif" data-var-text="hookLine2">for your business?</span>
+          </h1>
+        </div>
+
+        <div id="morph-box" class="morph-box">
+          <!-- Layer 1: Search -->
+          <div id="search-layer" class="search-layer">
+            <div class="search-input">
+              <div class="typed-wrap">
+                <span id="typed-q">Your Business Near Me</span>
+                <span id="caret" class="caret"></span>
+              </div>
+              <span id="search-go" class="search-go">GO</span>
+            </div>
+          </div>
+
+          <!-- Layer 2: No Website Tension -->
+          <div id="miss-layer" class="miss-layer">
+            <span class="miss-pill">0 RESULTS FOUND</span>
+            <div class="miss-title">Customers leave in 3 seconds.</div>
+            <p class="miss-desc">They call your competitor instead.</p>
+          </div>
+
+          <!-- Layer 3: Real Scrolling Business Website -->
+          <div id="site-layer" class="site-layer" data-layout-allow-overlap data-layout-allow-occlusion>
+            <div class="site-nav">
+              <span class="site-domain">yourbusiness.in</span>
+              <span class="site-live">OPEN</span>
+            </div>
+            <div id="site-scroll-track" class="site-scroll-track" data-layout-allow-overlap data-layout-allow-occlusion>
+              <div class="site-hero-h">Trusted local <span>experts.</span></div>
+              <div class="site-service-row">
+                <span>Clear Services</span>
+                <span class="site-tag">CLEAR PRICE</span>
+              </div>
+              <div class="site-service-row">
+                <span>4.9 Google Rating</span>
+                <span class="site-tag">VERIFIED</span>
+              </div>
+              <div id="wa-btn" class="wa-btn">WHATSAPP US NOW</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Large Crisp Vector Cursor -->
+      <div id="act1-cursor" class="cursor-wrap" data-layout-ignore>
+        <svg viewBox="0 0 48 48" width="58" height="58" fill="none">
+          <path d="M10 6L38 22L24 26L18 40L10 6Z" fill="#140E24" stroke="#FAF8F5" stroke-width="3" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Immediate initial states outside timeline so frame 0 is exact
+    gsap.set(['#miss-layer', '#site-layer'], { autoAlpha: 0 });
+    gsap.set('#act1-cursor', { x: 960, y: 1220, scale: 1 });
+    gsap.set('#typed-q', { clipPath: 'inset(0 100% 0 0)' });
+
+    const tl = gsap.timeline({ paused: true });
+
+    // 0.0 - 2.4s: Typed search + cursor sweeps in to click GO
+    tl.to('#typed-q', { clipPath: 'inset(0 0% 0 0)', duration: 1.25, ease: 'power1.inOut' }, 0.2)
+      .to('#act1-cursor', { x: 765, y: 905, duration: 0.75, ease: 'expo.out' }, 1.25)
+      .to('#search-go', { scale: 0.9, duration: 0.12, ease: 'power2.in' }, 2.15)
+      .to('#act1-cursor', { scale: 0.84, duration: 0.12, ease: 'power2.in' }, 2.15)
+      .to('#search-go', { scale: 1, duration: 0.16, ease: 'back.out(1.6)' }, 2.27)
+      .to('#act1-cursor', { scale: 1, duration: 0.16, ease: 'back.out(1.6)' }, 2.27);
+
+    // 2.5 - 5.2s: Hide search cleanly, then reveal "0 RESULTS FOUND" tension state
+    tl.to('#search-layer', { autoAlpha: 0, duration: 0.18, ease: 'power2.in' }, 2.45)
+      .to('#miss-layer', { autoAlpha: 1, duration: 0.25, ease: 'power2.out' }, 2.65)
+      .fromTo('#miss-layer', { y: 30 }, { y: 0, duration: 0.35, ease: 'expo.out' }, 2.65)
+      .to('#act1-cursor', { x: 640, y: 800, duration: 0.65, ease: 'power2.inOut' }, 3.4);
+
+    // 5.2 - 10.2s: Hide miss layer cleanly, then whip reveal real scrolling business website + cursor clicks WHATSAPP US
+    tl.to('#miss-layer', { autoAlpha: 0, y: -24, duration: 0.2, ease: 'power2.in' }, 5.02)
+      .to('#site-layer', { autoAlpha: 1, duration: 0.28, ease: 'expo.out' }, 5.25)
+      .fromTo('#site-layer', { y: 490 }, { y: 0, duration: 0.55, ease: 'expo.out' }, 5.25)
+      // Gentle scroll settle inside mobile site down to WhatsApp CTA
+      .to('#site-scroll-track', { y: -12, duration: 1.4, ease: 'power2.inOut' }, 6.3)
+      // Cursor tracks cleanly to WHATSAPP US button and clicks at 9.2s
+      .to('#act1-cursor', { x: 310, y: 1020, duration: 0.7, ease: 'expo.out' }, 8.1)
+      .to('#wa-btn', { scale: 0.92, duration: 0.14, ease: 'power2.in' }, 9.15)
+      .to('#act1-cursor', { scale: 0.84, duration: 0.14, ease: 'power2.in' }, 9.15)
+      .to('#wa-btn', { scale: 1.04, duration: 0.2, ease: 'back.out(1.6)' }, 9.29)
+      .to('#act1-cursor', { scale: 1, duration: 0.2, ease: 'back.out(1.6)' }, 9.29)
+      // Zoom-through button transition into Act 2!
+      .to('#morph-box', { scale: 1.18, opacity: 0.9, duration: 0.45, ease: 'power3.in' }, 9.75);
+
+    window.__timelines['act1'] = tl;
+  </script>
+</template>

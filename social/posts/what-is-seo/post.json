@@ -1,0 +1,79 @@
+{
+  "slug": "what-is-seo",
+  "title": "What is SEO? (Explained simply.)",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Problem-Proof",
+  "platforms": ["instagram", "linkedin"],
+  "scheduledDate": "2026-12-10",
+  "scheduledDay": "Thursday",
+  "scheduledTime24h": "09:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "SEARCH BASICS",
+      "counter": "01 / 06",
+      "hMain": "What is SEO?",
+      "hAccent": "(Explained simply.)",
+      "body": "How your business shows up when customers search on Google.",
+      "isSwipe": true,
+      "footerRight": "SWIPE TO LEARN ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\">google.com/search</span><span class=\"status-pill status-violet\">ORGANIC RANKING</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>\"best dental clinic near me\"</span><span class=\"row-tag\">#1 RESULT</span></div><div class=\"row-item\"><span>Steady traffic without paying per click</span><span class=\"row-tag\">24/7 LEADS</span></div></div></div>"
+    },
+    {
+      "eyebrow": "01 · ORGANIC REACH",
+      "counter": "02 / 06",
+      "hMain": "Ranking on page 1",
+      "hAccent": "without paying per click.",
+      "body": "SEO stands for Search Engine Optimization. It helps Google understand your services so your business ranks first when buyers search.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-bad\"><span class=\"compare-label\">PAID ADS ONLY</span><div class=\"compare-title\">Stops When You Pause</div><p class=\"compare-desc\">The moment ad budget stops, your business disappears from top results.</p></div><div class=\"compare-card compare-good\"><span class=\"compare-label\">STRONG SEO</span><div class=\"compare-title\">Compounds Over Time</div><p class=\"compare-desc\">Keeps bringing organic local searches month after month.</p></div></div>"
+    },
+    {
+      "eyebrow": "02 · WHAT GOOGLE CHECKS",
+      "counter": "03 / 06",
+      "hMain": "Three things Google",
+      "hAccent": "looks for first.",
+      "body": "Google rewards websites that load fast on mobile, explain each service clearly, and show real customer trust.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-body\"><div class=\"row-item\"><span>1. Fast Mobile Page Speed</span><span class=\"row-tag\">UNDER 1 SEC</span></div><div class=\"row-item\"><span>2. Clear Service &amp; City Pages</span><span class=\"row-tag\">EXACT MATCH</span></div><div class=\"row-item\"><span>3. Clean Code &amp; Google Reviews</span><span class=\"row-tag\">HIGH TRUST</span></div></div></div>"
+    },
+    {
+      "eyebrow": "03 · WHY WEBSITE MATTERS",
+      "counter": "04 / 06",
+      "hMain": "Show up where buyers",
+      "hAccent": "are actively searching.",
+      "body": "Social posts are built for discovery while scrolling. A structured website captures people actively looking to hire right now.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\">Buyer Intent Comparison</span><span class=\"status-pill status-green\">HIGH INTENT</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Instagram User</span><span class=\"row-tag\">BROWSING</span></div><div class=\"row-item\"><span>Google Searcher</span><span class=\"row-tag\">READY TO BUY</span></div></div></div>"
+    },
+    {
+      "eyebrow": "04 · REAL OUTCOME",
+      "counter": "05 / 06",
+      "hMain": "Better visibility",
+      "hAccent": "brings warmer leads.",
+      "body": "When your site ranks for the exact services you offer, leads arrive already knowing what you do and ready to message on WhatsApp.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"wa-ping\"><div><span class=\"wa-ping-label\">ORGANIC GOOGLE LEAD</span><span class=\"wa-ping-msg\">\"Found you on Google Search. Are you available for a project this week?\"</span></div><span class=\"wa-ping-time\">ORGANIC</span></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "SEO-READY WEBSITES",
+      "counter": "06 / 06",
+      "hMain": "Sites built to rank",
+      "hAccent": "on Google & beyond.",
+      "body": "From fast business websites to custom software and AI workflows, we engineer products built to bring steady inquiries.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">SEO OPTIMIZED</span><span class=\"cta-badge\">AEO READY</span><span class=\"cta-badge\">GEO READY</span><span class=\"cta-badge\">MOBILE FIRST</span></div><div class=\"cta-action-title\">Get a website for your business now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

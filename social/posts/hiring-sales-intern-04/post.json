@@ -1,0 +1,28 @@
+{
+  "slug": "hiring-sales-intern-04",
+  "title": "Hiring: Sales Intern — B2B Tech Sales Billboard 04",
+  "type": "carousel",
+  "format": "post-4x5",
+  "framework": "Hiring-Billboard",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-23",
+  "scheduledDay": "Wednesday",
+  "scheduledTime24h": "11:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "CAREERS · SOWEBUILD.IN",
+      "counter": "B2B TECH SALES",
+      "hMain": "Sell websites",
+      "hAccent": "& custom software.",
+      "body": "",
+      "isSwipe": false,
+      "footerRight": "DM US TO APPLY",
+      "visualHtml": "<div class=\"billboard-stamp\"><span class=\"dot\"></span>WE ARE HIRING · SALES INTERN</div><div class=\"chip-row\"><span class=\"chip-pill\">Warm Leads Given</span><span class=\"chip-pill\">Earn Per Deal</span><span class=\"chip-pill\">Freshers Welcome</span></div><div class=\"dm-cta-bar\"><div><div class=\"dm-cta-title\">DM us to apply</div><div class=\"dm-cta-sub\">Real B2B Sales Experience · @sowebuild.in</div></div><span class=\"icon-well\" style=\"width:56px;height:56px;\"><span data-icon=\"message-circle\"></span></span></div>"
+    }
+  ]
+}

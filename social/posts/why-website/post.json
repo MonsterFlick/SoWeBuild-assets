@@ -1,0 +1,79 @@
+{
+  "slug": "why-website",
+  "title": "Why your business needs a real website",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Problem-Proof",
+  "platforms": ["instagram", "linkedin"],
+  "scheduledDate": "2026-12-09",
+  "scheduledDay": "Wednesday",
+  "scheduledTime24h": "18:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "BUSINESS GROWTH",
+      "counter": "01 / 06",
+      "hMain": "Why your business needs",
+      "hAccent": "a real website.",
+      "body": "Even if Instagram brings you leads today.",
+      "isSwipe": true,
+      "footerRight": "SWIPE TO SEE WHY ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\">yourbusiness.in</span><span class=\"status-pill status-green\">LIVE 24/7</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Google Search Visibility</span><span class=\"row-tag\">SEO + AEO + GEO</span></div><div class=\"row-item\"><span>Direct WhatsApp Leads</span><span class=\"row-tag\">DIRECT CONTACT</span></div></div></div>"
+    },
+    {
+      "eyebrow": "01 · GOOGLE SEARCH",
+      "counter": "02 / 06",
+      "hMain": "People search Google",
+      "hAccent": "before they buy.",
+      "body": "Instagram is for scrolling. Google is where ready buyers search your name, check reviews, and decide who to call.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-bad\"><span class=\"compare-label\">WITHOUT A WEBSITE</span><div class=\"compare-title\">0 Results Found</div><p class=\"compare-desc\">Customers cannot verify your business and call your competitor instead.</p></div><div class=\"compare-card compare-good\"><span class=\"compare-label\">WITH A WEBSITE</span><div class=\"compare-title\">yourbusiness.in</div><p class=\"compare-desc\">Shows up clearly with services, reviews, and instant contact details.</p></div></div>"
+    },
+    {
+      "eyebrow": "02 · TRUST & PROOF",
+      "counter": "03 / 06",
+      "hMain": "Give buyers one clear",
+      "hAccent": "place to trust you.",
+      "body": "A dedicated website shows your services, real prices, past work, and location in one clean link, so serious clients book faster.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\">What Buyers Check First</span><span class=\"status-pill status-violet\">TRUST SIGNALS</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Clear Services &amp; Scope</span><span class=\"row-tag\">TRANSPARENT</span></div><div class=\"row-item\"><span>Verified Client Reviews</span><span class=\"row-tag\">4.9 RATING</span></div><div class=\"row-item\"><span>Location, Hours &amp; Contact</span><span class=\"row-tag\">1-TAP ACCESS</span></div></div></div>"
+    },
+    {
+      "eyebrow": "03 · ALWAYS WORKING",
+      "counter": "04 / 06",
+      "hMain": "Your website works",
+      "hAccent": "24/7 for your business.",
+      "body": "Social posts disappear from feeds in 24 hours. Your website stays live around the clock, answering questions and bringing inquiries while you work.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-bad\"><span class=\"compare-label\">SOCIAL FEED POST</span><div class=\"compare-title\">Fades in 24 Hours</div><p class=\"compare-desc\">Hard to search later and buried under new content every day.</p></div><div class=\"compare-card compare-purple\"><span class=\"compare-label\">BUSINESS WEBSITE</span><div class=\"compare-title\">Always Discoverable</div><p class=\"compare-desc\">Works every hour on Google and AI search without daily posting.</p></div></div>"
+    },
+    {
+      "eyebrow": "04 · BETTER LEADS",
+      "counter": "05 / 06",
+      "hMain": "Answer questions",
+      "hAccent": "before they message.",
+      "body": "Stop replying \"Price please?\" 30 times a day. Let your website explain your offer and send ready buyers straight to your WhatsApp.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"wa-ping\"><div><span class=\"wa-ping-label\">HIGH-INTENT WHATSAPP LEAD</span><span class=\"wa-ping-msg\">\"Hi, saw your services and pricing on your website. Can we book an appointment?\"</span></div><span class=\"wa-ping-time\">READY TO BUY</span></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "BUILD WITH SOWEBUILD",
+      "counter": "06 / 06",
+      "hMain": "Websites & software",
+      "hAccent": "built for real leads.",
+      "body": "Custom websites, mobile apps, AI automation, and search-ready builds designed to turn visitors into WhatsApp inquiries.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">WEBSITES &amp; APPS</span><span class=\"cta-badge\">AI AUTOMATION</span><span class=\"cta-badge\">SEO + AEO + GEO</span></div><div class=\"cta-action-title\">Get a website for your business now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "gta6-before-website",
+  "title": "We got GTA 6 before your business website",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Meme-Hook",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-18",
+  "scheduledDay": "Friday",
+  "scheduledTime24h": "20:30",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "MEME · SOWEBUILD.IN",
+      "counter": "01 / 04",
+      "hMain": "We got GTA 6 before",
+      "hAccent": "your business website.",
+      "body": "\"Website launching soon\" has been sitting in your bio since 2024 while buyers call competitors.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"shot-card\" style=\"width:100%;height:420px;overflow:hidden;border-radius:18px;padding:0;\"><img src=\"assets/gta-meme-hero.jpg\" alt=\"GTA 6 Meme\" style=\"width:100%;height:100%;object-fit:cover;object-position:center 15%;display:block;\" /></div>"
+    },
+    {
+      "eyebrow": "THE REAL COST",
+      "counter": "02 / 04",
+      "hMain": "Every month waiting",
+      "hAccent": "costs you real buyers.",
+      "body": "Ads, QR codes, and Google Maps all convert better when they land on a fast website that explains your offer and captures leads.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"alert-triangle\"></span></span>Side Quest You Keep Skipping</span><span class=\"status-pill status-red\">LEADS LOST</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Google \"Near Me\" Searches</span><span class=\"row-tag\">COMPETITOR WINS</span></div><div class=\"row-item\"><span>Paid Ad Clicks Without Landing Page</span><span class=\"row-tag\">WASTED BUDGET</span></div></div></div>"
+    },
+    {
+      "eyebrow": "NO 6-MONTH DELAYS",
+      "counter": "03 / 04",
+      "hMain": "Go live fast with",
+      "hAccent": "zero tech headache.",
+      "body": "We handle design, 100/100 speed, Google + AI search optimization, and 1-tap WhatsApp lead capture end-to-end.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"wa-ping\"><div><span class=\"wa-ping-label\">READY TO LAUNCH</span><span class=\"wa-ping-msg\">\"Hi! Need a fast website for our business before next month.\"</span></div><span class=\"wa-ping-time\">ENGINEERED FOR LEADS</span></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "BUILD WITH SOWEBUILD",
+      "counter": "04 / 04",
+      "hMain": "Launch your site",
+      "hAccent": "before GTA 6 drops.",
+      "body": "We build fast business websites, custom software, mobile apps, and AI/WhatsApp automation engineered from zero to production.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">FAST WEBSITES</span><span class=\"cta-badge\">CUSTOM SOFTWARE</span><span class=\"cta-badge\">SEO + AEO + GEO</span></div><div class=\"cta-action-title\">Get a website for your business now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

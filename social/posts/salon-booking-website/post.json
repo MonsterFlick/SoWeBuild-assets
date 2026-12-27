@@ -1,0 +1,79 @@
+{
+  "slug": "salon-booking-website",
+  "title": "Salons & Studios: Stop losing bookings in Instagram DMs",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Problem-Proof",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-26",
+  "scheduledDay": "Saturday",
+  "scheduledTime24h": "20:30",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "SALON & STUDIO GROWTH · SOWEBUILD.IN",
+      "counter": "01 / 06",
+      "hMain": "Salon owners:",
+      "hAccent": "Stop losing 9 PM clients.",
+      "body": "Clients check haircut, keratin, and bridal prices after 9 PM. If they have to \"DM for price,\" they book another salon.",
+      "isSwipe": true,
+      "footerRight": "SWIPE TO FIX ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"clock\"></span></span>Why Weekday Chairs Stay Empty</span><span class=\"status-pill status-red\">LOST BOOKINGS</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>\"Haircut &amp; keratin price?\" at 10 PM</span><span class=\"row-tag\">BOOKED ELSEWHERE</span></div><div class=\"row-item\"><span>Salon Menu + 1-Tap Slot Request</span><span class=\"row-tag\">CONFIRMED FOR 4 PM</span></div></div></div>"
+    },
+    {
+      "eyebrow": "01 · CLEAR SERVICE MENU",
+      "counter": "02 / 06",
+      "hMain": "Show your services &",
+      "hAccent": "prices in 5 seconds.",
+      "body": "Clients hate asking \"PP?\" in DMs. Put your haircut, facial, nail, and bridal packages on a clean mobile website.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-bad\"><span class=\"compare-label\">FRICTION</span><div class=\"compare-title\">\"DM for Price\"</div><p class=\"compare-desc\">Endless back-and-forth chats for basic prices while your staff is busy with clients.</p></div><div class=\"compare-card compare-good\"><span class=\"compare-label\">CONVERTS</span><div class=\"compare-title\">Clear Menu Page</div><p class=\"compare-desc\">Clients pick their service, see starting prices, and message ready to book.</p></div></div>"
+    },
+    {
+      "eyebrow": "02 · 1-TAP APPOINTMENTS",
+      "counter": "03 / 06",
+      "hMain": "Pre-filled WhatsApp",
+      "hAccent": "appointment requests.",
+      "body": "Let clients tap one button to send their chosen service, preferred day, and time straight to your front desk WhatsApp.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"wa-ping\"><div><span class=\"wa-ping-label\">READY-TO-BOOK MESSAGE</span><span class=\"wa-ping-msg\">\"Hi! I want to book Hair Spa + Trim on Saturday at 4 PM.\"</span></div><span class=\"wa-ping-time\">ZERO BACK &amp; FORTH</span></div>"
+    },
+    {
+      "eyebrow": "03 · LOCAL GOOGLE RANKING",
+      "counter": "04 / 06",
+      "hMain": "Show up first for",
+      "hAccent": "\"salon near me\".",
+      "body": "Pair your website with a Google Review QR code at your billing desk so happy walk-ins build your 5-star rating every day.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"qr-code\"></span></span>Billing Desk Growth</span><span class=\"status-pill status-green\">MORE WALK-INS</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Scan QR at Counter for 5-Star Review</span><span class=\"row-tag\">GOOGLE MAPS TOP 3</span></div><div class=\"row-item\"><span>Free QR Maker at sowebuild.in/tools</span><span class=\"row-tag\">100% FREE</span></div></div></div>"
+    },
+    {
+      "eyebrow": "04 · CUSTOM BOOKING APP",
+      "counter": "05 / 06",
+      "hMain": "Manage chairs, staff",
+      "hAccent": "& repeat clients.",
+      "body": "Growing multi-branch salons can add automated WhatsApp reminders, loyalty tracking, and staff slot calendars.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"smartphone\"></span></span>Built For Growth</span><span class=\"status-pill status-violet\">CUSTOM SOFTWARE</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Automated Appointment Reminders</span><span class=\"row-tag\">FEWER NO-SHOWS</span></div><div class=\"row-item\"><span>Bridal &amp; Membership Packages</span><span class=\"row-tag\">HIGHER TICKET</span></div></div></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "SALON & STUDIO TECH BY SOWEBUILD",
+      "counter": "06 / 06",
+      "hMain": "Fill more chairs with",
+      "hAccent": "your own website.",
+      "body": "We build fast salon websites, 1-tap WhatsApp booking flows, and custom appointment software for beauty and wellness brands.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">SALON WEBSITES</span><span class=\"cta-badge\">BOOKING FLOWS</span><span class=\"cta-badge\">GOOGLE RANKING</span></div><div class=\"cta-action-title\">Get a website for your salon or studio now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

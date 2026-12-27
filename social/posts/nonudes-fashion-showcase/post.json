@@ -1,0 +1,59 @@
+{
+  "slug": "nonudes-fashion-showcase",
+  "title": "NoNudes — Custom Streetwear Ecommerce Showcase",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Showcase-Billboard",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2027-01-01",
+  "scheduledDay": "Friday",
+  "scheduledTime24h": "18:30",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "CLIENT SHOWCASE · CLOTHING BRAND",
+      "counter": "01 / 04",
+      "hMain": "Streetwear Store.",
+      "hAccent": "Built to sell.",
+      "body": "",
+      "isSwipe": true,
+      "footerRight": "SWIPE FOR PC & PHONE ->",
+      "visualHtml": "<div style=\"display:grid;grid-template-columns:1.65fr 0.75fr;gap:18px;align-items:center;width:100%;\"><div style=\"border-radius:18px;overflow:hidden;border:2px solid #FFFFFF;box-shadow:0 22px 48px -14px rgba(20,14,36,0.18);aspect-ratio:16/9;background:#140E24;\"><img src=\"assets/desktop-hero.jpg\" alt=\"NoNudes Desktop\" style=\"width:100%;height:100%;object-fit:cover;display:block;\" /></div><div style=\"border-radius:22px;overflow:hidden;border:4px solid #140E24;box-shadow:0 24px 48px -14px rgba(20,14,36,0.28);aspect-ratio:9/19.5;background:#140E24;\"><img src=\"assets/mobile-hero.jpg\" alt=\"NoNudes Mobile\" style=\"width:100%;height:100%;object-fit:cover;display:block;\" /></div></div>"
+    },
+    {
+      "eyebrow": "DESKTOP EXPERIENCE",
+      "counter": "02 / 04",
+      "hMain": "Bold PC storefront.",
+      "hAccent": "Zero templates.",
+      "body": "",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": ""
+    },
+    {
+      "eyebrow": "PHONE EXPERIENCE",
+      "counter": "03 / 04",
+      "hMain": "Smooth on 4G.",
+      "hAccent": "Built for thumbs.",
+      "body": "",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": ""
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "BUILD WITH SOWEBUILD",
+      "counter": "04 / 04",
+      "hMain": "Need an ecommerce",
+      "hAccent": "store like this?",
+      "body": "We design and engineer custom D2C storefronts, fast checkouts, and WhatsApp order flows.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">CUSTOM D2C STORES</span><span class=\"cta-badge\">FAST CHECKOUT</span><span class=\"cta-badge\">WHATSAPP ORDERS</span></div><div class=\"cta-action-title\">Get a custom ecommerce website for your brand now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

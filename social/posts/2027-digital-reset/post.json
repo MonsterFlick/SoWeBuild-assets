@@ -1,0 +1,79 @@
+{
+  "slug": "2027-digital-reset",
+  "title": "Worked 12 hours a day in 2026? Fix these 3 bottlenecks before 2027",
+  "type": "carousel",
+  "format": "carousel-4x5",
+  "framework": "Problem-Proof",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2026-12-29",
+  "scheduledDay": "Tuesday",
+  "scheduledTime24h": "19:30",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "eyebrow": "YEAR-END REALITY CHECK · SOWEBUILD.IN",
+      "counter": "01 / 06",
+      "hMain": "Worked 12 hrs a day",
+      "hAccent": "for half the leads?",
+      "body": "Before 2027 starts, fix the 3 quiet bottlenecks that kept you stuck replying to DMs instead of closing real clients.",
+      "isSwipe": true,
+      "footerRight": "SWIPE BEFORE 2027 ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"zap\"></span></span>2026 vs 2027 Business Shift</span><span class=\"status-pill status-violet\">YEAR-END AUDIT</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>2026: Manual DMs, Slow Site, Excel Chaos</span><span class=\"row-tag\">BURNOUT</span></div><div class=\"row-item\"><span>2027: Fast Site, Auto-Replies, Custom CRM</span><span class=\"row-tag\">SCALE</span></div></div></div>"
+    },
+    {
+      "eyebrow": "BOTTLENECK 01 · RENTED ATTENTION",
+      "counter": "02 / 06",
+      "hMain": "You built on rented",
+      "hAccent": "social media land.",
+      "body": "One algorithm dip cut your reach in half. In 2027, own a fast website that brings buyers from Google and ChatGPT even when you take a week off.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"compare-grid\"><div class=\"compare-card compare-bad\"><span class=\"compare-label\">RENTED</span><div class=\"compare-title\">Social Feeds Only</div><p class=\"compare-desc\">Stop posting for 5 days and your inquiries drop to zero overnight.</p></div><div class=\"compare-card compare-good\"><span class=\"compare-label\">OWNED ASSET</span><div class=\"compare-title\">Search-Ready Website</div><p class=\"compare-desc\">Ranks on Google and AI search 24/7 so high-intent buyers find you directly.</p></div></div>"
+    },
+    {
+      "eyebrow": "BOTTLENECK 02 · ROBOT WORK",
+      "counter": "03 / 06",
+      "hMain": "You answered the",
+      "hAccent": "same 10 DMs all year.",
+      "body": "\"Price? Location? Available?\" Every hour spent copy-pasting basic replies is an hour stolen from delivering great work and closing deals.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"wa-ping\"><div><span class=\"wa-ping-label\">AUTOMATED WHATSAPP + WEB FLOW</span><span class=\"wa-ping-msg\">\"Hi! Here is our pricing, timeline, and a link to book your call.\"</span></div><span class=\"wa-ping-time\">3-SECOND REPLY</span></div>"
+    },
+    {
+      "eyebrow": "BOTTLENECK 03 · MESSY OPERATIONS",
+      "counter": "04 / 06",
+      "hMain": "You outgrew Excel",
+      "hAccent": "and WhatsApp groups.",
+      "body": "Scattered sheets lose follow-ups, invoices, and repeat orders. Custom internal software built for your exact workflow pays for itself in week one.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"code\"></span></span>Custom Software Impact</span><span class=\"status-pill status-green\">ZERO DROPPED LEADS</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>Centralized Leads, Orders &amp; Team Roles</span><span class=\"row-tag\">FULL CONTROL</span></div><div class=\"row-item\"><span>No Monthly Per-Seat SaaS Taxes</span><span class=\"row-tag\">100% YOURS</span></div></div></div>"
+    },
+    {
+      "eyebrow": "THE 2027 UPGRADE",
+      "counter": "05 / 06",
+      "hMain": "Make 2027 the year",
+      "hAccent": "your systems work.",
+      "body": "You do not need more hours in the day. You need a fast website, clean automation, and software engineered around how your business actually sells.",
+      "isSwipe": true,
+      "footerRight": "SWIPE ->",
+      "visualHtml": "<div class=\"ui-card\"><div class=\"ui-nav\"><span class=\"ui-nav-title\"><span class=\"icon-well\"><span data-icon=\"trending-up\"></span></span>2027 Growth Stack</span><span class=\"status-pill status-violet\">BUILT TO CONVERT</span></div><div class=\"ui-body\"><div class=\"row-item\"><span>1. Fast Website (SEO + AEO + GEO)</span><span class=\"row-tag\">GOOGLE + AI</span></div><div class=\"row-item\"><span>2. WhatsApp &amp; AI Lead Automation</span><span class=\"row-tag\">24/7 REPLIES</span></div><div class=\"row-item\"><span>3. Custom Apps &amp; Internal Dashboards</span><span class=\"row-tag\">REAL SCALE</span></div></div></div>"
+    },
+    {
+      "theme": "dark",
+      "eyebrow": "BUILD FOR 2027 WITH SOWEBUILD",
+      "counter": "06 / 06",
+      "hMain": "Start 2027 with tools",
+      "hAccent": "that bring clients.",
+      "body": "We build fast business websites, custom software, mobile apps, and AI/WhatsApp automation engineered from zero to production.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in · Engineered from zero to production",
+      "visualHtml": "<div class=\"cta-offer-box\"><div class=\"cta-badges\"><span class=\"cta-badge\">WEBSITES</span><span class=\"cta-badge\">CUSTOM SOFTWARE</span><span class=\"cta-badge\">AI &amp; WHATSAPP</span></div><div class=\"cta-action-title\">Get your website or custom software built for 2027 now.</div><div class=\"cta-contact-grid\"><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WEBSITE</span><span class=\"cta-contact-v\">sowebuild.in</span></div><div class=\"cta-contact-item\"><span class=\"cta-contact-k\">WHATSAPP / CALL</span><span class=\"cta-contact-v\">+91 75886 66776</span></div></div></div>"
+    }
+  ]
+}

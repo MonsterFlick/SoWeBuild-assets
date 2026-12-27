@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoWeBuild. — Website Development OG Image (1200x630)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #FAF8F5;
+      color: #140E24;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .canvas {
+      position: relative;
+      width: 1200px;
+      height: 630px;
+      padding: 0;
+      display: flex;
+      background: linear-gradient(135deg, #FAF8F5 0%, #FFFFFF 48%, #F4EEFF 100%);
+    }
+
+    .arch-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(124, 58, 237, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(124, 58, 237, 0.045) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+
+    .glow-tr {
+      position: absolute;
+      top: -140px;
+      right: -100px;
+      width: 560px;
+      height: 560px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.16) 0%, rgba(167, 139, 250, 0.06) 45%, transparent 72%);
+      pointer-events: none;
+    }
+
+    .glow-bl {
+      position: absolute;
+      bottom: -160px;
+      left: -100px;
+      width: 440px;
+      height: 440px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(109, 40, 217, 0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Full-bleed inner safe zone — keeps critical content readable even in cropped mobile previews */
+    .shell {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      padding: 46px 64px 42px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-top: 8px solid #7C3AED;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-name {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #140E24;
+      line-height: 1;
+    }
+    .brand-name span { color: #7C3AED; }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: #6D28D9;
+      background: #F3EEFF;
+      border: 1.5px solid #DDD0F7;
+      padding: 10px 18px;
+      border-radius: 9999px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #7C3AED;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1.36fr 0.84fr;
+      gap: 44px;
+      align-items: center;
+      margin: 0;
+    }
+
+    .headline {
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.036em;
+      color: #140E24;
+    }
+    .headline .serif {
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 68px;
+      letter-spacing: -0.01em;
+      color: #7C3AED;
+      display: inline-block;
+      line-height: 0.98;
+      margin-top: 2px;
+    }
+
+    .subcopy {
+      font-size: 20px;
+      font-weight: 500;
+      color: #554B66;
+      line-height: 1.48;
+      margin-top: 20px;
+      max-width: 580px;
+    }
+
+    .feature-row {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .feature-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #FFFFFF;
+      border: 1.5px solid #E6DDF5;
+      border-radius: 9999px;
+      padding: 9px 14px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #140E24;
+      white-space: nowrap;
+      box-shadow: 0 4px 14px rgba(20, 14, 36, 0.04);
+    }
+    .check-circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #F3EEFF;
+      color: #7C3AED;
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Right Conversion Visual Card */
+    .preview-card {
+      background: #FFFFFF;
+      border: 1.5px solid #E0D4F7;
+      border-radius: 26px;
+      padding: 28px 30px;
+      box-shadow: 0 24px 60px rgba(109, 40, 217, 0.12), 0 4px 16px rgba(20, 14, 36, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .browser-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #F0EAF9;
+    }
+    .dots {
+      display: flex;
+      gap: 7px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #E6DDF5;
+    }
+    .dot.active { background: #7C3AED; }
+    .mini-url {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: #8A7FA0;
+    }
+
+    .metric-hero {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .metric-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #6D28D9;
+    }
+    .metric-big {
+      font-size: 38px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #140E24;
+      line-height: 1.08;
+    }
+
+    .flow-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .flow-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #FAF8F5;
+      border: 1px solid #ECE5F7;
+      border-radius: 14px;
+      padding: 12px 15px;
+    }
+    .flow-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #F3EEFF;
+      color: #7C3AED;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .flow-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #140E24;
+      line-height: 1.2;
+    }
+    .flow-sub {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #6E6285;
+      margin-top: 2px;
+    }
+
+    .bottom-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 18px;
+      border-top: 1.5px solid #EAE2F7;
+    }
+    .meta-left {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      font-weight: 600;
+      color: #6E6285;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .meta-left strong {
+      color: #140E24;
+      font-weight: 700;
+    }
+
+    .cta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #140E24;
+      color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 9999px;
+      letter-spacing: 0.02em;
+    }
+    .cta-arrow { color: #A78BFA; }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="arch-grid"></div>
+    <div class="glow-tr"></div>
+    <div class="glow-bl"></div>
+
+    <div class="shell">
+      <header class="top-bar">
+        <div class="brand-lockup">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" fill="none">
+            <defs>
+              <linearGradient id="sym-b1" x1="10" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#9333EA" />
+                <stop offset="52%" stop-color="#7C3AED" />
+                <stop offset="100%" stop-color="#5B21B6" />
+              </linearGradient>
+              <linearGradient id="sym-b2" x1="27" y1="28" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A78BFA" />
+                <stop offset="55%" stop-color="#7C3AED" />
+                <stop offset="100%" stop-color="#4C1D95" />
+              </linearGradient>
+              <linearGradient id="sym-bevel" x1="34" y1="7" x2="12" y2="57" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+              </linearGradient>
+            </defs>
+            <path d="M 32.46 8.01 Q 33.35 6.00 35.55 6.00 L 44.15 6.00 Q 46.35 6.00 45.46 8.01 L 24.24 55.99 Q 23.35 58.00 21.15 58.00 L 12.55 58.00 Q 10.35 58.00 11.24 55.99 Z" fill="url(#sym-b1)" />
+            <path d="M 33.47 7.93 Q 33.80 7.20 34.60 7.20 L 35.70 7.20 Q 36.50 7.20 36.17 7.93 L 14.73 56.07 Q 14.40 56.80 13.60 56.80 L 12.50 56.80 Q 11.70 56.80 12.03 56.07 Z" fill="url(#sym-bevel)" />
+            <path d="M 39.73 30.01 Q 40.62 28.00 42.82 28.00 L 51.42 28.00 Q 53.62 28.00 52.73 30.01 L 41.24 55.99 Q 40.35 58.00 38.15 58.00 L 29.55 58.00 Q 27.35 58.00 28.24 55.99 Z" fill="url(#sym-b2)" />
+          </svg>
+          <div class="brand-name">SoWeBuild<span>.</span></div>
+        </div>
+        <div class="eyebrow-pill">
+          <span class="pulse-dot"></span>
+          Website Development · Mumbai
+        </div>
+      </header>
+
+      <main class="main-grid">
+        <div>
+          <h1 class="headline">
+            Turn Google visitors<br />
+            <span class="serif">into calls &amp; bookings.</span>
+          </h1>
+          <p class="subcopy">
+            Fast, modern business websites built to win local trust, load instantly on mobile, and convert every visitor into a direct enquiry.
+          </p>
+          <div class="feature-row">
+            <div class="feature-pill"><span class="check-circle">&#10003;</span> Mobile-First Speed</div>
+            <div class="feature-pill"><span class="check-circle">&#10003;</span> WhatsApp &amp; Call CTAs</div>
+            <div class="feature-pill"><span class="check-circle">&#10003;</span> Local SEO Ready</div>
+          </div>
+        </div>
+
+        <aside class="preview-card">
+          <div class="browser-bar">
+            <div class="dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <span class="mini-url">yourbusiness.in</span>
+          </div>
+
+          <div class="metric-hero">
+            <span class="metric-kicker">Built for real leads</span>
+            <div class="metric-big">Free tailored sample</div>
+          </div>
+
+          <div class="flow-list">
+            <div class="flow-item">
+              <div class="flow-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
+              <div>
+                <div class="flow-title">Blazing-Fast Load Times</div>
+                <div class="flow-sub">Modern Next.js &amp; Cloudflare edge</div>
+              </div>
+            </div>
+            <div class="flow-item">
+              <div class="flow-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="flow-title">One-Tap Call &amp; WhatsApp</div>
+                <div class="flow-sub">Capture enquiries with zero friction</div>
+              </div>
+            </div>
+            <div class="flow-item">
+              <div class="flow-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <div class="flow-title">100% Ownership &amp; Support</div>
+                <div class="flow-sub">Direct engineers, zero agency lock-in</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="bottom-bar">
+        <div class="meta-left">
+          WHATSAPP: <strong>+91 75886 66776</strong> &middot; CALL: <strong>+91 77568 98550</strong> &middot; SOWEBUILD.IN
+        </div>
+        <div class="cta-pill">
+          sowebuild.in/services/website-development <span class="cta-arrow">&#8599;</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

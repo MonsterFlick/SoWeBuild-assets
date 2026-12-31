@@ -2,19 +2,19 @@
 
 > **Audio / Music:** "Luminary" (Joel Sunny)
 
-📱 Patients searching for a fertility clinic or specialist look for trust and clarity within seconds on their phone.
+📱 Doctors and hospital buyers researching IVF machines check your website on 4G before they ever request a quote.
 
-If your clinic website is cluttered, slow on mobile data, or buries the appointment button, patients call the next clinic on Google Maps.
+If your B2B medical equipment site is cluttered, slow on mobile, or hides your product catalog and specs, serious buyers move on to another manufacturer.
 
-What this mobile clinic site delivers:
-🏥 Calm, reassuring layout built for healthcare patients
-⚡ Opens fast on 4G with clear treatment sections
-📅 1-tap WhatsApp & consultation booking
+What this mobile manufacturer website delivers:
+🏭 Clean, trustworthy B2B layout built for IVF machine buyers
+⚡ Opens fast on 4G with clear equipment & catalog sections
+💬 1-tap WhatsApp & quote inquiry flow
 
-📲 Send this to a clinic owner, doctor, or hospital admin looking to get more patient bookings online.
+📲 Send this to a medical equipment manufacturer, supplier, or B2B founder upgrading their website.
 
-We build fast, trustworthy websites and patient booking systems for clinics and growing businesses.
+We build fast, trustworthy websites, product catalogs, and lead systems for manufacturers and growing businesses.
 🌐 Website: sowebuild.in
 💬 WhatsApp: +91 75886 66776
 
-#healthcaremarketing #clinicwebsite #ivfclinic #medicalwebsite #website #businesswebsite #smallbusiness #startup #viral #fyp #sowebuild
+#medicalequipment #ivfmachines #b2bmanufacturing #healthcareindia #website #businesswebsite #smallbusiness #startup #viral #fyp #sowebuild

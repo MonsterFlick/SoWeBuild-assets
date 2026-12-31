@@ -1,0 +1,29 @@
+{
+  "slug": "new-year-2027-wish",
+  "title": "Happy New Year 2027 — Light Wish (Single Page)",
+  "type": "carousel",
+  "format": "post-4x5",
+  "framework": "Minimal-Wish",
+  "platforms": ["instagram", "facebook", "linkedin"],
+  "scheduledDate": "2027-01-01",
+  "scheduledDay": "Friday",
+  "scheduledTime24h": "09:00",
+  "status": "scheduled",
+  "postedAt": null,
+  "postUrl": null,
+  "cleanupAfterDays": 10,
+  "slides": [
+    {
+      "isCover": true,
+      "theme": "light",
+      "eyebrow": "JANUARY 1 · 2027",
+      "counter": "BEST WISHES",
+      "hMain": "Happy New Year",
+      "hAccent": "2027.",
+      "body": "Wishing you good health, quiet peace, and a year that genuinely feels like yours.",
+      "isSwipe": false,
+      "footerRight": "@sowebuild.in",
+      "visualHtml": "<div class=\"shot-card\" style=\"width:100%;height:460px;overflow:hidden;border-radius:24px;padding:0;margin-top:8px;\"><img src=\"assets/new-year-2027-hero.jpg\" alt=\"Happy New Year 2027\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div>"
+    }
+  ]
+}

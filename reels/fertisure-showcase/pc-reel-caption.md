@@ -2,19 +2,19 @@
 
 > **Audio / Music:** "Luminary" (Joel Sunny)
 
-🖥️ First impressions decide whether a patient trusts your clinic enough to book a consultation.
+🖥️ First impressions decide whether a hospital, lab, or distributor trusts your IVF equipment brand enough to request a quote.
 
-This desktop healthcare platform pairs clean, reassuring design with structured SEO, AEO, and GEO so patients find your clinic first on Google and AI search.
+This desktop B2B manufacturing website pairs clean, credible design with structured SEO, AEO, and GEO so buyers find your machines first on Google and AI search.
 
 Key highlights built into the platform:
-🏥 Clear service, doctor & facility sections for instant trust
+🏭 Clear IVF machine catalog, specs & company credentials for instant trust
 🔍 Structured for Google Search, Featured Snippets & ChatGPT
-💬 Fast inquiry & appointment booking flow
+💬 Fast quote request & distributor inquiry flow
 
-📲 Share this with a doctor, clinic founder, or healthcare team ready for a modern digital presence.
+📲 Share this with a medical device manufacturer, B2B founder, or industrial team ready for a modern digital presence.
 
-We design and build custom websites, web apps, and appointment systems for clinics and businesses.
+We design and build custom websites, web apps, and lead systems for manufacturers and growing businesses.
 🌐 Website: sowebuild.in
 💬 WhatsApp: +91 75886 66776
 
-#healthcareindia #clinicgrowth #webdesign #seoindia #website #businesswebsite #smallbusiness #startup #viral #fyp #sowebuild
+#medicalequipment #ivfmanufacturer #b2bwebsite #webdesign #seoindia #website #businesswebsite #smallbusiness #startup #viral #fyp #sowebuild

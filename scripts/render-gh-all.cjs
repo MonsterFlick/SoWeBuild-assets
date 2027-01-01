@@ -93,6 +93,17 @@ const META = {
     phoneHook1: 'Two colors.',
     phoneHook2: '60fps smooth.',
   },
+  'aeris-retreat': {
+    prefix: 'aeris',
+    name: 'Aeris Retreat',
+    eyebrow: 'TRAVEL & RETREATS',
+    hook1: 'Travel Retreat Site.',
+    hook2: 'Built to book fast.',
+    pcHook1: 'Sky-high editorial.',
+    pcHook2: 'Instant trip planning.',
+    phoneHook1: 'Smooth on 4G.',
+    phoneHook2: 'Built for travelers.',
+  },
 };
 
 const args = process.argv.slice(2);

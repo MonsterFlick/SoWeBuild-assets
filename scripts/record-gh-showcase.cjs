@@ -60,6 +60,12 @@ const SITES = {
     url: 'https://monsterflick.github.io/forma-index/auto/',
     warmUrl: 'https://monsterflick.github.io/forma-index/',
   },
+  'aeris-retreat': {
+    name: 'Aeris Retreat',
+    prefix: 'aeris',
+    url: 'https://monsterflick.github.io/aeris-retreat/auto/',
+    warmUrl: 'https://monsterflick.github.io/aeris-retreat/',
+  },
 };
 
 const VIRTUAL_CLOCK_SCRIPT = () => {

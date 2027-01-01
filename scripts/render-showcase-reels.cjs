@@ -20,8 +20,9 @@ async function renderPng(html, outPng, omitBackground = false) {
   });
   const page = await browser.newPage();
   await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 });
-  await page.setContent(html, { waitUntil: 'networkidle0' });
+  await page.setContent(html, { waitUntil: 'load', timeout: 60000 });
   await page.evaluateHandle('document.fonts.ready');
+  await new Promise((r) => setTimeout(r, 250));
   await page.screenshot({ path: outPng, type: 'png', omitBackground });
   await browser.close();
 }
